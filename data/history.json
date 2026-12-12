@@ -1,0 +1,883 @@
+{
+ "snapshot": {
+  "arisu-610-4ti-black-ops-ti-travel-rod": {
+   "title": "Arisu Black Ops Ti 610-4Ti Travel Casting Rod",
+   "price": 799.0,
+   "in_stock": false
+  },
+  "arisu-610-4-black-ops-travel-rod": {
+   "title": "Arisu Black Ops. 610-4 Travel Casting Rod",
+   "price": 512.0,
+   "in_stock": true
+  },
+  "arisu-7886-5-1-dark-blade-travel-rod": {
+   "title": "Arisu Dark Blade 7886-5+1 Travel Spinning Rod",
+   "price": 609.0,
+   "in_stock": false
+  },
+  "arisu-503-4-dark-stingers-travel-rod": {
+   "title": "Arisu Dark Stingers 503-4 Travel Spinning Rod",
+   "price": 359.0,
+   "in_stock": true
+  },
+  "arisu-603-4-moonless-travel-rod": {
+   "title": "Arisu Moonless 603-4 Travel Casting Rod",
+   "price": 440.0,
+   "in_stock": true
+  },
+  "arisu-601-3-off-record-travel-rod": {
+   "title": "Arisu Off Record 601-3 Travel Casting Rod",
+   "price": 539.0,
+   "in_stock": true
+  },
+  "arisu-609-4-ripple-travel-rod": {
+   "title": "Arisu Ripple 609-4 Travel Casting Rod",
+   "price": 569.0,
+   "in_stock": false
+  },
+  "arisu-710-5-the-caster-travel-rod": {
+   "title": "Arisu The Caster 710-5 Travel Casting Rod",
+   "price": 566.0,
+   "in_stock": true
+  },
+  "arisu-608-4-the-darkwhip-ii-travel-rod": {
+   "title": "Arisu The DarkWhip II 608-4 Travel Casting Rod",
+   "price": 512.0,
+   "in_stock": true
+  },
+  "arisu-611-4-the-magician-travel-rod": {
+   "title": "Arisu The Magician 611-4 Travel Rod",
+   "price": 512.0,
+   "in_stock": true
+  },
+  "arisu-700-6-1-the-solution-travel-rod": {
+   "title": "Arisu The Solution 700-6+1 Travel Casting Rod",
+   "price": 659.0,
+   "in_stock": false
+  },
+  "arisu-602-4-the-whiskers-travel-rod": {
+   "title": "Arisu The Whiskers 602-4 Travel Casting Rod",
+   "price": 440.0,
+   "in_stock": true
+  },
+  "arisu-606-4-undertow-travel-rod": {
+   "title": "Arisu Undertow 606-4 Travel Spinning Rod",
+   "price": 440.0,
+   "in_stock": true
+  },
+  "torrential-will-like-thunder-ltc411-70rl-travel-casting-rod": {
+   "title": "Torrential Will Like Thunder LTC411-70RL+ 12-in-1 Travel Casting Rod",
+   "price": 440.0,
+   "in_stock": true
+  },
+  "torrential-will-like-thunder-ltc62-77rm-travel-casting-rod": {
+   "title": "Torrential Will Like Thunder LTC62-77RM+ 6-in-1 Travel Casting Rod",
+   "price": 440.0,
+   "in_stock": true
+  },
+  "torrential-will-like-thunder-ltc64-710rh-travel-casting-rod": {
+   "title": "Torrential Will Like Thunder LTC64-710RH+ 6-in-1 Travel Casting Rod",
+   "price": 503.0,
+   "in_stock": true
+  },
+  "torrential-will-like-thunder-lts66-80rfm-travel-spinning-rod": {
+   "title": "Torrential Will Like Thunder LTS66-80RFM 6-in-1 Travel Spinning Rod",
+   "price": 440.0,
+   "in_stock": true
+  },
+  "torrential-will-sgs-rod-custom-kit": {
+   "title": "Torrential Will SGS Rod Custom Kit",
+   "price": 35.95,
+   "in_stock": true
+  },
+  "fengshan-monster-purple-x8-pe-braid": {
+   "title": "Fengshan × Traveler Monster Purple X8 PE Braid",
+   "price": 44.95,
+   "in_stock": true
+  },
+  "flight-feather-ff0-plus-taken-baitcasting-reel": {
+   "title": "Flight Feather × Traveler FF0 Plus+ TAKEN Baitcasting Reel",
+   "price": 629.0,
+   "in_stock": true
+  },
+  "flight-feather-fft2-baitcasting-reel": {
+   "title": "Flight Feather × Traveler FFT2 Baitcasting Reel",
+   "price": 413.0,
+   "in_stock": true
+  },
+  "flight-feather-fft2-hd-baitcasting-reel": {
+   "title": "Flight Feather × Traveler FFT2 HD Baitcasting Reel",
+   "price": 422.0,
+   "in_stock": true
+  },
+  "flight-feather-fft2-hd-taken-baitcasting-reel": {
+   "title": "Flight Feather × Traveler FFT2 HD TAKEN Baitcasting Reel",
+   "price": 566.0,
+   "in_stock": true
+  },
+  "bowan-stick-bait": {
+   "title": "\"BOWAN\" Stick Bait Lure",
+   "price": 13.45,
+   "in_stock": true
+  },
+  "creek-runner-45-slow-sink-minnow": {
+   "title": "\"CREEK-RUNNER 45\" Slow-Sink Minnow",
+   "price": 13.45,
+   "in_stock": true
+  },
+  "creek-runner-75-baitfish-minnow": {
+   "title": "\"CREEK-RUNNER 75\" Baitfish Minnow",
+   "price": 14.35,
+   "in_stock": true
+  },
+  "launcher-x": {
+   "title": "\"LAUNCHER-X\" Slow-Floating Minnow",
+   "price": 19.75,
+   "in_stock": true
+  },
+  "launcher-xjr": {
+   "title": "\"LAUNCHER-X-JR\" Slow-Floating Finesse Minnow",
+   "price": 17.95,
+   "in_stock": true
+  },
+  "pandinus-curl-tail-grub": {
+   "title": "\"PANDINUS\" Curl-Tail Grub Soft Plastic",
+   "price": 9.85,
+   "in_stock": true
+  },
+  "rc-crank-52-crankbait": {
+   "title": "\"Rc-crank\" Crankbait 52",
+   "price": 19.75,
+   "in_stock": true
+  },
+  "rc-crank-62-crankbait": {
+   "title": "\"Rc-crank\" Crankbait 62",
+   "price": 21.55,
+   "in_stock": true
+  },
+  "sickle-beast": {
+   "title": "\"SICKLE BEAST\" Paddle-Tail Soft Plastic",
+   "price": 8.05,
+   "in_stock": true
+  },
+  "small-steel-cannon": {
+   "title": "\"STEEL-CANNON\" Micro Skirted Jig",
+   "price": 8.05,
+   "in_stock": true
+  },
+  "thread-coil-soft-plastic-grub": {
+   "title": "\"THREAD-COIL\" Soft Plastic Grub",
+   "price": 6.25,
+   "in_stock": true
+  },
+  "trout-glidebait": {
+   "title": "\"Trout\" Glidebait",
+   "price": 18.85,
+   "in_stock": true
+  },
+  "whale-spine": {
+   "title": "\"WHALE-SPINE\" Glidebait",
+   "price": 44.95,
+   "in_stock": true
+  },
+  "beherits-egg-high-resistance": {
+   "title": "BEHERIT'S EGG - High under water resistance mode",
+   "price": 9.85,
+   "in_stock": true
+  },
+  "beherits-egg": {
+   "title": "BEHERIT'S EGG - Low under water resistance mode",
+   "price": 9.85,
+   "in_stock": true
+  },
+  "iron-plate": {
+   "title": "IRON PLATE Blade Jig",
+   "price": 14.35,
+   "in_stock": true
+  },
+  "neorean-popper-walk-the-dog": {
+   "title": "NEOREAN (Popper + Skittish Dog)",
+   "price": 17.05,
+   "in_stock": true
+  },
+  "pen-worm": {
+   "title": "PEN-WORM",
+   "price": 24.25,
+   "in_stock": true
+  },
+  "squid-junky": {
+   "title": "SQUID JUNKY Squid Jig",
+   "price": 17.09,
+   "in_stock": false
+  },
+  "ghost-pinion": {
+   "title": "“GHOST-PINION” Crawlerbait",
+   "price": 44.95,
+   "in_stock": true
+  },
+  "spiral-blade": {
+   "title": "“SPIRAL-BLADE” Falling Metal Lures (3/Pack)",
+   "price": 24.25,
+   "in_stock": true
+  },
+  "blueblue-gachipop-tulipa-230-slim-popper": {
+   "title": "BlueBlue Gachipop Tulipa 230 Slim Popper",
+   "price": 43.15,
+   "in_stock": true
+  },
+  "blueblue-gachisla-230hs-heavy-sinking-pencil": {
+   "title": "BlueBlue Gachisla 230HS Heavy Sinking Pencil",
+   "price": 41.35,
+   "in_stock": true
+  },
+  "blueblue-snecon-180s-sinking-pencil": {
+   "title": "BlueBlue Snecon 180S / 220S Sinking Pencil",
+   "price": 37.75,
+   "in_stock": true
+  },
+  "crono-look": {
+   "title": "Crono LOOK Egi Sight-Marker Stickers",
+   "price": 4.04,
+   "in_stock": true
+  },
+  "crono-nxp-77-revolver-2026-autumn-limited-egi-rod": {
+   "title": "Crono N×P-77 Revolver 2026 Autumn Limited Squid Rod",
+   "price": 669.0,
+   "in_stock": true
+  },
+  "crono-prospec-sss-super-slow-sinking": {
+   "title": "Crono Prospec SSS Super Slow Sinking Squid Jig",
+   "price": 17.99,
+   "in_stock": true
+  },
+  "crono-prospec-standard": {
+   "title": "Crono Prospec Standard Squid Jig",
+   "price": 17.99,
+   "in_stock": true
+  },
+  "crono-short-gaff-400": {
+   "title": "Crono Short Gaff",
+   "price": 195.0,
+   "in_stock": true
+  },
+  "daiwa-21-emeraldas-mx-76ul-s-n-egi-rod": {
+   "title": "Daiwa 21 Emeraldas MX 76UL-S N Squid Rod",
+   "price": 349.0,
+   "in_stock": true
+  },
+  "daiwa-23-emeraldas-stoist-st-82ml-5-travel-egi-rod-5-piece": {
+   "title": "Daiwa 23 Emeraldas Stoist ST 82ML-5 Travel Squid Rod",
+   "price": 944.0,
+   "in_stock": true
+  },
+  "daiwa-24-emeraldas-air-egi-rod": {
+   "title": "Daiwa 24 Emeraldas AIR Squid Rod",
+   "price": 638.0,
+   "in_stock": true
+  },
+  "daiwa-25-black-label-c66l-2-bf-baitcasting-rod": {
+   "title": "Daiwa 25 Black Label C66L+・2・BF Baitcasting Rod",
+   "price": 494.0,
+   "in_stock": true
+  },
+  "daiwa-25-emeraldas-air-il-egi-rod-interline": {
+   "title": "Daiwa 25 Emeraldas AIR IL Interline Squid Rod",
+   "price": 593.0,
+   "in_stock": true
+  },
+  "daiwa-25-emeraldas-air-lt2500s-dh-spinning-reel": {
+   "title": "Daiwa 25 Emeraldas AIR LT2500S-DH Spinning Reel",
+   "price": 611.0,
+   "in_stock": true
+  },
+  "daiwa-25-emeraldas-air-pc-lt2500-dh-spinning-reel": {
+   "title": "Daiwa 25 Emeraldas Air PC LT2500-DH Spinning Reel",
+   "price": 689.0,
+   "in_stock": true
+  },
+  "daiwa-25-emeraldas-x-86ml-j-egi-rod": {
+   "title": "Daiwa 25 Emeraldas X 86ML・J Squid Rod",
+   "price": 244.4,
+   "in_stock": true
+  },
+  "daiwa-25-emeraldas-x-il-egi-rod-interline": {
+   "title": "Daiwa 25 Emeraldas X IL Interline Squid Rod",
+   "price": 233.0,
+   "in_stock": true
+  },
+  "daiwa-26-certate-sw-14000-xh-spinning-reel": {
+   "title": "Daiwa 26 Certate SW 14000-XH Spinning Reel",
+   "price": 979.0,
+   "in_stock": true
+  },
+  "daiwa-26-emeraldas-mx-il-egi-rod-interline": {
+   "title": "Daiwa 26 Emeraldas MX IL Interline Squid Rod",
+   "price": 399.0,
+   "in_stock": true
+  },
+  "daiwa-26-emeraldas-mx-egi-rod": {
+   "title": "Daiwa 26 Emeraldas MX Squid Rod",
+   "price": 339.0,
+   "in_stock": true
+  },
+  "daiwa-26-emeraldas-x-boat-70ms-s-e-tip-run-rod": {
+   "title": "Daiwa 26 Emeraldas X Boat 70MS-S・E Tip Run Squid Rod",
+   "price": 259.0,
+   "in_stock": false
+  },
+  "daiwa-26-ginrou-ouga-s-iso-bream-rod": {
+   "title": "Daiwa 26 Ginrou Ouga S ISO Bream Rod",
+   "price": 1115.0,
+   "in_stock": true
+  },
+  "daiwa-26-morethan-tw-150xhl-pe-special-baitcasting-reel": {
+   "title": "Daiwa 26 Morethan TW150XHLPESP Baitcast Reel",
+   "price": 809.0,
+   "in_stock": true
+  },
+  "daiwa-eg-snap-tsuyojiku-sokkou": {
+   "title": "Daiwa EG Snap Tsuyojiku Sokkou",
+   "price": 6.99,
+   "in_stock": true
+  },
+  "daiwa-emeraldas-amorous-joint-2-5-egi": {
+   "title": "Daiwa Emeraldas Amorous Joint 2.5 Jointed Squid Jig",
+   "price": 21.55,
+   "in_stock": true
+  },
+  "emeraldas-dart-lc": {
+   "title": "Daiwa Emeraldas Dart LC Squid Jig",
+   "price": 22.49,
+   "in_stock": true
+  },
+  "daiwa-emeraldas-drift-mask": {
+   "title": "Daiwa Emeraldas Drift Mask",
+   "price": 6.25,
+   "in_stock": true
+  },
+  "emeraldas-fall-lc-rattle-1": {
+   "title": "Daiwa Emeraldas Fall LC Rattle Squid Jig",
+   "price": 23.39,
+   "in_stock": true
+  },
+  "daiwa-emeraldas-ika-shime-fl170-squid-spike": {
+   "title": "Daiwa Emeraldas Ika-Shime FL170 Squid Spike",
+   "price": 34.0,
+   "in_stock": true
+  },
+  "emeraldas-shine-lc-laser-impact": {
+   "title": "Daiwa Emeraldas Shine LC Laser Impact Squid Jig",
+   "price": 25.19,
+   "in_stock": true
+  },
+  "daiwa-emeraldas-stoist-rt-cgs-eging-rod-limited-edition": {
+   "title": "Daiwa Emeraldas Stoist RT CGS 80ML Squid Rod",
+   "price": 1799.0,
+   "in_stock": false
+  },
+  "daiwa-emeraldas-stoist-rt-il-eging-rod-interline": {
+   "title": "Daiwa Emeraldas Stoist RT IL Interline Squid Rod",
+   "price": 989.0,
+   "in_stock": true
+  },
+  "daiwa-emeraldas-stoist-rt-eging-rod": {
+   "title": "Daiwa Emeraldas Stoist RT Squid Rod",
+   "price": 917.0,
+   "in_stock": true
+  },
+  "daiwa-23-emeraldas-stoist-st-88ml-smt-egi-rod": {
+   "title": "Daiwa Emeraldas Stoist ST Squid Rod",
+   "price": 1069.0,
+   "in_stock": true
+  },
+  "daiwa-exist-ex20th-semi-order-quote": {
+   "title": "Daiwa Exist LT EX20TH Semi-Order (20th Anniversary)",
+   "price": 1999.0,
+   "in_stock": false
+  },
+  "daiwa-lurenist-mobile-86ml-4-travel-rod": {
+   "title": "Daiwa Lurenist Mobile 86ML-4 Travel Rod",
+   "price": 149.0,
+   "in_stock": false
+  },
+  "daiwa-slp-works-25-saltiga-8000-h-semi-order-spinning-reel": {
+   "title": "Daiwa SLP Works 25 Saltiga 8000-H Semi-Order Spinning Reel",
+   "price": 1939.0,
+   "in_stock": true
+  },
+  "daiwa-slp-works-spinning-reel-stand-s-silver-green": {
+   "title": "Daiwa SLP Works Spinning Reel Stand S · Silver / Green",
+   "price": 89.95,
+   "in_stock": false
+  },
+  "daiwa-steez-sc-c69m-plus-2-st-fire-wolf-casting-rod": {
+   "title": "Daiwa Steez SC C69M+-2・ST Fire Wolf Casting Rod",
+   "price": 879.0,
+   "in_stock": true
+  },
+  "daiwa-steez-sc-s64l-2-sv-st-fire-flash-spinning-rod": {
+   "title": "Daiwa Steez SC S64L-2・SV・ST Fire Flash Spinning Rod",
+   "price": 919.0,
+   "in_stock": true
+  },
+  "decoy-chinu-head-sv-30-5-pcs": {
+   "title": "DECOY Chinu Head SV-30 (5 pcs)",
+   "price": 7.99,
+   "in_stock": true
+  },
+  "decoy-rock-bomb-sv-57": {
+   "title": "DECOY Rock Bomb SV-57",
+   "price": 7.99,
+   "in_stock": true
+  },
+  "decoy-s-w-head-sv-60": {
+   "title": "DECOY S.W. Head SV-60",
+   "price": 7.99,
+   "in_stock": true
+  },
+  "decoy-violence-jighead-sv-38-5-pcs": {
+   "title": "DECOY Violence Jighead SV-38 (5 pcs)",
+   "price": 7.99,
+   "in_stock": true
+  },
+  "decoy-violence-jighead-vj-31f-5-pcs": {
+   "title": "DECOY Violence Jighead VJ-31F (5 pcs)",
+   "price": 9.99,
+   "in_stock": true
+  },
+  "deps-giragira-kougeki-370mm-glide-bait": {
+   "title": "deps Giragira Kougeki 370mm Glide Bait",
+   "price": 269.0,
+   "in_stock": true
+  },
+  "deps-huge-spinnerbait": {
+   "title": "deps HUGE Spinnerbait",
+   "price": 33.25,
+   "in_stock": true
+  },
+  "fishman-seadz-varuna-j-631-baitcasting-rod": {
+   "title": "Fishman Seadz Varuna J-631 Baitcasting Rod",
+   "price": 729.0,
+   "in_stock": true
+  },
+  "gomexus-exoskeleton-7-stainless-fishing-pliers": {
+   "title": "Gomexus Exoskeleton 7\" Stainless Steel Fishing Pliers",
+   "price": 89.95,
+   "in_stock": true
+  },
+  "gosen-answer-casting-pe8-fine-silver": {
+   "title": "GOSEN Answer Casting PE×8 Fine Silver",
+   "price": 42.99,
+   "in_stock": true
+  },
+  "gosen-answer-jigging-pe8-400m": {
+   "title": "GOSEN Answer Jigging PE×8 400m",
+   "price": 99.99,
+   "in_stock": true
+  },
+  "hapyson-yf-970-uv-led-glow-charger": {
+   "title": "Hapyson YF-970 UV LED Glow Charger",
+   "price": 43.99,
+   "in_stock": true
+  },
+  "hayashi-egi-zaru-normal-3-5-red-tape": {
+   "title": "Hayashi Egi Zaru Normal 3.5 Red Tape Squid Jig",
+   "price": 34.99,
+   "in_stock": true
+  },
+  "hayashi-egi-zaru-super-shallow-3-5": {
+   "title": "Hayashi Egi Zaru Super Shallow 3.5 Squid Jig",
+   "price": 36.99,
+   "in_stock": true
+  },
+  "jackall-revoltage-rvii-2-piece-spinning-rod": {
+   "title": "Jackall Revoltage RVII 2-Piece Spinning Rod",
+   "price": 399.0,
+   "in_stock": false
+  },
+  "livre-custom-balancer-type2-c1-titanium": {
+   "title": "Livre Custom Balancer Type2 C1 · Titanium",
+   "price": 71.95,
+   "in_stock": true
+  },
+  "major-craft-exhaust-3g-egi-rod": {
+   "title": "Major Craft Exhaust 3G Squid Rod",
+   "price": 239.0,
+   "in_stock": true
+  },
+  "megabass-2026-fukubukuro-lucky-bag-salt": {
+   "title": "Megabass 2026 Fukubukuro Lucky Bag SALT",
+   "price": 170.0,
+   "in_stock": true
+  },
+  "shimano-18-iso-limited-aero-force-08-530-iso-rod": {
+   "title": "Shimano 18 Iso Limited Aero Force 08-530 Iso Rod",
+   "price": 1639.0,
+   "in_stock": true
+  },
+  "shimano-22-sephia-bb-spinning-reel": {
+   "title": "Shimano 22 Sephia BB C3000SDH Spinning Reel",
+   "price": 167.0,
+   "in_stock": true
+  },
+  "shimano-22-stella-c3000sdhhg-spinning-reel": {
+   "title": "Shimano 22 Stella C3000SDHHG Spinning Reel",
+   "price": 971.0,
+   "in_stock": true
+  },
+  "shimano-23-antares-dc-md-xg-left-baitcast-reel": {
+   "title": "Shimano 23 Antares DC MD XG LEFT Baitcast Reel",
+   "price": 969.0,
+   "in_stock": true
+  },
+  "shimano-23-calcutta-conquest-md-400xg-baitcast-reel": {
+   "title": "Shimano 23 Calcutta Conquest MD 400XG Baitcast Reel",
+   "price": 779.0,
+   "in_stock": true
+  },
+  "shimano-23-cardiff-xr-c2000s-spinning-reel": {
+   "title": "Shimano 23 Cardiff XR Spinning Reel",
+   "price": 379.0,
+   "in_stock": true
+  },
+  "shimano-23-world-shaula-limited-2832r-2-spinning-rod": {
+   "title": "Shimano 23 World Shaula Limited 2832R-2 Spinning Rod",
+   "price": 1489.0,
+   "in_stock": true
+  },
+  "shimano-24-ocea-plugger-full-throttle-casting-rod": {
+   "title": "Shimano 24 Ocea Plugger Full Throttle Casting Rod",
+   "price": 749.0,
+   "in_stock": true
+  },
+  "shimano-24-poison-adrena-1611ml-h-baitcasting-rod": {
+   "title": "Shimano 24 Poison Adrena 1611ML/H Baitcasting Rod",
+   "price": 599.0,
+   "in_stock": true
+  },
+  "shimano-24-soare-limited-s64ul-s-ajing-rod": {
+   "title": "Shimano 24 Soare Limited S64UL-S Ajing Rod",
+   "price": 989.0,
+   "in_stock": true
+  },
+  "shimano-25-sephia-limited-s84l-egi-rod": {
+   "title": "Shimano 25 Sephia Limited Squid Rod",
+   "price": 1089.0,
+   "in_stock": true
+  },
+  "shimano-25-sephia-xr-c3000sdhhg-spinning-reel": {
+   "title": "Shimano 25 Sephia XR Spinning Reel",
+   "price": 439.0,
+   "in_stock": true
+  },
+  "shimano-25-soare-xr-spinning-reel": {
+   "title": "Shimano 25 Soare XR Spinning Reel",
+   "price": 399.0,
+   "in_stock": true
+  },
+  "shimano-26-calcutta-conquest-bfs-ltd-xg-baitcast-reel": {
+   "title": "Shimano 26 Calcutta Conquest BFS LTD XG Baitcast Reel",
+   "price": 719.0,
+   "in_stock": true
+  },
+  "shimano-26-calcutta-conquest-dc200hg-baitcast-reel": {
+   "title": "Shimano 26 Calcutta Conquest DC Baitcast Reel",
+   "price": 1089.0,
+   "in_stock": true
+  },
+  "shimano-26-exsence-genos-rock-shore-seabass-rod": {
+   "title": "Shimano 26 Exsence Genos Rock Shore Seabass Rod",
+   "price": 969.0,
+   "in_stock": true
+  },
+  "shimano-26-ocea-jigger-infinity-b65-2-jigging-rod": {
+   "title": "Shimano 26 Ocea Jigger Infinity B65-2 Jigging Rod",
+   "price": 849.0,
+   "in_stock": true
+  },
+  "shimano-26-sephia-bb-spinning-reel": {
+   "title": "Shimano 26 Sephia BB Spinning Reel",
+   "price": 229.0,
+   "in_stock": true
+  },
+  "shimano-26-sephia-xtune-egi-rod": {
+   "title": "Shimano 26 Sephia XTUNE Squid Rod",
+   "price": 755.0,
+   "in_stock": true
+  },
+  "shimano-26-soare-xtune-ajing-rod": {
+   "title": "Shimano 26 Soare XTUNE Ajing Rod",
+   "price": 789.0,
+   "in_stock": true
+  },
+  "shimano-sephia-bb-eging-rod": {
+   "title": "Shimano Sephia BB S89ML Squid Rod",
+   "price": 179.0,
+   "in_stock": false
+  },
+  "smith-suirin-sr-s455-br-pack-rod": {
+   "title": "SMITH Suirin SR-S455-BR Pack Rod",
+   "price": 249.0,
+   "in_stock": true
+  },
+  "souls-avantgarde-trout-rod": {
+   "title": "SOULS Avantgarde Trout Rod",
+   "price": 890.0,
+   "in_stock": true
+  },
+  "souls-chap-55-sinking-minnow-5-5-g": {
+   "title": "SOULS Chap 55 Sinking Minnow 5.5 g",
+   "price": 22.45,
+   "in_stock": true
+  },
+  "souls-namusan-5-sinking-minnow": {
+   "title": "SOULS Namusan 5 Sinking Minnow",
+   "price": 22.45,
+   "in_stock": true
+  },
+  "sunline-cast-one-x8-150m": {
+   "title": "Sunline Cast One x8 150m",
+   "price": 24.99,
+   "in_stock": true
+  },
+  "sunline-saltimate-egi-leader-bs-black-stream-30m": {
+   "title": "Sunline SaltiMate Egi Leader BS (Black Stream) 30m",
+   "price": 21.95,
+   "in_stock": true
+  },
+  "sunline-saltimate-egi-leader-fc-30m": {
+   "title": "Sunline SaltiMate Egi Leader FC 30m",
+   "price": 15.99,
+   "in_stock": true
+  },
+  "sunline-saltimate-egi-leader-fc-hard-30m-2024": {
+   "title": "Sunline SaltiMate Egi Leader FC Hard 30m (2024)",
+   "price": 18.8,
+   "in_stock": true
+  },
+  "sunline-saltimate-egi-leader-sv-i-30m": {
+   "title": "Sunline SaltiMate Egi Leader SV-I 30m",
+   "price": 19.99,
+   "in_stock": true
+  },
+  "sunline-saltimate-pe-egi-ult-hs4-180m": {
+   "title": "Sunline SaltiMate PE EGI ULT HS4 180m",
+   "price": 49.99,
+   "in_stock": true
+  },
+  "sunline-saltimate-pe-egi-ult-hs8-180m": {
+   "title": "Sunline SaltiMate PE EGI ULT HS8 180m",
+   "price": 85.0,
+   "in_stock": true
+  },
+  "sunline-saltimate-pe-egista-4-150m": {
+   "title": "Sunline SaltiMate PE Egista 4 150m",
+   "price": 19.99,
+   "in_stock": true
+  },
+  "sunline-saltimate-pe-egista-8-150m": {
+   "title": "Sunline SaltiMate PE Egista 8 150m",
+   "price": 34.99,
+   "in_stock": true
+  },
+  "timon-thin-tricoroll-61s-sinking-minnow": {
+   "title": "Timon Thin Tricoroll 61S Sinking Minnow",
+   "price": 24.25,
+   "in_stock": true
+  },
+  "timon-tricoroll-spoon-stem": {
+   "title": "Timon Tricoroll Spoon Stem",
+   "price": 12.55,
+   "in_stock": true
+  },
+  "vanguard-japan-ika-measure-squid-measuring-mat": {
+   "title": "Vanguard Ika Measure Squid Measuring Mat",
+   "price": 31.5,
+   "in_stock": true
+  },
+  "varivas-avani-casting-pe-max-power-x8-200m": {
+   "title": "VARIVAS Avani Casting PE Max Power X8 200m",
+   "price": 79.99,
+   "in_stock": true
+  },
+  "varivas-avani-casting-pe-smp-x8-300m": {
+   "title": "VARIVAS Avani Casting PE SMP X8 300m",
+   "price": 149.0,
+   "in_stock": true
+  },
+  "varivas-avani-eging-max-power-pe-x9-150m": {
+   "title": "VARIVAS Avani Eging Max Power PE X9 150m",
+   "price": 53.99,
+   "in_stock": true
+  },
+  "varivas-avani-eging-premium-shock-leader-vsp-fluorocarbon-30m": {
+   "title": "VARIVAS Avani Eging Premium Shock Leader VSP Fluorocarbon 30m",
+   "price": 24.49,
+   "in_stock": true
+  },
+  "varivas-avani-ikametal-max-power-pe-x9-marking-200m": {
+   "title": "VARIVAS Avani Ikametal Max Power PE X9 Marking 200m",
+   "price": 65.99,
+   "in_stock": true
+  },
+  "varivas-avani-ikametal-shock-leader-ester-30m": {
+   "title": "VARIVAS Avani Ikametal Shock Leader Ester 30m",
+   "price": 14.49,
+   "in_stock": true
+  },
+  "varivas-avani-sea-bass-max-power-pe-x9-150m": {
+   "title": "VARIVAS Avani Sea Bass Max Power PE X9 150m",
+   "price": 59.99,
+   "in_stock": true
+  },
+  "varivas-casting-pe-smp-hiramasa-tune-x8-200m": {
+   "title": "VARIVAS Casting PE SMP Hiramasa Tune X8 200m",
+   "price": 149.0,
+   "in_stock": true
+  },
+  "varivas-expert-stillwater-fht-tapered-leader-14ft": {
+   "title": "VARIVAS Expert Stillwater FHT Tapered Leader 14ft",
+   "price": 12.99,
+   "in_stock": true
+  },
+  "varivas-graphite-works-steelydeep-dr-sth-612dr-travel-rod": {
+   "title": "VARIVAS Graphite Works SteelyDeep DR STH-612DR Travel Rod",
+   "price": 1684.0,
+   "in_stock": true
+  },
+  "varivas-jet-stream-yamame-mrx-high-gravity-pe-x8-100m": {
+   "title": "VARIVAS Jet Stream Yamame MRX High-Gravity PE X8 100m",
+   "price": 53.95,
+   "in_stock": true
+  },
+  "varivas-pro-dry-fht-nylon-tapered-leader": {
+   "title": "VARIVAS Pro Dry FHT Nylon Tapered Leader",
+   "price": 11.99,
+   "in_stock": true
+  },
+  "varivas-standard-st-fluorocarbon-tapered-leader-9ft": {
+   "title": "VARIVAS Standard ST Fluorocarbon Tapered Leader 9ft",
+   "price": 16.99,
+   "in_stock": true
+  },
+  "varivas-standard-st-nylon-tapered-leader-9ft": {
+   "title": "VARIVAS Standard ST Nylon Tapered Leader 9ft",
+   "price": 9.99,
+   "in_stock": true
+  },
+  "varivas-super-tippet-master-spec-ii-nylon-tippet-50m": {
+   "title": "VARIVAS Super Tippet Master Spec II Nylon Tippet 50m",
+   "price": 18.99,
+   "in_stock": true
+  },
+  "varivas-super-tippet-master-spec-pro-fluorocarbon-tippet-50m": {
+   "title": "VARIVAS Super Tippet Master Spec PRO Fluorocarbon Tippet 50m",
+   "price": 36.99,
+   "in_stock": true
+  },
+  "varivas-super-yamame-flat-butt-st-tapered-leader-15ft": {
+   "title": "VARIVAS Super Yamame Flat Butt ST Tapered Leader 15ft",
+   "price": 10.99,
+   "in_stock": true
+  },
+  "yamaga-blanks-blue-current-73-plug-tz-nano-light-game-rod": {
+   "title": "Yamaga Blanks Blue Current 73 Plug TZ/NANO Ajing Rod",
+   "price": 689.0,
+   "in_stock": true
+  },
+  "yamaga-blanks-blue-sniper-100m-mh-shore-casting-rod": {
+   "title": "Yamaga Blanks Blue Sniper Shore Casting Rod",
+   "price": 739.0,
+   "in_stock": true
+  },
+  "yamaga-blanks-calista-82ml-ar-all-rounder-egi-rod": {
+   "title": "Yamaga Blanks Calista Squid Rod",
+   "price": 739.0,
+   "in_stock": true
+  },
+  "yamaga-blanks-lupus-51s-3pcs-native-trout-rod": {
+   "title": "Yamaga Blanks Lupus 51S/3pcs Native Trout Rod",
+   "price": 679.0,
+   "in_stock": true
+  },
+  "yamaga-blanks-lupus-61s-native-trout-rod": {
+   "title": "Yamaga Blanks Lupus Native Trout Rod",
+   "price": 679.0,
+   "in_stock": true
+  },
+  "yamashita-egi-oh-k-deep-squid-jig": {
+   "title": "Yamashita EGI OH K DEEP Squid Jig",
+   "price": 19.99,
+   "in_stock": true
+  },
+  "yamashita-egi-oh-k-neonbright-squid-jig": {
+   "title": "Yamashita EGI OH K NEONBRIGHT Squid Jig",
+   "price": 16.64,
+   "in_stock": true
+  },
+  "yamashita-egi-oh-k-live-squid-jig": {
+   "title": "Yamashita EGI OH K Squid Jig",
+   "price": 16.64,
+   "in_stock": true
+  },
+  "yamashita-egi-oh-live-neonbright-squid-jig": {
+   "title": "Yamashita EGI OH LIVE NEONBRIGHT Squid Jig",
+   "price": 17.99,
+   "in_stock": false
+  },
+  "yamashita-egi-oh-live-squid-jig": {
+   "title": "Yamashita EGI OH LIVE Squid Jig",
+   "price": 13.79,
+   "in_stock": true
+  },
+  "yamashita-egi-oh-search-squid-jig": {
+   "title": "Yamashita EGI OH SEARCH Squid Jig",
+   "price": 16.39,
+   "in_stock": true
+  }
+ },
+ "guides": [
+  "eging-in-victoria-a-starters-guide-to-squid-fishing-with-japanese-egi",
+  "jdm-tackle-explained-what-japanese-domestic-model-really-means",
+  "what-size-and-colour-squid-jig-for-port-phillip-bay",
+  "squid-season-in-victoria-when-to-fish-for-calamari-month-by-month",
+  "do-you-really-need-a-dedicated-egi-rod-an-honest-answer",
+  "what-size-egi-should-you-use-size-and-sink-rate-guide",
+  "eging-line-setup-pe-braid-leader-and-knots",
+  "how-to-egi-for-squid-cast-sweep-pause-strike",
+  "how-to-choose-an-egi-rod-length-power-tip-interline",
+  "southern-calamari-arrow-squid-cuttlefish-how-to-tell-them-apart",
+  "where-to-go-eging-in-australia-how-to-pick-a-spot",
+  "yamashita-vs-daiwa-emeraldas-squid-jigs-which-to-buy",
+  "yamashita-egi-oh-k-vs-live-vs-search-vs-neonbright",
+  "rye-pier-squid-fishing-where-squid-stop",
+  "squid-fishing-in-the-wind-sort-your-line-first",
+  "squid-jig-keeps-snagging-touch-bottom-once-then-count",
+  "best-time-to-catch-squid-time-of-day-tide-moon-season",
+  "western-port-squid-fishing-flinders-pier-phillip-island",
+  "best-travel-fishing-rods-australia",
+  "best-lures-for-stream-trout-australia",
+  "how-to-choose-a-trout-rod-for-streams-and-rivers",
+  "best-murray-cod-lures",
+  "squid-fishing-sydney-nsw-spots-season-rules",
+  "squid-following-jig-not-biting-watch-the-line",
+  "how-to-land-a-squid-without-getting-inked",
+  "squid-fishing-at-night-feel-the-bite",
+  "flying-with-fishing-rods-australia",
+  "torrential-will-like-thunder-travel-rods",
+  "best-barra-travel-rod-nt-kimberley",
+  "bfs-travel-rods-bream-bass-trout",
+  "travel-rod-vs-telescopic-rod",
+  "murray-cod-road-trip-travel-rod",
+  "squid-fishing-travel-rod-eging",
+  "hiking-trout-fishing-pack-rod-high-country"
+ ],
+ "log": [
+  {
+   "date": "2026-12-12",
+   "items": [
+    "Knowledge base started: 167 products, 29 brands, 34 guides."
+   ]
+  }
+ ]
+}

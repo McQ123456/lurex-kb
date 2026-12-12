@@ -1,0 +1,223 @@
+{
+ "input": {
+  "title": "Arisu The Whiskers 602-4 Travel Casting Rod",
+  "handle": "arisu-602-4-the-whiskers-travel-rod",
+  "vendor": "Black Ops",
+  "productType": "Travel Rod",
+  "status": "DRAFT",
+  "templateSuffix": "signature",
+  "tags": [
+   "Travel Rod",
+   "Arisu",
+   "Black Ops",
+   "standard-freight",
+   "house-range",
+   "Baitcast"
+  ],
+  "descriptionHtml": "<p>The Whiskers 602-4 is a light four-piece casting rod for small lures of 1–10 g. The maker describes it as a soft finesse rod for bank, river and stocked-water fishing. It is 1.88 m long, weighs 100 g and packs down to 54.5 cm.</p><ul><li>1.88 m (6′2″), four pieces</li><li>Packed length 54.5 cm</li><li>Lure 1–10 g, line PE 0.6–1</li><li>Rod weight 100 g</li><li>Regular-fast action, light power</li><li>Fuji SiC guides</li></ul>",
+  "seo": {
+   "title": "Arisu The Whiskers 602-4 Travel Casting Rod",
+   "description": "Arisu The Whiskers 602-4 travel casting rod: 1.88 m in four pieces, packs to 54.5 cm, 1–10 g lures, PE 0.6–1 line, 100 g. Light power."
+  },
+  "productOptions": [
+   {
+    "name": "Title",
+    "position": 1,
+    "values": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "optionValues": [
+     {
+      "optionName": "Title",
+      "name": "Default Title"
+     }
+    ],
+    "price": "489.00",
+    "sku": "AR-602-4",
+    "inventoryPolicy": "DENY",
+    "inventoryItem": {
+     "tracked": true,
+     "requiresShipping": true,
+     "measurement": {
+      "weight": {
+       "unit": "KILOGRAMS",
+       "value": 0.6
+      }
+     }
+    },
+    "inventoryQuantities": [
+     {
+      "locationId": "gid://shopify/Location/114439815444",
+      "name": "available",
+      "quantity": 4
+     }
+    ]
+   }
+  ]
+ },
+ "files": [
+  {
+   "key": "p1",
+   "filename": "lxsig-ar602-p1-x.jpg",
+   "alt": "Arisu The Whiskers 602-4 travel casting rod: blank printed The Whiskers MGS, reel seat and butt cap printed 602-4",
+   "w": 1908,
+   "h": 1908,
+   "kb": 125
+  },
+  {
+   "key": "hero",
+   "filename": "lxsig-ar602-hero-x.jpg",
+   "alt": "Arisu The Whiskers 602-4 casting rod sections in black and white",
+   "w": 2600,
+   "h": 1459,
+   "kb": 120
+  },
+  {
+   "key": "c1",
+   "filename": "lxsig-ar602-c1-x.jpg",
+   "alt": "The Whiskers 602-4 blank label, butt cap and reel seat lit by a torch",
+   "w": 2539,
+   "h": 1693,
+   "kb": 743
+  },
+  {
+   "key": "g1",
+   "filename": "lxsig-ar602-g1-x.jpg",
+   "alt": "Six Arisu blanks side by side, printed The Whiskers MGS, The DarkWhip STD, The Magician STD, The Solution STD, The Caster STD and The Double Punch EXP",
+   "w": 1080,
+   "h": 785,
+   "kb": 64
+  },
+  {
+   "key": "g2",
+   "filename": "lxsig-ar602-g2-x.jpg",
+   "alt": "Arisu butt sections arranged as a star, with butt caps printed 710-5, 700, 611-4, 608-4 and 602-4",
+   "w": 1080,
+   "h": 917,
+   "kb": 68
+  }
+ ],
+ "specs": [
+  {
+   "k": "Model",
+   "v": "602-4"
+  },
+  {
+   "k": "Length",
+   "v": "1.88 m (6′2″)"
+  },
+  {
+   "k": "Pieces",
+   "v": "4"
+  },
+  {
+   "k": "Packed length",
+   "v": "54.5 cm"
+  },
+  {
+   "k": "Lure weight",
+   "v": "1–10 g"
+  },
+  {
+   "k": "Line",
+   "v": "PE 0.6–1"
+  },
+  {
+   "k": "Rod weight",
+   "v": "100 g"
+  },
+  {
+   "k": "Action",
+   "v": "Regular-fast (RF)"
+  },
+  {
+   "k": "Power",
+   "v": "Light (L)"
+  },
+  {
+   "k": "Guides",
+   "v": "Fuji SiC"
+  },
+  {
+   "k": "Handle",
+   "v": "Casting"
+  },
+  {
+   "k": "Series",
+   "v": "MGS"
+  },
+  {
+   "k": "Blank",
+   "v": "Carbon; the maker’s catalogue page names Toray T1100"
+  }
+ ],
+ "sig": {
+  "maker": "Arisu by Black Ops.",
+  "name": "The Whiskers",
+  "line": "A light four-piece casting rod for 1–10 g lures that weighs 100 g.",
+  "hero": {
+   "key": "hero",
+   "fit": "cover",
+   "pos": "69% 50%"
+  },
+  "strip": [
+   [
+    "Length",
+    "1.88 m"
+   ],
+   [
+    "Pieces",
+    "4"
+   ],
+   [
+    "Packed",
+    "54.5 cm"
+   ],
+   [
+    "Lure",
+    "1–10 g"
+   ]
+  ],
+  "story": {
+   "title": "In detail",
+   "intro": "The 602-4 is 1.88 m long in four pieces and weighs 100 g. The maker rates it light power with a regular-fast action, for PE 0.6–1 line."
+  },
+  "chapters": [
+   {
+    "key": "c1",
+    "title": "Blank, reel seat and butt cap",
+    "body": "The blank is printed Arisu The Whiskers with the MGS series mark, and the butt cap carries 602-4. The casting reel seat has a Black Ops. badge.",
+    "list": [
+     [
+      "Series",
+      "MGS"
+     ],
+     [
+      "Power",
+      "Light (L)"
+     ],
+     [
+      "Action",
+      "Regular-fast (RF)"
+     ]
+    ]
+   }
+  ],
+  "gallery": {
+   "title": "More photos",
+   "keys": [
+    "g1",
+    "g2"
+   ]
+  },
+  "specs_note": "Figures are the maker’s published specifications.",
+  "tone": "night"
+ },
+ "sig_light": []
+}

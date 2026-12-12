@@ -1,0 +1,279 @@
+{
+ "input": {
+  "title": "Fengshan × Traveler Monster Purple X8 PE Braid",
+  "handle": "fengshan-monster-purple-x8-pe-braid",
+  "vendor": "Fengshan",
+  "productType": "PE Line",
+  "status": "DRAFT",
+  "templateSuffix": "signature",
+  "tags": [
+   "PE Line",
+   "Braid",
+   "Fengshan",
+   "Traveler",
+   "house-range"
+  ],
+  "descriptionHtml": "<p>Monster Purple is an 8-strand PE braid from Fengshan, co-branded with Traveler. The line is purple with a yellow mark every 10 m, on 200 m spools in two sizes.</p><ul><li>8-strand (X8) UHMWPE braid</li><li>200 m spools</li><li>PE 1.0: 0.16 mm, 9.1 kg / 20 lb</li><li>PE 1.5: 0.20 mm, 14.1 kg / 31 lb</li><li>Purple, with 0.2 m of yellow every 10 m</li><li>Diameters follow the JAFTMA standard, according to the maker</li></ul>",
+  "seo": {
+   "title": "Fengshan × Traveler Monster Purple X8 PE Braid",
+   "description": "Monster Purple X8: 8-strand UHMWPE braid on 200 m spools. PE 1.0 (0.16 mm, 20 lb) or PE 1.5 (0.20 mm, 31 lb). Purple with a yellow mark every 10 m."
+  },
+  "productOptions": [
+   {
+    "name": "Length",
+    "position": 1,
+    "values": [
+     {
+      "name": "200 m"
+     }
+    ]
+   },
+   {
+    "name": "Size",
+    "position": 2,
+    "values": [
+     {
+      "name": "PE 1.0 · 20 lb"
+     },
+     {
+      "name": "PE 1.5 · 31 lb"
+     }
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "optionValues": [
+     {
+      "optionName": "Length",
+      "name": "200 m"
+     },
+     {
+      "optionName": "Size",
+      "name": "PE 1.0 · 20 lb"
+     }
+    ],
+    "price": "49.95",
+    "sku": "FS-MP-200-10",
+    "inventoryPolicy": "DENY",
+    "inventoryItem": {
+     "tracked": true,
+     "requiresShipping": true,
+     "measurement": {
+      "weight": {
+       "unit": "KILOGRAMS",
+       "value": 0.08
+      }
+     }
+    },
+    "inventoryQuantities": [
+     {
+      "locationId": "gid://shopify/Location/114439815444",
+      "name": "available",
+      "quantity": 10
+     }
+    ]
+   },
+   {
+    "optionValues": [
+     {
+      "optionName": "Length",
+      "name": "200 m"
+     },
+     {
+      "optionName": "Size",
+      "name": "PE 1.5 · 31 lb"
+     }
+    ],
+    "price": "49.95",
+    "sku": "FS-MP-200-15",
+    "inventoryPolicy": "DENY",
+    "inventoryItem": {
+     "tracked": true,
+     "requiresShipping": true,
+     "measurement": {
+      "weight": {
+       "unit": "KILOGRAMS",
+       "value": 0.08
+      }
+     }
+    },
+    "inventoryQuantities": [
+     {
+      "locationId": "gid://shopify/Location/114439815444",
+      "name": "available",
+      "quantity": 8
+     }
+    ]
+   }
+  ]
+ },
+ "files": [
+  {
+   "key": "p1",
+   "filename": "lxsig-mpurple-p1-x.jpg",
+   "alt": "Fengshan × Traveler Monster Purple X8 braid: spool of purple line, spool label and hang pouch",
+   "w": 1900,
+   "h": 1900,
+   "kb": 156
+  },
+  {
+   "key": "hero",
+   "filename": "lxsig-mpurple-hero-x.jpg",
+   "alt": "Purple braid wound on the Monster Purple spool, seen from the side",
+   "w": 1200,
+   "h": 1200,
+   "kb": 55
+  },
+  {
+   "key": "c1",
+   "filename": "lxsig-mpurple-c1-x.jpg",
+   "alt": "Rendered close-up of the purple 8-strand braid with yellow tracer fibres",
+   "w": 830,
+   "h": 830,
+   "kb": 70
+  },
+  {
+   "key": "c2",
+   "filename": "lxsig-mpurple-c2-x.jpg",
+   "alt": "Spool of Monster Purple braid seen from the side",
+   "w": 1280,
+   "h": 640,
+   "kb": 55
+  },
+  {
+   "key": "c3",
+   "filename": "lxsig-mpurple-c3-x.jpg",
+   "alt": "Purple braid on the spool of a baitcasting reel, held under a thumb",
+   "w": 1170,
+   "h": 780,
+   "kb": 115
+  }
+ ],
+ "specs": [
+  {
+   "k": "Type",
+   "v": "8-strand PE braid (X8)"
+  },
+  {
+   "k": "Material",
+   "v": "UHMWPE"
+  },
+  {
+   "k": "Spool length",
+   "v": "200 m"
+  },
+  {
+   "k": "Sizes",
+   "v": "PE 1.0 · PE 1.5"
+  },
+  {
+   "k": "Diameter",
+   "v": "0.16 mm (PE 1.0) · 0.20 mm (PE 1.5)"
+  },
+  {
+   "k": "Strength, kg",
+   "v": "9.1 kg (PE 1.0) · 14.1 kg (PE 1.5)"
+  },
+  {
+   "k": "Strength, lb",
+   "v": "20 lb (PE 1.0) · 31 lb (PE 1.5)"
+  },
+  {
+   "k": "Colour",
+   "v": "Purple"
+  },
+  {
+   "k": "Length marker",
+   "v": "0.2 m of yellow every 10 m"
+  },
+  {
+   "k": "Diameter standard",
+   "v": "JAFTMA, according to the maker"
+  },
+  {
+   "k": "Colour in use",
+   "v": "Can change with friction and conditions; the maker lists this as normal"
+  }
+ ],
+ "sig": {
+  "maker": "Fengshan × Traveler",
+  "name": "Monster Purple",
+  "line": "An 8-strand PE braid in purple, with a yellow mark every 10 m. 200 m spools in PE 1.0 and PE 1.5.",
+  "hero": {
+   "key": "hero",
+   "fit": "frame",
+   "pos": "50% 50%"
+  },
+  "strip": [
+   [
+    "Strands",
+    "8"
+   ],
+   [
+    "Spool",
+    "200 m"
+   ],
+   [
+    "PE 1.0",
+    "20 lb"
+   ],
+   [
+    "PE 1.5",
+    "31 lb"
+   ]
+  ],
+  "story": {
+   "title": "In detail",
+   "intro": "Monster Purple is Fengshan’s 8-strand braid; the pack is printed PE X8 Viral. Two sizes are listed here, both on 200 m spools."
+  },
+  "chapters": [
+   {
+    "key": "c1",
+    "ar": "1/1",
+    "title": "Eight strands of UHMWPE",
+    "body": "The braid is eight strands of UHMWPE fibre. The maker says its diameters follow the JAFTMA standard.",
+    "body2": "According to the maker, tensile strength is at least 35% higher than the previous Monster Purple."
+   },
+   {
+    "key": "c2",
+    "ar": "2/1",
+    "title": "Purple, with a yellow mark every 10 m",
+    "body": "Every 10 m of line is 9.8 m of purple followed by 0.2 m of yellow.",
+    "body2": "The maker notes that PE line can change colour in use, through friction and conditions, and that this is normal.",
+    "list": [
+     [
+      "Purple",
+      "9.8 m"
+     ],
+     [
+      "Yellow",
+      "0.2 m"
+     ],
+     [
+      "Repeats every",
+      "10 m"
+     ]
+    ]
+   },
+   {
+    "key": "c3",
+    "title": "Two sizes, 200 m each",
+    "body": "PE 1.0 is 0.16 mm and rated 9.1 kg (20 lb). PE 1.5 is 0.20 mm and rated 14.1 kg (31 lb).",
+    "list": [
+     [
+      "PE 1.0",
+      "0.16 mm · 9.1 kg · 20 lb"
+     ],
+     [
+      "PE 1.5",
+      "0.20 mm · 14.1 kg · 31 lb"
+     ]
+    ]
+   }
+  ],
+  "specs_note": "Figures are the maker’s published specifications. The pack in the photos is the maker’s sample in a different size.",
+  "tone": "night"
+ },
+ "sig_light": []
+}

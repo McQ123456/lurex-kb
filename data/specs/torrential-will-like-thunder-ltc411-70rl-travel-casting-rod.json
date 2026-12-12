@@ -1,0 +1,560 @@
+{
+ "input": {
+  "title": "Torrential Will Like Thunder LTC411-70RL+ 12-in-1 Travel Casting Rod",
+  "handle": "torrential-will-like-thunder-ltc411-70rl-travel-casting-rod",
+  "vendor": "Torrential Will",
+  "productType": "Travel Rod",
+  "status": "DRAFT",
+  "templateSuffix": "signature",
+  "tags": [
+   "Travel Rod",
+   "Torrential Will",
+   "Like Thunder",
+   "standard-freight",
+   "house-range",
+   "bass-freshwater",
+   "Baitcast"
+  ],
+  "descriptionHtml": "<p>The LTC411-70RL+ is the light casting model in the Like Thunder travel series. Two extension sections and three butt grips give twelve lengths, from 150 cm to 213.3 cm, and the rod packs down to 47 cm.</p><ul><li>Twelve lengths from 150 cm to 213.3 cm</li><li>Packed length 47 cm</li><li>Lures 3–15 g (32 g maximum), line up to PE 3</li><li>Regular action, Light+ power</li><li>Fuji SiC guides and Fuji TCS reel seat</li><li>Two extension sections, three butt grips, three 10 g balance weights and a neoprene sleeve included</li></ul>",
+  "seo": {
+   "title": "Torrential Will Like Thunder LTC411-70RL+ 12-in-1 Travel Casting Rod",
+   "description": "Like Thunder LTC411-70RL+ travel casting rod: twelve lengths from 150 to 213.3 cm, packs to 47 cm, 3–15 g lures, Light+ power, Fuji guides and reel seat."
+  },
+  "productOptions": [
+   {
+    "name": "Title",
+    "position": 1,
+    "values": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "optionValues": [
+     {
+      "optionName": "Title",
+      "name": "Default Title"
+     }
+    ],
+    "price": "489.00",
+    "sku": "TW-LTC411-70RL",
+    "inventoryPolicy": "DENY",
+    "inventoryItem": {
+     "tracked": true,
+     "requiresShipping": true,
+     "measurement": {
+      "weight": {
+       "unit": "KILOGRAMS",
+       "value": 0.7
+      }
+     }
+    },
+    "inventoryQuantities": [
+     {
+      "locationId": "gid://shopify/Location/114439815444",
+      "name": "available",
+      "quantity": 5
+     }
+    ]
+   }
+  ]
+ },
+ "files": [
+  {
+   "key": "p2",
+   "filename": "lxsig-ltc411-p2-x.jpg",
+   "alt": "Torrential Will Like Thunder LTC411-70RL+ 12-in-1 travel casting rod: every part supplied, laid out",
+   "w": 1700,
+   "h": 1700,
+   "kb": 110
+  },
+  {
+   "key": "p1",
+   "filename": "lxsig-ltc411-p1-x.jpg",
+   "alt": "Torrential Will Like Thunder LTC411-70RL+ travel casting rod: section ends printed LTC411-70RL+ 12in1, beside its neoprene sleeve",
+   "w": 1770,
+   "h": 1770,
+   "kb": 264
+  },
+  {
+   "key": "hero",
+   "filename": "lxsig-ltc411-hero-x.jpg",
+   "alt": "LTC411-70RL+ 12in1 print and Torrential Will label on the fanned rod sections",
+   "w": 1920,
+   "h": 1279,
+   "kb": 175
+  },
+  {
+   "key": "c1",
+   "filename": "lxsig-ltc411-c1-x.jpg",
+   "alt": "LTC411-70RL+ broken down: trigger handle, two spare butt grips, two extension sections and three rod sections",
+   "w": 1920,
+   "h": 1279,
+   "kb": 108
+  },
+  {
+   "key": "c2",
+   "filename": "lxsig-ltc411-c2-x.jpg",
+   "alt": "Trigger handle of the LTC411-70RL+ with Fuji reel seat and cork butt end",
+   "w": 2600,
+   "h": 1733,
+   "kb": 112
+  },
+  {
+   "key": "c3",
+   "filename": "lxsig-ltc411-c3-x.jpg",
+   "alt": "LTC411-70RL+ handle with the long and mid butt grips beside it",
+   "w": 1920,
+   "h": 1279,
+   "kb": 111
+  },
+  {
+   "key": "c4",
+   "filename": "lxsig-ltc411-c4-x.jpg",
+   "alt": "Torrential Will neoprene roll-up rod sleeve with velcro straps",
+   "w": 2600,
+   "h": 1733,
+   "kb": 362
+  },
+  {
+   "key": "g1",
+   "filename": "lxsig-ltc411-g1-x.jpg",
+   "alt": "Section ends, LTC411-70RL+ 12in1 print and a butt grip with its threaded joint",
+   "w": 1920,
+   "h": 1279,
+   "kb": 167
+  },
+  {
+   "key": "g2",
+   "filename": "lxsig-ltc411-g2-x.jpg",
+   "alt": "Butt section of the LTC411-70RL+ with the Torrential Will label and first guides",
+   "w": 2600,
+   "h": 1733,
+   "kb": 95
+  },
+  {
+   "key": "g4",
+   "filename": "lxsig-ltc411-g4-x.jpg",
+   "alt": "LTC411-70RL+ 12in1 print and the Torrential Will label on the blank",
+   "w": 2600,
+   "h": 1733,
+   "kb": 120
+  }
+ ],
+ "specs": [
+  {
+   "k": "Model",
+   "v": "LTC411-70RL+ 12in1"
+  },
+  {
+   "k": "Lengths",
+   "v": "150 · 160 · 165 · 167.8 · 177.8 · 180.5 · 182.8 · 190.5 · 195.5 · 198.3 · 208.3 · 213.3 cm"
+  },
+  {
+   "k": "Packed length",
+   "v": "47 cm"
+  },
+  {
+   "k": "Parts",
+   "v": "4 rod sections, 2 extension sections, 3 butt grips"
+  },
+  {
+   "k": "Action",
+   "v": "Regular"
+  },
+  {
+   "k": "Power",
+   "v": "Light+"
+  },
+  {
+   "k": "Lure weight",
+   "v": "3–15 g (32 g maximum)"
+  },
+  {
+   "k": "Line",
+   "v": "Up to PE 3"
+  },
+  {
+   "k": "Rod weight",
+   "v": "123–186 g, depending on length"
+  },
+  {
+   "k": "Reel seat",
+   "v": "Fuji TCS (casting)"
+  },
+  {
+   "k": "Guides",
+   "v": "Fuji SiC"
+  },
+  {
+   "k": "Joints",
+   "v": "CNC 7075 aluminium, reverse thread"
+  },
+  {
+   "k": "Balance weights",
+   "v": "3 × 10 g, fitted in the butt"
+  },
+  {
+   "k": "Supplied with",
+   "v": "Neoprene roll-up sleeve"
+  }
+ ],
+ "sig": {
+  "maker": "Torrential Will · Like Thunder",
+  "name": "LTC411-70RL+",
+  "line": "The light casting rod of the series: twelve lengths from 150 to 213.3 cm, packed to 47 cm.",
+  "hero": {
+   "key": "hero",
+   "fit": "frame",
+   "pos": "12% 50%"
+  },
+  "strip": [
+   [
+    "Lengths",
+    "150–213.3 cm"
+   ],
+   [
+    "Packed",
+    "47 cm"
+   ],
+   [
+    "Lure",
+    "3–15 g"
+   ],
+   [
+    "Power",
+    "Light+"
+   ]
+  ],
+  "story": {
+   "title": "In detail",
+   "intro": "The LTC411-70RL+ is the light model in the Like Thunder series of multi-section travel rods, and the first with two extension sections."
+  },
+  "chapters": [
+   {
+    "key": "c1",
+    "title": "Two extensions, three grips, twelve lengths",
+    "body": "The blank is four sections plus two extension sections: a long one with a guide and a short one without. Fit neither, either or both, then choose one of three butt grips.",
+    "body2": "The maker’s intended range runs from one-handed casting of micro lures on streams at the shortest length to long casts on rivers and big water at the longest.",
+    "list": [
+     [
+      "No extension",
+      "150 · 160 · 165 cm"
+     ],
+     [
+      "Short extension",
+      "167.8 · 177.8 · 182.8 cm"
+     ],
+     [
+      "Long extension",
+      "180.5 · 190.5 · 195.5 cm"
+     ],
+     [
+      "Both extensions",
+      "198.3 · 208.3 · 213.3 cm"
+     ]
+    ]
+   },
+   {
+    "key": "c2",
+    "title": "Fuji TCS reel seat",
+    "body": "The casting models use a Fuji TCS trigger seat on a thickened grip. Guides are Fuji SiC along the whole rod."
+   },
+   {
+    "key": "c3",
+    "title": "Butt grips on 7075 aluminium joints",
+    "body": "The joints are CNC-machined 7075 aluminium. The thread is reversed: turn clockwise to loosen and anticlockwise to tighten.",
+    "body2": "Up to three 10 g balance weights fit in the butt to balance the rod against the reel.",
+    "list": [
+     [
+      "Mid grip",
+      "+10 cm"
+     ],
+     [
+      "Long grip",
+      "+15 cm"
+     ],
+     [
+      "Balance weights",
+      "3 × 10 g"
+     ]
+    ]
+   },
+   {
+    "key": "c4",
+    "title": "Packs to 47 cm",
+    "body": "The rod comes in a neoprene roll-up sleeve.",
+    "body2": "Broken down, the longest part is 47 cm."
+   }
+  ],
+  "lengths": {
+   "title": "Choose a length",
+   "intro": "Twelve lengths from the same parts. Rod weight runs from 123 g at the shortest to 186 g at the longest.",
+   "foot": "Lengths are the maker’s figures. The diagram shows which parts are fitted and is not to scale.",
+   "start": 0,
+   "segs": [
+    {
+     "id": "a",
+     "kind": "tip",
+     "f": 38.6
+    },
+    {
+     "id": "b",
+     "kind": "blank",
+     "f": 38.7
+    },
+    {
+     "id": "c",
+     "kind": "blank",
+     "f": 38.7
+    },
+    {
+     "id": "d",
+     "kind": "ext",
+     "f": 30.5
+    },
+    {
+     "id": "e",
+     "kind": "ext",
+     "f": 17.8,
+     "g": 0
+    },
+    {
+     "id": "f",
+     "kind": "blank",
+     "f": 26
+    },
+    {
+     "id": "i",
+     "kind": "grip",
+     "f": 8
+    },
+    {
+     "id": "h",
+     "kind": "grip",
+     "f": 18
+    },
+    {
+     "id": "g",
+     "kind": "grip",
+     "f": 23
+    }
+   ],
+   "items": [
+    {
+     "len": 150,
+     "name": "150 cm",
+     "ft": "4′11″",
+     "use": [
+      "a",
+      "b",
+      "c",
+      "f",
+      "i"
+     ],
+     "ext": "Not fitted",
+     "grip": "Short"
+    },
+    {
+     "len": 160,
+     "name": "160 cm",
+     "ft": "5′3″",
+     "use": [
+      "a",
+      "b",
+      "c",
+      "f",
+      "h"
+     ],
+     "ext": "Not fitted",
+     "grip": "Mid"
+    },
+    {
+     "len": 165,
+     "name": "165 cm",
+     "ft": "5′5″",
+     "use": [
+      "a",
+      "b",
+      "c",
+      "f",
+      "g"
+     ],
+     "ext": "Not fitted",
+     "grip": "Long"
+    },
+    {
+     "len": 167.8,
+     "name": "167.8 cm",
+     "ft": "5′6″",
+     "use": [
+      "a",
+      "b",
+      "c",
+      "f",
+      "e",
+      "i"
+     ],
+     "ext": "Short",
+     "grip": "Short"
+    },
+    {
+     "len": 177.8,
+     "name": "177.8 cm",
+     "ft": "5′10″",
+     "use": [
+      "a",
+      "b",
+      "c",
+      "f",
+      "e",
+      "h"
+     ],
+     "ext": "Short",
+     "grip": "Mid"
+    },
+    {
+     "len": 180.5,
+     "name": "180.5 cm",
+     "ft": "5′11″",
+     "use": [
+      "a",
+      "b",
+      "c",
+      "f",
+      "d",
+      "i"
+     ],
+     "ext": "Long",
+     "grip": "Short"
+    },
+    {
+     "len": 182.8,
+     "name": "182.8 cm",
+     "ft": "6′0″",
+     "use": [
+      "a",
+      "b",
+      "c",
+      "f",
+      "e",
+      "g"
+     ],
+     "ext": "Short",
+     "grip": "Long"
+    },
+    {
+     "len": 190.5,
+     "name": "190.5 cm",
+     "ft": "6′3″",
+     "use": [
+      "a",
+      "b",
+      "c",
+      "f",
+      "d",
+      "h"
+     ],
+     "ext": "Long",
+     "grip": "Mid"
+    },
+    {
+     "len": 195.5,
+     "name": "195.5 cm",
+     "ft": "6′5″",
+     "use": [
+      "a",
+      "b",
+      "c",
+      "f",
+      "d",
+      "g"
+     ],
+     "ext": "Long",
+     "grip": "Long"
+    },
+    {
+     "len": 198.3,
+     "name": "198.3 cm",
+     "ft": "6′6″",
+     "use": [
+      "a",
+      "b",
+      "c",
+      "f",
+      "d",
+      "e",
+      "i"
+     ],
+     "ext": "Short + Long",
+     "grip": "Short"
+    },
+    {
+     "len": 208.3,
+     "name": "208.3 cm",
+     "ft": "6′10″",
+     "use": [
+      "a",
+      "b",
+      "c",
+      "f",
+      "d",
+      "e",
+      "h"
+     ],
+     "ext": "Short + Long",
+     "grip": "Mid"
+    },
+    {
+     "len": 213.3,
+     "name": "213.3 cm",
+     "ft": "7′0″",
+     "use": [
+      "a",
+      "b",
+      "c",
+      "f",
+      "d",
+      "e",
+      "g"
+     ],
+     "ext": "Short + Long",
+     "grip": "Long"
+    }
+   ],
+   "cols": [
+    [
+     "name",
+     "Length"
+    ],
+    [
+     "ft",
+     "Feet and inches"
+    ],
+    [
+     "ext",
+     "Extension"
+    ],
+    [
+     "grip",
+     "Butt grip"
+    ]
+   ],
+   "lap": 8.3
+  },
+  "gallery": {
+   "title": "More photos",
+   "keys": [
+    "g1",
+    "g2",
+    "g4"
+   ]
+  },
+  "specs_note": "Figures are the maker’s published specifications.",
+  "tone": "light"
+ },
+ "sig_light": []
+}

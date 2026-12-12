@@ -1,0 +1,223 @@
+{
+ "input": {
+  "title": "Arisu Black Ops. 610-4 Travel Casting Rod",
+  "handle": "arisu-610-4-black-ops-travel-rod",
+  "vendor": "Black Ops",
+  "productType": "Travel Rod",
+  "status": "DRAFT",
+  "templateSuffix": "signature",
+  "tags": [
+   "Travel Rod",
+   "Arisu",
+   "Black Ops",
+   "standard-freight",
+   "house-range",
+   "Baitcast"
+  ],
+  "descriptionHtml": "<p>The Black Ops. 610-4 is a four-piece casting rod with an extra-fast action, for 3–21 g lures and PE 0.8–1.5 line. It is 2.06 m long, weighs 130 g and packs down to 60.5 cm.</p><ul><li>2.06 m (6′10″), four pieces</li><li>Packed length 60.5 cm</li><li>Lure 3–21 g, line PE 0.8–1.5</li><li>Rod weight 130 g</li><li>Extra-fast action, MMH power</li><li>Fuji SiC guides</li></ul>",
+  "seo": {
+   "title": "Arisu Black Ops. 610-4 Travel Casting Rod",
+   "description": "Black Ops. 610-4 travel casting rod: 2.06 m in four pieces, packs to 60.5 cm, 3–21 g lures, PE 0.8–1.5 line, 130 g. Extra-fast action."
+  },
+  "productOptions": [
+   {
+    "name": "Title",
+    "position": 1,
+    "values": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "optionValues": [
+     {
+      "optionName": "Title",
+      "name": "Default Title"
+     }
+    ],
+    "price": "569.00",
+    "sku": "AR-610-4",
+    "inventoryPolicy": "DENY",
+    "inventoryItem": {
+     "tracked": true,
+     "requiresShipping": true,
+     "measurement": {
+      "weight": {
+       "unit": "KILOGRAMS",
+       "value": 0.6
+      }
+     }
+    },
+    "inventoryQuantities": [
+     {
+      "locationId": "gid://shopify/Location/114439815444",
+      "name": "available",
+      "quantity": 5
+     }
+    ]
+   }
+  ]
+ },
+ "files": [
+  {
+   "key": "p1",
+   "filename": "lxsig-ar610-p1-x.jpg",
+   "alt": "Black Ops. 610-4 travel casting rod: gloss casting reel seat, butt cap and guide sections",
+   "w": 2598,
+   "h": 2600,
+   "kb": 1123
+  },
+  {
+   "key": "hero",
+   "filename": "lxsig-ar610-hero-x.jpg",
+   "alt": "Black Ops. 610-4 butt cap and the blank printed BLACKOPS. resting on a wooden rack",
+   "w": 2600,
+   "h": 1459,
+   "kb": 401
+  },
+  {
+   "key": "c1",
+   "filename": "lxsig-ar610-c1-x.jpg",
+   "alt": "Black Ops. 610-4 butt cap with B. on the ring and the blank printed BLACKOPS.",
+   "w": 2144,
+   "h": 1430,
+   "kb": 350
+  },
+  {
+   "key": "c2",
+   "filename": "lxsig-ar610-c2-x.jpg",
+   "alt": "Black Ops. 610-4 pieces: reel seat, butt cap and guide sections",
+   "w": 2600,
+   "h": 1730,
+   "kb": 764
+  }
+ ],
+ "specs": [
+  {
+   "k": "Model",
+   "v": "610-4"
+  },
+  {
+   "k": "Length",
+   "v": "2.06 m (6′10″)"
+  },
+  {
+   "k": "Pieces",
+   "v": "4"
+  },
+  {
+   "k": "Packed length",
+   "v": "60.5 cm"
+  },
+  {
+   "k": "Lure weight",
+   "v": "3–21 g"
+  },
+  {
+   "k": "Line",
+   "v": "PE 0.8–1.5"
+  },
+  {
+   "k": "Rod weight",
+   "v": "130 g"
+  },
+  {
+   "k": "Action",
+   "v": "Extra-fast (XF)"
+  },
+  {
+   "k": "Power",
+   "v": "MMH"
+  },
+  {
+   "k": "Guides",
+   "v": "Fuji SiC"
+  },
+  {
+   "k": "Handle",
+   "v": "Casting"
+  },
+  {
+   "k": "Blank",
+   "v": "Carbon; the maker’s catalogue page names T1100"
+  }
+ ],
+ "sig": {
+  "maker": "Arisu by Black Ops.",
+  "name": "Black Ops.",
+  "line": "A four-piece casting rod with an extra-fast action, for 3–21 g lures.",
+  "hero": {
+   "key": "hero",
+   "fit": "cover",
+   "pos": "55% 50%"
+  },
+  "strip": [
+   [
+    "Length",
+    "2.06 m"
+   ],
+   [
+    "Pieces",
+    "4"
+   ],
+   [
+    "Packed",
+    "60.5 cm"
+   ],
+   [
+    "Lure",
+    "3–21 g"
+   ]
+  ],
+  "story": {
+   "title": "In detail",
+   "intro": "The 610-4 is 2.06 m long in four pieces and weighs 130 g. The maker rates it MMH power with an extra-fast action, for PE 0.8–1.5 line."
+  },
+  "chapters": [
+   {
+    "key": "c1",
+    "title": "Blank and butt cap",
+    "body": "The blank is printed BLACKOPS. and the butt cap carries 610-4, with a B. on the metal ring.",
+    "list": [
+     [
+      "Power",
+      "MMH"
+     ],
+     [
+      "Action",
+      "Extra-fast (XF)"
+     ],
+     [
+      "Rod weight",
+      "130 g"
+     ]
+    ]
+   },
+   {
+    "key": "c2",
+    "title": "Four pieces, 60.5 cm packed",
+    "body": "The rod comes apart into four pieces and measures 60.5 cm packed.",
+    "list": [
+     [
+      "Length",
+      "2.06 m"
+     ],
+     [
+      "Pieces",
+      "4"
+     ],
+     [
+      "Packed length",
+      "60.5 cm"
+     ]
+    ]
+   }
+  ],
+  "specs_note": "Figures are the maker’s published specifications.",
+  "tone": "night"
+ },
+ "sig_light": []
+}

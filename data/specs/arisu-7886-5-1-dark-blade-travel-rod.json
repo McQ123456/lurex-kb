@@ -1,0 +1,342 @@
+{
+ "input": {
+  "title": "Arisu Dark Blade 7886-5+1 Travel Spinning Rod",
+  "handle": "arisu-7886-5-1-dark-blade-travel-rod",
+  "vendor": "Black Ops",
+  "productType": "Travel Rod",
+  "status": "DRAFT",
+  "templateSuffix": "signature",
+  "tags": [
+   "Travel Rod",
+   "Arisu",
+   "Black Ops",
+   "standard-freight",
+   "house-range",
+   "Spinning"
+  ],
+  "descriptionHtml": "<p>The Dark Blade 7886-5+1 is a five-piece spinning rod with an extension piece. It fishes at 2.31 m (7′8″), or at 2.57 m (8′6″) with the extension fitted. The maker rates it for 5–28 g lures and PE 1–1.5 line, and it packs down to 60 cm.</p><ul><li>2.31 m (7′8″), or 2.57 m (8′6″) with the extension</li><li>Five pieces plus one extension piece</li><li>Packed length 60 cm</li><li>Lure 5–28 g, line PE 1–1.5</li><li>Rod weight 166 g, or 176 g with the extension</li><li>Regular-fast action, medium power</li><li>Fuji SiC guides</li></ul>",
+  "seo": {
+   "title": "Arisu Dark Blade 7886-5+1 Travel Spinning Rod",
+   "description": "Arisu Dark Blade 7886-5+1 travel spinning rod: 2.31 m, or 2.57 m with the extension piece. Packs to 60 cm, 5–28 g lures, PE 1–1.5 line."
+  },
+  "productOptions": [
+   {
+    "name": "Title",
+    "position": 1,
+    "values": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "optionValues": [
+     {
+      "optionName": "Title",
+      "name": "Default Title"
+     }
+    ],
+    "price": "609.00",
+    "sku": "AR-7886-5-1",
+    "inventoryPolicy": "DENY",
+    "inventoryItem": {
+     "tracked": true,
+     "requiresShipping": true,
+     "measurement": {
+      "weight": {
+       "unit": "KILOGRAMS",
+       "value": 0.6
+      }
+     }
+    },
+    "inventoryQuantities": [
+     {
+      "locationId": "gid://shopify/Location/114439815444",
+      "name": "available",
+      "quantity": 0
+     }
+    ]
+   }
+  ]
+ },
+ "files": [
+  {
+   "key": "p1",
+   "filename": "lxsig-ar7886-p1-x.jpg",
+   "alt": "Arisu Dark Blade 7886-5+1 travel spinning rod: butt cap printed 78-86, reel seat and two blanks printed Dark Blade STD",
+   "w": 2600,
+   "h": 2600,
+   "kb": 845
+  },
+  {
+   "key": "hero",
+   "filename": "lxsig-ar7886-hero-x.jpg",
+   "alt": "Arisu Dark Blade 7886-5+1 blanks, butt cap and guide sections fanned out",
+   "w": 2600,
+   "h": 2403,
+   "kb": 729
+  },
+  {
+   "key": "c1",
+   "filename": "lxsig-ar7886-c1-x.jpg",
+   "alt": "Dark Blade butt cap printed 78-86 on the spinning reel seat, with two labelled blanks",
+   "w": 2600,
+   "h": 1730,
+   "kb": 597
+  },
+  {
+   "key": "c2",
+   "filename": "lxsig-ar7886-c2-x.jpg",
+   "alt": "Dark Blade 7886-5+1 butt cap, labelled blank and guide sections",
+   "w": 2600,
+   "h": 1727,
+   "kb": 464
+  },
+  {
+   "key": "g1",
+   "filename": "lxsig-ar7886-g1-x.jpg",
+   "alt": "Grips with butt caps 601-3, 609-4 and 78-86 above blanks labelled Off Record, Ripple and Dark Blade",
+   "w": 2600,
+   "h": 1730,
+   "kb": 440
+  },
+  {
+   "key": "g2",
+   "filename": "lxsig-ar7886-g2-x.jpg",
+   "alt": "Four Arisu blanks: Off Record, Ripple and two Dark Blade sections",
+   "w": 2600,
+   "h": 1505,
+   "kb": 438
+  },
+  {
+   "key": "g3",
+   "filename": "lxsig-ar7886-g3-x.jpg",
+   "alt": "Three Arisu blanks side by side: Off Record EXP, Ripple SST and Dark Blade STD",
+   "w": 2600,
+   "h": 1730,
+   "kb": 519
+  }
+ ],
+ "specs": [
+  {
+   "k": "Model",
+   "v": "7886-5+1 (butt cap printed 78-86)"
+  },
+  {
+   "k": "Length",
+   "v": "2.31 m (7′8″) · 2.57 m (8′6″) with the extension"
+  },
+  {
+   "k": "Pieces",
+   "v": "5 plus 1 extension piece"
+  },
+  {
+   "k": "Packed length",
+   "v": "60 cm"
+  },
+  {
+   "k": "Lure weight",
+   "v": "5–28 g"
+  },
+  {
+   "k": "Line",
+   "v": "PE 1–1.5"
+  },
+  {
+   "k": "Rod weight",
+   "v": "166 g · 176 g with the extension"
+  },
+  {
+   "k": "Action",
+   "v": "Regular-fast (RF)"
+  },
+  {
+   "k": "Power",
+   "v": "Medium (M)"
+  },
+  {
+   "k": "Guides",
+   "v": "Fuji SiC"
+  },
+  {
+   "k": "Handle",
+   "v": "Spinning"
+  },
+  {
+   "k": "Series",
+   "v": "STD"
+  },
+  {
+   "k": "Blank",
+   "v": "Carbon; the maker’s catalogue page names T800 and T1100"
+  }
+ ],
+ "sig": {
+  "maker": "Arisu by Black Ops.",
+  "name": "Dark Blade",
+  "line": "A five-piece spinning rod that fishes at 2.31 m, or at 2.57 m with the extension piece fitted.",
+  "hero": {
+   "key": "hero",
+   "fit": "frame",
+   "pos": "47% 50%"
+  },
+  "strip": [
+   [
+    "Length",
+    "2.31 / 2.57 m"
+   ],
+   [
+    "Pieces",
+    "5+1"
+   ],
+   [
+    "Packed",
+    "60 cm"
+   ],
+   [
+    "Lure",
+    "5–28 g"
+   ]
+  ],
+  "story": {
+   "title": "In detail",
+   "intro": "The 7886-5+1 is a spinning rod for 5–28 g lures and PE 1–1.5 line. The maker rates it medium power with a regular-fast action."
+  },
+  "chapters": [
+   {
+    "key": "c1",
+    "title": "Blank and butt cap",
+    "body": "The blank sections are printed Arisu Dark Blade with the STD series mark. The butt cap is printed 78-86, the two lengths in feet and inches.",
+    "list": [
+     [
+      "Series",
+      "STD"
+     ],
+     [
+      "Power",
+      "Medium (M)"
+     ],
+     [
+      "Action",
+      "Regular-fast (RF)"
+     ]
+    ]
+   },
+   {
+    "key": "c2",
+    "title": "Five pieces and an extension",
+    "body": "The rod is five pieces plus one extension piece, and measures 60 cm packed.",
+    "list": [
+     [
+      "Pieces",
+      "5+1"
+     ],
+     [
+      "Packed length",
+      "60 cm"
+     ]
+    ]
+   }
+  ],
+  "lengths": {
+   "title": "Two lengths",
+   "intro": "Without the extension piece the rod is 231 cm and 166 g. With it fitted the rod is 257 cm and 176 g. The maker’s model code gives the two lengths as 7′8″ and 8′6″.",
+   "foot": "Lengths and weights are the maker’s figures. The diagram shows which parts are fitted and is not to scale.",
+   "start": 0,
+   "segs": [
+    {
+     "id": "a",
+     "kind": "tip",
+     "f": 46
+    },
+    {
+     "id": "b",
+     "kind": "blank",
+     "f": 46
+    },
+    {
+     "id": "c",
+     "kind": "blank",
+     "f": 46
+    },
+    {
+     "id": "d",
+     "kind": "blank",
+     "f": 46
+    },
+    {
+     "id": "x",
+     "kind": "ext",
+     "f": 26
+    },
+    {
+     "id": "e",
+     "kind": "blank",
+     "f": 47
+    }
+   ],
+   "items": [
+    {
+     "len": 231,
+     "name": "231 cm",
+     "ft": "7′8″",
+     "use": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e"
+     ],
+     "ext": "Not fitted",
+     "weight": "166 g"
+    },
+    {
+     "len": 257,
+     "name": "257 cm",
+     "ft": "8′6″",
+     "use": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "x",
+      "e"
+     ],
+     "ext": "Fitted",
+     "weight": "176 g"
+    }
+   ],
+   "cols": [
+    [
+     "name",
+     "Length"
+    ],
+    [
+     "ft",
+     "Nominal length"
+    ],
+    [
+     "ext",
+     "Extension"
+    ],
+    [
+     "weight",
+     "Rod weight"
+    ]
+   ]
+  },
+  "gallery": {
+   "title": "More photos",
+   "keys": [
+    "g1",
+    "g2",
+    "g3"
+   ]
+  },
+  "specs_note": "Figures are the maker’s published specifications.",
+  "tone": "night"
+ },
+ "sig_light": []
+}

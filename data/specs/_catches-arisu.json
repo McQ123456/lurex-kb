@@ -1,0 +1,222 @@
+[
+ {
+  "n": 1,
+  "filename": "arisu-field-01-barramundi-deck.jpg",
+  "w": 2400,
+  "h": 1762,
+  "kb": 1101,
+  "cap": "Barramundi",
+  "model": "The Caster 710-5",
+  "group": "ar710",
+  "alt": "Barramundi on a boat deck beside the Arisu The Caster 710-5 and a soft plastic lure"
+ },
+ {
+  "n": 2,
+  "filename": "arisu-field-02-barramundi-mat.jpg",
+  "w": 2400,
+  "h": 1872,
+  "kb": 1150,
+  "cap": "Barramundi",
+  "model": "The Caster 710-5",
+  "group": "ar710",
+  "alt": "Barramundi on a measuring mat on a boat deck beside the Arisu The Caster 710-5"
+ },
+ {
+  "n": 3,
+  "filename": "arisu-field-03-barramundi-deck-2.jpg",
+  "w": 1653,
+  "h": 2400,
+  "kb": 1077,
+  "cap": "Barramundi",
+  "model": "The Caster 710-5",
+  "group": "ar710",
+  "alt": "Barramundi on a boat deck beside the Arisu The Caster 710-5"
+ },
+ {
+  "n": 4,
+  "filename": "arisu-field-04-barramundi-mat-2.jpg",
+  "w": 1800,
+  "h": 2400,
+  "kb": 1271,
+  "cap": "Barramundi",
+  "model": "The Caster 710-5",
+  "group": "ar710",
+  "alt": "Barramundi of about one metre on a measuring mat beside the Arisu The Caster 710-5"
+ },
+ {
+  "n": 5,
+  "filename": "arisu-field-05-barramundi-angler.jpg",
+  "w": 2400,
+  "h": 1973,
+  "kb": 835,
+  "cap": "Barramundi",
+  "model": "",
+  "group": null,
+  "alt": "Angler kneeling on a boat holding a large barramundi"
+ },
+ {
+  "n": 6,
+  "filename": "arisu-field-06-barramundi-grass.jpg",
+  "w": 1555,
+  "h": 900,
+  "kb": 539,
+  "cap": "Barramundi",
+  "model": "The Magician 611-4",
+  "group": "ar611",
+  "alt": "Barramundi on grass beside the Arisu 611-4 with a baitcast reel and a lure"
+ },
+ {
+  "n": 7,
+  "filename": "arisu-field-07-trevally.jpg",
+  "w": 2400,
+  "h": 1458,
+  "kb": 584,
+  "cap": "Trevally",
+  "model": "The Magician 611-4",
+  "group": "ar611",
+  "alt": "Trevally held over a kayak beside the Arisu The Magician 611-4 fitted with a spinning reel"
+ },
+ {
+  "n": 8,
+  "filename": "arisu-field-08-snakehead-lake.jpg",
+  "w": 1536,
+  "h": 2048,
+  "kb": 402,
+  "cap": "Snakehead",
+  "model": "The Magician 611-4",
+  "group": "ar611",
+  "alt": "Angler standing in a lake with a large snakehead and the Arisu The Magician 611-4 with a baitcast reel"
+ },
+ {
+  "n": 9,
+  "filename": "arisu-field-09-snakehead-ground.jpg",
+  "w": 1728,
+  "h": 1126,
+  "kb": 624,
+  "cap": "Snakehead",
+  "model": "The Magician 611-4",
+  "group": "ar611",
+  "alt": "Small snakehead on the ground beside the Arisu 611-4"
+ },
+ {
+  "n": 10,
+  "filename": "arisu-field-10-snakehead-grass.jpg",
+  "w": 718,
+  "h": 960,
+  "kb": 205,
+  "cap": "Snakehead",
+  "model": "The Magician 611-4",
+  "group": "ar611",
+  "alt": "Snakehead on grass beside the Arisu 611-4 with a baitcast reel"
+ },
+ {
+  "n": 11,
+  "filename": "arisu-field-11-snakehead-boat.jpg",
+  "w": 1107,
+  "h": 1602,
+  "kb": 274,
+  "cap": "Snakehead",
+  "model": "The Caster 710-5",
+  "group": "ar710",
+  "alt": "Angler on a boat holding a large snakehead beside the Arisu The Caster 710-5 with a baitcast reel"
+ },
+ {
+  "n": 12,
+  "filename": "arisu-field-12-barracuda.jpg",
+  "w": 1706,
+  "h": 1280,
+  "kb": 463,
+  "cap": "Barracuda",
+  "model": "The Caster 710-5",
+  "group": "ar710",
+  "alt": "Barracuda on rocks at night beside the Arisu 710-5"
+ },
+ {
+  "n": 13,
+  "filename": "arisu-field-13-mahi-mahi.jpg",
+  "w": 1280,
+  "h": 2276,
+  "kb": 540,
+  "cap": "Mahi mahi",
+  "model": "The Caster 710-5",
+  "group": "ar710",
+  "alt": "Mahi mahi on a boat deck beside the Arisu 710-5 with a baitcast reel"
+ },
+ {
+  "n": 14,
+  "filename": "arisu-field-14-mangrove-jack.jpg",
+  "w": 2400,
+  "h": 1451,
+  "kb": 1011,
+  "cap": "Mangrove jack",
+  "model": "",
+  "group": null,
+  "alt": "Mangrove jack on rock with a pencil lure, beside an Arisu rod with a baitcast reel"
+ },
+ {
+  "n": 15,
+  "filename": "arisu-field-15-stream.jpg",
+  "w": 2400,
+  "h": 1600,
+  "kb": 903,
+  "cap": "",
+  "model": "Moonless 603-4",
+  "group": "ar603",
+  "alt": "River fish held in a fish grip in a stream beside the Arisu Moonless 603-4 with a baitcast reel"
+ },
+ {
+  "n": 16,
+  "filename": "arisu-field-16-stream-2.jpg",
+  "w": 2400,
+  "h": 1600,
+  "kb": 685,
+  "cap": "",
+  "model": "Moonless 603-4",
+  "group": "ar603",
+  "alt": "River fish in a shallow stream beside the Arisu Moonless 603-4 with a baitcast reel and a spoon"
+ },
+ {
+  "n": 17,
+  "filename": "arisu-field-17-snakehead-mat.jpg",
+  "w": 2048,
+  "h": 1536,
+  "kb": 635,
+  "cap": "Snakehead",
+  "model": "Ripple 609-4",
+  "group": "ar609",
+  "alt": "Snakehead on a measuring mat beside the Arisu Ripple 609-4 with a baitcast reel"
+ },
+ {
+  "n": 18,
+  "filename": "arisu-field-18-river.jpg",
+  "w": 2400,
+  "h": 1600,
+  "kb": 589,
+  "cap": "",
+  "model": "",
+  "group": null,
+  "alt": "Angler waist-deep in a river holding a large fish, with a baitcast rod"
+ },
+ {
+  "n": 19,
+  "filename": "arisu-field-19-bank.jpg",
+  "w": 1800,
+  "h": 2400,
+  "kb": 841,
+  "cap": "",
+  "model": "",
+  "group": null,
+  "alt": "Angler on a grass bank holding a large-scaled fish and a baitcast rod"
+ },
+ {
+  "n": 20,
+  "filename": "arisu-field-20-reeds.jpg",
+  "w": 1600,
+  "h": 2400,
+  "kb": 678,
+  "cap": "",
+  "model": "",
+  "group": null,
+  "alt": "Angler walking through reeds with a Black Ops. rod tube on a backpack"
+ }
+]

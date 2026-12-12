@@ -1,0 +1,6 @@
+site/
+data/shop/
+data/img/
+check-report.md
+__pycache__/
+.DS_Store

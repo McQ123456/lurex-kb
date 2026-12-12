@@ -1,0 +1,191 @@
+{
+ "input": {
+  "title": "Arisu Dark Stingers 503-4 Travel Spinning Rod",
+  "handle": "arisu-503-4-dark-stingers-travel-rod",
+  "vendor": "Black Ops",
+  "productType": "Travel Rod",
+  "status": "DRAFT",
+  "templateSuffix": "signature",
+  "tags": [
+   "Travel Rod",
+   "Arisu",
+   "Black Ops",
+   "standard-freight",
+   "house-range",
+   "Spinning"
+  ],
+  "descriptionHtml": "<p>The Dark Stingers 503-4 is a four-piece spinning rod for 1–8 g lures. At 1.61 m it is the shortest rod in the Arisu range, and it packs down to 44 cm.</p><ul><li>1.61 m (5′3″), four pieces</li><li>Packed length 44 cm</li><li>Lure 1–8 g, line PE 0.4–0.8</li><li>Rod weight 65 g</li><li>Fast action, light power</li><li>Fuji SiC and Fuji Titanium SiC guides</li></ul>",
+  "seo": {
+   "title": "Arisu Dark Stingers 503-4 Travel Spinning Rod",
+   "description": "Arisu Dark Stingers 503-4 travel spinning rod: 1.61 m in four pieces, packs to 44 cm, 1–8 g lures, PE 0.4–0.8 line, 65 g. Fast action, light power."
+  },
+  "productOptions": [
+   {
+    "name": "Title",
+    "position": 1,
+    "values": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "optionValues": [
+     {
+      "optionName": "Title",
+      "name": "Default Title"
+     }
+    ],
+    "price": "399.00",
+    "sku": "AR-503-4",
+    "inventoryPolicy": "DENY",
+    "inventoryItem": {
+     "tracked": true,
+     "requiresShipping": true,
+     "measurement": {
+      "weight": {
+       "unit": "KILOGRAMS",
+       "value": 0.6
+      }
+     }
+    },
+    "inventoryQuantities": [
+     {
+      "locationId": "gid://shopify/Location/114439815444",
+      "name": "available",
+      "quantity": 6
+     }
+    ]
+   }
+  ]
+ },
+ "files": [
+  {
+   "key": "p1",
+   "filename": "lxsig-ar503-p1-x.jpg",
+   "alt": "Arisu Dark Stingers 503-4 travel spinning rod, four pieces laid out",
+   "w": 1600,
+   "h": 1600,
+   "kb": 49
+  },
+  {
+   "key": "p2",
+   "filename": "lxsig-ar503-p2-x.jpg",
+   "alt": "Hand holding the grip of the Arisu Dark Stingers 503-4",
+   "w": 1080,
+   "h": 576,
+   "kb": 23
+  },
+  {
+   "key": "p3",
+   "filename": "lxsig-ar503-p3-x.jpg",
+   "alt": "Rod bag printed Arisu Dark Stingers 503-4, PE 0.4 to 0.8, lure 1 to 8 g, beside a rod tube",
+   "w": 1080,
+   "h": 534,
+   "kb": 48
+  },
+  {
+   "key": "p4",
+   "filename": "lxsig-ar503-p4-x.jpg",
+   "alt": "Clear Black Ops. rod tube, rod bag printed Arisu Dark Stingers 503-4 and a card",
+   "w": 1080,
+   "h": 492,
+   "kb": 40
+  },
+  {
+   "key": "p5",
+   "filename": "lxsig-ar503-p5-x.jpg",
+   "alt": "Guide ring on a Fuji frame, from the maker’s Dark Stingers 503-4 catalogue page",
+   "w": 1080,
+   "h": 500,
+   "kb": 11
+  },
+  {
+   "key": "hero",
+   "filename": "lxsig-ar503-hero-x.jpg",
+   "alt": "Grip, reel seat and butt ends of the four pieces of the Arisu Dark Stingers 503-4",
+   "w": 972,
+   "h": 776,
+   "kb": 32
+  }
+ ],
+ "specs": [
+  {
+   "k": "Model",
+   "v": "503-4"
+  },
+  {
+   "k": "Length",
+   "v": "1.61 m (5′3″)"
+  },
+  {
+   "k": "Pieces",
+   "v": "4"
+  },
+  {
+   "k": "Packed length",
+   "v": "44 cm"
+  },
+  {
+   "k": "Lure weight",
+   "v": "1–8 g"
+  },
+  {
+   "k": "Line",
+   "v": "PE 0.4–0.8"
+  },
+  {
+   "k": "Rod weight",
+   "v": "65 g"
+  },
+  {
+   "k": "Action",
+   "v": "Fast (F)"
+  },
+  {
+   "k": "Power",
+   "v": "Light (L)"
+  },
+  {
+   "k": "Guides",
+   "v": "Fuji SiC and Fuji Titanium SiC"
+  },
+  {
+   "k": "Handle",
+   "v": "Spinning"
+  }
+ ],
+ "sig": {
+  "maker": "Arisu by Black Ops.",
+  "name": "Dark Stingers",
+  "line": "A 1.61 m four-piece spinning rod for 1–8 g lures that packs down to 44 cm.",
+  "hero": {
+   "key": "hero",
+   "fit": "frame",
+   "pos": "50% 50%"
+  },
+  "strip": [
+   [
+    "Length",
+    "1.61 m"
+   ],
+   [
+    "Pieces",
+    "4"
+   ],
+   [
+    "Packed",
+    "44 cm"
+   ],
+   [
+    "Lure",
+    "1–8 g"
+   ]
+  ],
+  "specs_note": "Figures are the maker’s published specifications.",
+  "tone": "night"
+ },
+ "sig_light": []
+}

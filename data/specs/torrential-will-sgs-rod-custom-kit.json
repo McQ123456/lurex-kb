@@ -1,0 +1,187 @@
+{
+ "input": {
+  "title": "Torrential Will SGS Rod Custom Kit",
+  "handle": "torrential-will-sgs-rod-custom-kit",
+  "vendor": "Torrential Will",
+  "productType": "Grip Extension Kit",
+  "status": "DRAFT",
+  "templateSuffix": "signature",
+  "tags": [
+   "Torrential Will",
+   "Like Thunder",
+   "Rod Accessory",
+   "house-range"
+  ],
+  "descriptionHtml": "<p>The SGS Rod Custom Kit is a threaded grip spacer in the Like Thunder range. SGS stands for Shift-Lock Grip System. The spacer screws in between the rear grip and the butt grip and changes the grip length by 2.6 cm, about one inch, without changing to another butt grip.</p><ul><li>Adjustment: 2.6 cm (about 1 inch)</li><li>7075 aluminium alloy and EVA</li><li>Screws in between the rear grip and the butt grip</li></ul>",
+  "seo": {
+   "title": "Torrential Will SGS Rod Custom Kit",
+   "description": "Torrential Will SGS Rod Custom Kit: a threaded grip spacer in the Like Thunder range. Changes grip length by 2.6 cm. 7075 aluminium alloy and EVA."
+  },
+  "productOptions": [
+   {
+    "name": "Title",
+    "position": 1,
+    "values": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "optionValues": [
+     {
+      "optionName": "Title",
+      "name": "Default Title"
+     }
+    ],
+    "price": "39.95",
+    "sku": "TW-SGS",
+    "inventoryPolicy": "DENY",
+    "inventoryItem": {
+     "tracked": true,
+     "requiresShipping": true,
+     "measurement": {
+      "weight": {
+       "unit": "KILOGRAMS",
+       "value": 0.1
+      }
+     }
+    },
+    "inventoryQuantities": [
+     {
+      "locationId": "gid://shopify/Location/114439815444",
+      "name": "available",
+      "quantity": 10
+     }
+    ]
+   }
+  ]
+ },
+ "files": [
+  {
+   "key": "p1",
+   "filename": "lxsig-sgs-p1-x.jpg",
+   "alt": "Torrential Will SGS Rod Custom Kit: EVA grip spacer with threaded stud",
+   "w": 2000,
+   "h": 2000,
+   "kb": 122
+  },
+  {
+   "key": "p2",
+   "filename": "lxsig-sgs-p2-x.jpg",
+   "alt": "SGS spacer in its retail bag with Torrential Will header card, and a loose spacer beside it",
+   "w": 2600,
+   "h": 1733,
+   "kb": 381
+  },
+  {
+   "key": "hero",
+   "filename": "lxsig-sgs-hero-x.jpg",
+   "alt": "SGS spacer lined up between a rear grip and a butt grip",
+   "w": 2600,
+   "h": 1865,
+   "kb": 290
+  },
+  {
+   "key": "c1",
+   "filename": "lxsig-sgs-c1-x.jpg",
+   "alt": "SGS spacer and its threaded joints, close up between the two grips",
+   "w": 2408,
+   "h": 1602,
+   "kb": 388
+  },
+  {
+   "key": "c2",
+   "filename": "lxsig-sgs-c2-x.jpg",
+   "alt": "SGS spacer standing on end beside a Torrential Will sticker",
+   "w": 2600,
+   "h": 1733,
+   "kb": 212
+  }
+ ],
+ "specs": [
+  {
+   "k": "Name",
+   "v": "SGS Rod Custom Kit"
+  },
+  {
+   "k": "SGS",
+   "v": "Shift-Lock Grip System"
+  },
+  {
+   "k": "Adjustment",
+   "v": "2.6 cm (about 1 inch)"
+  },
+  {
+   "k": "Materials",
+   "v": "7075 aluminium alloy, EVA"
+  },
+  {
+   "k": "Position",
+   "v": "Between the rear grip and the butt grip"
+  },
+  {
+   "k": "Series",
+   "v": "Like Thunder"
+  }
+ ],
+ "sig": {
+  "maker": "Torrential Will · Like Thunder",
+  "name": "SGS Rod Custom Kit",
+  "line": "A threaded grip spacer that changes the grip length by 2.6 cm without changing to another butt grip.",
+  "hero": {
+   "key": "hero",
+   "fit": "frame",
+   "pos": "45% 50%"
+  },
+  "strip": [
+   [
+    "Adjustment",
+    "2.6 cm"
+   ],
+   [
+    "Materials",
+    "7075 alloy · EVA"
+   ],
+   [
+    "System",
+    "Shift-Lock Grip"
+   ],
+   [
+    "Series",
+    "Like Thunder"
+   ]
+  ],
+  "story": {
+   "title": "In detail",
+   "intro": "SGS stands for Shift-Lock Grip System. The maker describes it as a quicker and finer way to adjust grip length than changing to another butt grip."
+  },
+  "chapters": [
+   {
+    "key": "c1",
+    "title": "Between the rear grip and the butt grip",
+    "body": "The spacer has a threaded stud at one end and a threaded hole at the other. It screws into the rear grip, and the butt grip screws into it.",
+    "list": [
+     [
+      "Adjustment",
+      "2.6 cm"
+     ],
+     [
+      "In inches",
+      "About 1 inch"
+     ]
+    ]
+   },
+   {
+    "key": "c2",
+    "title": "7075 aluminium and EVA",
+    "body": "The kit is made of 7075 aluminium alloy and EVA. The maker describes it as light while keeping strength and durability."
+   }
+  ],
+  "specs_note": "Figures are the maker’s published specifications.",
+  "tone": "light"
+ },
+ "sig_light": []
+}

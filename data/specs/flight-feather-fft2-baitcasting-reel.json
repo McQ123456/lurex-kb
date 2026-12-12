@@ -1,0 +1,342 @@
+{
+ "input": {
+  "title": "Flight Feather × Traveler FFT2 Baitcasting Reel",
+  "handle": "flight-feather-fft2-baitcasting-reel",
+  "vendor": "Flight Feather",
+  "productType": "Baitcast Reel",
+  "status": "DRAFT",
+  "templateSuffix": "signature",
+  "tags": [
+   "bass-freshwater",
+   "Baitcast",
+   "Flight Feather",
+   "Traveler",
+   "FFT2",
+   "house-range"
+  ],
+  "descriptionHtml": "<p>The FFT2 is the base model of the FFT2 family: a 150 g magnesium-alloy baitcasting reel with a 33 mm spool and 6.5 kg of drag. It comes in 8.2:1 or 5.8:1 gearing.</p><ul><li>150 g, 33 mm spool (6.2 g without bearings)</li><li>Max drag 6.5 kg</li><li>8.2:1 (85 cm per turn) or 5.8:1 (60 cm per turn)</li><li>Holds PE 1.5 / 200 m, PE 2 / 150 m or PE 3 / 100 m</li><li>95 mm carbon handle, EVA knobs</li><li>Fresh and salt water</li></ul>",
+  "seo": {
+   "title": "Flight Feather × Traveler FFT2 Baitcasting Reel",
+   "description": "FFT2 baitcaster: 150 g magnesium body, 33 mm spool, 6.5 kg drag, 8.2:1 or 5.8:1 gearing. Left- and right-hand models, shipped Australia-wide."
+  },
+  "productOptions": [
+   {
+    "name": "Gear ratio",
+    "position": 1,
+    "values": [
+     {
+      "name": "5.8:1 (335D)"
+     },
+     {
+      "name": "8.2:1 (338D)"
+     }
+    ]
+   },
+   {
+    "name": "Handle",
+    "position": 2,
+    "values": [
+     {
+      "name": "Left hand"
+     },
+     {
+      "name": "Right hand"
+     }
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "optionValues": [
+     {
+      "optionName": "Gear ratio",
+      "name": "5.8:1 (335D)"
+     },
+     {
+      "optionName": "Handle",
+      "name": "Left hand"
+     }
+    ],
+    "price": "459.00",
+    "sku": "FF-FFT2-335D-L",
+    "inventoryPolicy": "DENY",
+    "inventoryItem": {
+     "tracked": true,
+     "requiresShipping": true,
+     "measurement": {
+      "weight": {
+       "unit": "KILOGRAMS",
+       "value": 0.45
+      }
+     }
+    },
+    "inventoryQuantities": [
+     {
+      "locationId": "gid://shopify/Location/114439815444",
+      "name": "available",
+      "quantity": 5
+     }
+    ]
+   },
+   {
+    "optionValues": [
+     {
+      "optionName": "Gear ratio",
+      "name": "5.8:1 (335D)"
+     },
+     {
+      "optionName": "Handle",
+      "name": "Right hand"
+     }
+    ],
+    "price": "459.00",
+    "sku": "FF-FFT2-335D-R",
+    "inventoryPolicy": "DENY",
+    "inventoryItem": {
+     "tracked": true,
+     "requiresShipping": true,
+     "measurement": {
+      "weight": {
+       "unit": "KILOGRAMS",
+       "value": 0.45
+      }
+     }
+    },
+    "inventoryQuantities": [
+     {
+      "locationId": "gid://shopify/Location/114439815444",
+      "name": "available",
+      "quantity": 2
+     }
+    ]
+   },
+   {
+    "optionValues": [
+     {
+      "optionName": "Gear ratio",
+      "name": "8.2:1 (338D)"
+     },
+     {
+      "optionName": "Handle",
+      "name": "Left hand"
+     }
+    ],
+    "price": "459.00",
+    "sku": "FF-FFT2-338D-L",
+    "inventoryPolicy": "DENY",
+    "inventoryItem": {
+     "tracked": true,
+     "requiresShipping": true,
+     "measurement": {
+      "weight": {
+       "unit": "KILOGRAMS",
+       "value": 0.45
+      }
+     }
+    },
+    "inventoryQuantities": [
+     {
+      "locationId": "gid://shopify/Location/114439815444",
+      "name": "available",
+      "quantity": 3
+     }
+    ]
+   }
+  ]
+ },
+ "files": [
+  {
+   "key": "p1",
+   "filename": "lxsig-fft2-p1-x.jpg",
+   "alt": "Flight Feather × Traveler FFT2 baitcasting reel on a display stand, handle side",
+   "w": 2000,
+   "h": 2000,
+   "kb": 205
+  },
+  {
+   "key": "p2",
+   "filename": "lxsig-fft2-p2-x.jpg",
+   "alt": "FFT2 frame, black spool and side plate with the F logo",
+   "w": 1688,
+   "h": 1210,
+   "kb": 181
+  },
+  {
+   "key": "p3",
+   "filename": "lxsig-fft2-p3-x.jpg",
+   "alt": "FFT2 carbon handle arm with the 8.2 gear-ratio mark, drag star and EVA knobs",
+   "w": 2000,
+   "h": 1999,
+   "kb": 227
+  },
+  {
+   "key": "hero",
+   "filename": "lxsig-fft2-hero-x.jpg",
+   "alt": "FFT2 baitcasting reel in the maker’s key visual, FFT2 lettering behind it",
+   "w": 1600,
+   "h": 1460,
+   "kb": 260
+  },
+  {
+   "key": "c1",
+   "filename": "lxsig-fft2-c1-x.jpg",
+   "alt": "FFT2 frame and black spool, detail of the maker’s key visual",
+   "w": 1024,
+   "h": 682,
+   "kb": 106
+  },
+  {
+   "key": "c2",
+   "filename": "lxsig-fft2-c2-x.jpg",
+   "alt": "FFT2 carbon handle, drag star and EVA knobs",
+   "w": 1194,
+   "h": 1194,
+   "kb": 164
+  },
+  {
+   "key": "c3",
+   "filename": "lxsig-fft2-c3-x.jpg",
+   "alt": "FFT2 seen from the side: gear-side housing, drag star and handle",
+   "w": 1200,
+   "h": 800,
+   "kb": 53
+  }
+ ],
+ "specs": [
+  {
+   "k": "Weight",
+   "v": "150 g"
+  },
+  {
+   "k": "Gear ratio",
+   "v": "8.2:1 or 5.8:1"
+  },
+  {
+   "k": "Retrieve per handle turn",
+   "v": "85 cm (8.2:1) · 60 cm (5.8:1)"
+  },
+  {
+   "k": "Max drag",
+   "v": "6.5 kg"
+  },
+  {
+   "k": "Bearings",
+   "v": "11+1"
+  },
+  {
+   "k": "Spool",
+   "v": "33 mm, 6.2 g without bearings"
+  },
+  {
+   "k": "Braid capacity",
+   "v": "PE 1.5 / 200 m · PE 2 / 150 m · PE 3 / 100 m"
+  },
+  {
+   "k": "Handle",
+   "v": "95 mm carbon, 4 mm thick, EVA knobs"
+  },
+  {
+   "k": "Body",
+   "v": "Magnesium alloy, X4 surface treatment"
+  },
+  {
+   "k": "Gears",
+   "v": "Armor Gear 1.1"
+  },
+  {
+   "k": "Stability system",
+   "v": "Taishan 2.0SE"
+  },
+  {
+   "k": "Water",
+   "v": "Fresh and salt; rinse after salt water"
+  }
+ ],
+ "sig": {
+  "maker": "Flight Feather × Traveler",
+  "name": "FFT2",
+  "line": "A 150 g magnesium baitcaster with a 33 mm spool and 6.5 kg of drag.",
+  "hero": {
+   "key": "hero",
+   "fit": "side",
+   "pos": "58% 46%"
+  },
+  "strip": [
+   [
+    "Weight",
+    "150 g"
+   ],
+   [
+    "Max drag",
+    "6.5 kg"
+   ],
+   [
+    "Gear ratio",
+    "8.2 or 5.8"
+   ],
+   [
+    "Spool",
+    "33 mm"
+   ]
+  ],
+  "story": {
+   "title": "In detail",
+   "intro": "The FFT2 is the base model of the family. At 150 g it is 15 g lighter than the FFT2 HD, with a 6.2 g spool in place of the HD’s 10.1 g."
+  },
+  "chapters": [
+   {
+    "key": "c1",
+    "title": "A 33 mm spool at 6.2 g",
+    "body": "The spool is 33 mm across and weighs 6.2 g without bearings. It takes 200 m of PE 1.5, 150 m of PE 2 or 100 m of PE 3.",
+    "list": [
+     [
+      "Spool diameter",
+      "33 mm"
+     ],
+     [
+      "Spool weight",
+      "6.2 g"
+     ],
+     [
+      "Max drag",
+      "6.5 kg"
+     ]
+    ]
+   },
+   {
+    "key": "c2",
+    "ar": "1/1",
+    "title": "Carbon handle, 95 mm",
+    "body": "The handle arm is 4 mm-thick carbon, 95 mm long, with EVA knobs.",
+    "body2": "Two gear ratios are stocked: 8.2:1 retrieves 85 cm per handle turn and 5.8:1 retrieves 60 cm.",
+    "list": [
+     [
+      "Handle length",
+      "95 mm"
+     ],
+     [
+      "8.2:1",
+      "85 cm per turn"
+     ],
+     [
+      "5.8:1",
+      "60 cm per turn"
+     ]
+    ]
+   },
+   {
+    "key": "c3",
+    "title": "Magnesium body, reworked gearbox",
+    "body": "The body is magnesium alloy with the maker’s X4 surface treatment, rated for fresh and salt water. Rinse it with fresh water after salt use and let it dry.",
+    "body2": "According to the maker’s test data the gearbox is 25% stronger and 60% stiffer than the first-generation FF01."
+   }
+  ],
+  "specs_note": "Figures are the maker’s published specifications.",
+  "tone": "night"
+ },
+ "sig_light": [
+  "p1",
+  "p2",
+  "p3"
+ ]
+}

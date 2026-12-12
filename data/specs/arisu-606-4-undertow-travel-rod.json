@@ -1,0 +1,205 @@
+{
+ "input": {
+  "title": "Arisu Undertow 606-4 Travel Spinning Rod",
+  "handle": "arisu-606-4-undertow-travel-rod",
+  "vendor": "Black Ops",
+  "productType": "Travel Rod",
+  "status": "DRAFT",
+  "templateSuffix": "signature",
+  "tags": [
+   "Travel Rod",
+   "Arisu",
+   "Black Ops",
+   "standard-freight",
+   "house-range",
+   "Spinning"
+  ],
+  "descriptionHtml": "<p>The Undertow 606-4 is a four-piece spinning rod for 2–18 g lures, with a regular-fast action. It is 1.98 m long, weighs 110 g and packs down to 57 cm.</p><ul><li>1.98 m (6′6″), four pieces</li><li>Packed length 57 cm</li><li>Lure 2–18 g, line PE 0.8–1.2</li><li>Rod weight 110 g</li><li>Regular-fast action, MLM power</li><li>Fuji SiC guides</li></ul>",
+  "seo": {
+   "title": "Arisu Undertow 606-4 Travel Spinning Rod",
+   "description": "Arisu Undertow 606-4 travel spinning rod: 1.98 m in four pieces, packs to 57 cm, 2–18 g lures, PE 0.8–1.2 line, 110 g. Regular-fast action."
+  },
+  "productOptions": [
+   {
+    "name": "Title",
+    "position": 1,
+    "values": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "optionValues": [
+     {
+      "optionName": "Title",
+      "name": "Default Title"
+     }
+    ],
+    "price": "489.00",
+    "sku": "AR-606-4",
+    "inventoryPolicy": "DENY",
+    "inventoryItem": {
+     "tracked": true,
+     "requiresShipping": true,
+     "measurement": {
+      "weight": {
+       "unit": "KILOGRAMS",
+       "value": 0.6
+      }
+     }
+    },
+    "inventoryQuantities": [
+     {
+      "locationId": "gid://shopify/Location/114439815444",
+      "name": "available",
+      "quantity": 15
+     }
+    ]
+   }
+  ]
+ },
+ "files": [
+  {
+   "key": "p1",
+   "filename": "lxsig-ar606-p1-x.jpg",
+   "alt": "Arisu Undertow 606-4 travel spinning rod: butt cap printed 606-4S and labelled blank",
+   "w": 2598,
+   "h": 2600,
+   "kb": 517
+  },
+  {
+   "key": "hero",
+   "filename": "lxsig-ar606-hero-x.jpg",
+   "alt": "Arisu Undertow spinning reel seat and butt cap printed 606-4S on a gloss surface",
+   "w": 2600,
+   "h": 2080,
+   "kb": 392
+  },
+  {
+   "key": "c1",
+   "filename": "lxsig-ar606-c1-x.jpg",
+   "alt": "The four pieces of the Arisu Undertow 606-4 laid out",
+   "w": 1350,
+   "h": 900,
+   "kb": 33
+  },
+  {
+   "key": "c2",
+   "filename": "lxsig-ar606-c2-x.jpg",
+   "alt": "Butt cap printed 606-4S above the blank printed Arisu Undertow",
+   "w": 2600,
+   "h": 1730,
+   "kb": 374
+  }
+ ],
+ "specs": [
+  {
+   "k": "Model",
+   "v": "606-4 (butt cap printed 606-4S)"
+  },
+  {
+   "k": "Length",
+   "v": "1.98 m (6′6″)"
+  },
+  {
+   "k": "Pieces",
+   "v": "4"
+  },
+  {
+   "k": "Packed length",
+   "v": "57 cm"
+  },
+  {
+   "k": "Lure weight",
+   "v": "2–18 g"
+  },
+  {
+   "k": "Line",
+   "v": "PE 0.8–1.2"
+  },
+  {
+   "k": "Rod weight",
+   "v": "110 g"
+  },
+  {
+   "k": "Action",
+   "v": "Regular-fast (RF)"
+  },
+  {
+   "k": "Power",
+   "v": "MLM"
+  },
+  {
+   "k": "Guides",
+   "v": "Fuji SiC"
+  },
+  {
+   "k": "Handle",
+   "v": "Spinning"
+  }
+ ],
+ "sig": {
+  "maker": "Arisu by Black Ops.",
+  "name": "Undertow",
+  "line": "A four-piece spinning rod for 2–18 g lures, with a regular-fast action.",
+  "hero": {
+   "key": "hero",
+   "fit": "frame",
+   "pos": "65% 50%"
+  },
+  "strip": [
+   [
+    "Length",
+    "1.98 m"
+   ],
+   [
+    "Pieces",
+    "4"
+   ],
+   [
+    "Packed",
+    "57 cm"
+   ],
+   [
+    "Lure",
+    "2–18 g"
+   ]
+  ],
+  "story": {
+   "title": "In detail",
+   "intro": "The 606-4 is 1.98 m long and weighs 110 g. The maker rates it MLM power with a regular-fast action, for PE 0.8–1.2 line."
+  },
+  "chapters": [
+   {
+    "key": "c1",
+    "title": "Four pieces, 57 cm packed",
+    "body": "The rod comes apart into four pieces and measures 57 cm packed.",
+    "list": [
+     [
+      "Length",
+      "1.98 m"
+     ],
+     [
+      "Pieces",
+      "4"
+     ],
+     [
+      "Packed length",
+      "57 cm"
+     ]
+    ]
+   },
+   {
+    "key": "c2",
+    "title": "Butt cap marked 606-4S",
+    "body": "The maker’s specification table lists this rod as the 606-4. On the rod itself the butt cap is printed 606-4S and the blank is printed Arisu Undertow."
+   }
+  ],
+  "specs_note": "Figures are the maker’s published specifications.",
+  "tone": "night"
+ },
+ "sig_light": []
+}

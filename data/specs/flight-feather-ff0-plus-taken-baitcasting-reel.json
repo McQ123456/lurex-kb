@@ -1,0 +1,271 @@
+{
+ "input": {
+  "title": "Flight Feather × Traveler FF0 Plus+ TAKEN Baitcasting Reel",
+  "handle": "flight-feather-ff0-plus-taken-baitcasting-reel",
+  "vendor": "Flight Feather",
+  "productType": "Baitcast Reel",
+  "status": "DRAFT",
+  "templateSuffix": "signature",
+  "tags": [
+   "bass-freshwater",
+   "Baitcast",
+   "Flight Feather",
+   "Traveler",
+   "FF0",
+   "TAKEN",
+   "house-range"
+  ],
+  "descriptionHtml": "<p>The FF0 Plus+ TAKEN is a 158 g baitcasting reel with a 32 mm spool, 8.2:1 gearing and the maker’s AFS brake. It is matte black with an orange spool, drag star and knob caps.</p><ul><li>158 g, 32 mm spool</li><li>8.2:1, 82 cm per handle turn</li><li>Max drag 5 kg</li><li>Holds PE 1 / 190 m, PE 1.2 / 160 m or PE 1.5 / 130 m</li><li>11+1 bearings</li><li>AFS brake system</li></ul>",
+  "seo": {
+   "title": "Flight Feather × Traveler FF0 Plus+ TAKEN Baitcasting Reel",
+   "description": "FF0 Plus+ TAKEN baitcaster: 158 g, 32 mm spool, 8.2:1 gearing (82 cm per turn), 5 kg drag, 11+1 bearings, AFS brake. Left- and right-hand models."
+  },
+  "productOptions": [
+   {
+    "name": "Handle",
+    "position": 1,
+    "values": [
+     {
+      "name": "Left hand"
+     },
+     {
+      "name": "Right hand"
+     }
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "optionValues": [
+     {
+      "optionName": "Handle",
+      "name": "Left hand"
+     }
+    ],
+    "price": "699.00",
+    "sku": "FF-FF0P-TAKEN-L",
+    "inventoryPolicy": "DENY",
+    "inventoryItem": {
+     "tracked": true,
+     "requiresShipping": true,
+     "measurement": {
+      "weight": {
+       "unit": "KILOGRAMS",
+       "value": 0.45
+      }
+     }
+    },
+    "inventoryQuantities": [
+     {
+      "locationId": "gid://shopify/Location/114439815444",
+      "name": "available",
+      "quantity": 10
+     }
+    ]
+   },
+   {
+    "optionValues": [
+     {
+      "optionName": "Handle",
+      "name": "Right hand"
+     }
+    ],
+    "price": "699.00",
+    "sku": "FF-FF0P-TAKEN-R",
+    "inventoryPolicy": "DENY",
+    "inventoryItem": {
+     "tracked": true,
+     "requiresShipping": true,
+     "measurement": {
+      "weight": {
+       "unit": "KILOGRAMS",
+       "value": 0.45
+      }
+     }
+    },
+    "inventoryQuantities": [
+     {
+      "locationId": "gid://shopify/Location/114439815444",
+      "name": "available",
+      "quantity": 4
+     }
+    ]
+   }
+  ]
+ },
+ "files": [
+  {
+   "key": "p1",
+   "filename": "lxsig-ff0-p1-x.jpg",
+   "alt": "Flight Feather × Traveler FF0 Plus+ TAKEN baitcasting reel, black with orange parts, handle side",
+   "w": 1400,
+   "h": 1400,
+   "kb": 114
+  },
+  {
+   "key": "hero",
+   "filename": "lxsig-ff0-hero-x.jpg",
+   "alt": "Palm side of the FF0 Plus+ TAKEN: plain side plate, orange spool, thumb bar and drag star",
+   "w": 1300,
+   "h": 1188,
+   "kb": 71
+  },
+  {
+   "key": "c1",
+   "filename": "lxsig-ff0-c1-x.jpg",
+   "alt": "FF0 Plus+ TAKEN from above: orange spool and thumb bar, FF0 Plus+ badge",
+   "w": 1350,
+   "h": 900,
+   "kb": 65
+  },
+  {
+   "key": "c2",
+   "filename": "lxsig-ff0-c2-x.jpg",
+   "alt": "Close-up of the FF0 Plus+ TAKEN body from the palm side: plain side plate with one adjustment dial",
+   "w": 1050,
+   "h": 700,
+   "kb": 58
+  },
+  {
+   "key": "c3",
+   "filename": "lxsig-ff0-c3-x.jpg",
+   "alt": "FF0 Plus+ TAKEN in the maker’s key visual, with water splash and TAKEN lettering",
+   "w": 1500,
+   "h": 1000,
+   "kb": 111
+  }
+ ],
+ "specs": [
+  {
+   "k": "Weight",
+   "v": "158 g"
+  },
+  {
+   "k": "Gear ratio",
+   "v": "8.2:1"
+  },
+  {
+   "k": "Retrieve per handle turn",
+   "v": "82 cm"
+  },
+  {
+   "k": "Max drag",
+   "v": "5 kg"
+  },
+  {
+   "k": "Bearings",
+   "v": "11+1"
+  },
+  {
+   "k": "Spool",
+   "v": "32 mm"
+  },
+  {
+   "k": "Braid capacity",
+   "v": "PE 1 / 190 m · PE 1.2 / 160 m · PE 1.5 / 130 m"
+  },
+  {
+   "k": "Brake",
+   "v": "AFS"
+  },
+  {
+   "k": "Gears",
+   "v": "Armor Gear 1.1"
+  },
+  {
+   "k": "Stability system",
+   "v": "Taishan 2.0"
+  },
+  {
+   "k": "Edition",
+   "v": "TAKEN"
+  },
+  {
+   "k": "Finish",
+   "v": "Matte black; orange spool, thumb bar, drag star and knob caps"
+  }
+ ],
+ "sig": {
+  "maker": "Flight Feather × Traveler",
+  "name": "FF0 Plus+ TAKEN",
+  "line": "A 158 g baitcaster with a 32 mm spool, 8.2:1 gearing and 5 kg of drag.",
+  "hero": {
+   "key": "hero",
+   "fit": "side",
+   "pos": "58% 46%"
+  },
+  "strip": [
+   [
+    "Weight",
+    "158 g"
+   ],
+   [
+    "Max drag",
+    "5 kg"
+   ],
+   [
+    "Gear ratio",
+    "8.2:1"
+   ],
+   [
+    "Spool",
+    "32 mm"
+   ]
+  ],
+  "story": {
+   "title": "In detail",
+   "intro": "The maker describes the FF0 Plus+ as its all-round baitcasting reel. This is the TAKEN edition, in matte black with an orange spool, thumb bar, drag star and knob caps."
+  },
+  "chapters": [
+   {
+    "key": "c1",
+    "title": "A 32 mm spool and one gear ratio",
+    "body": "The spool is 32 mm across and holds 190 m of PE 1, 160 m of PE 1.2 or 130 m of PE 1.5.",
+    "body2": "There is one gear ratio, 8.2:1, which retrieves 82 cm per handle turn. Max drag is 5 kg.",
+    "list": [
+     [
+      "Spool diameter",
+      "32 mm"
+     ],
+     [
+      "Gear ratio",
+      "8.2:1"
+     ],
+     [
+      "Retrieve",
+      "82 cm per turn"
+     ]
+    ]
+   },
+   {
+    "key": "c2",
+    "title": "Shaped for the hand, with the AFS brake",
+    "body": "The maker calls the body shape 360 and says it is designed around the shape of the hand and the way the reel is held. The palm-side plate is plain, with one adjustment dial.",
+    "body2": "The brake is the maker’s AFS system, which it describes as self-adapting through the whole cast."
+   },
+   {
+    "key": "c3",
+    "title": "Armor Gear 1.1 and Taishan 2.0",
+    "body": "The gears are the maker’s Armor Gear 1.1. According to the maker’s test data, gear durability is improved five-fold.",
+    "body2": "Taishan Stability System 2.0 is the maker’s name for its bearing, main shaft and zero-clearance structure.",
+    "list": [
+     [
+      "Gears",
+      "Armor Gear 1.1"
+     ],
+     [
+      "Stability system",
+      "Taishan 2.0"
+     ],
+     [
+      "Bearings",
+      "11+1"
+     ]
+    ]
+   }
+  ],
+  "specs_note": "Figures are the maker’s published specifications.",
+  "tone": "night"
+ },
+ "sig_light": []
+}

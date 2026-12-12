@@ -1,0 +1,287 @@
+{
+ "input": {
+  "title": "Arisu The Solution 700-6+1 Travel Casting Rod",
+  "handle": "arisu-700-6-1-the-solution-travel-rod",
+  "vendor": "Black Ops",
+  "productType": "Travel Rod",
+  "status": "DRAFT",
+  "templateSuffix": "signature",
+  "tags": [
+   "Travel Rod",
+   "Arisu",
+   "Black Ops",
+   "standard-freight",
+   "house-range",
+   "Baitcast"
+  ],
+  "descriptionHtml": "<p>The Solution 700-6+1 is a casting rod that comes with two butt grips. With the short grip it is 2.13 m and 178 g; with the long grip it is 2.28 m and 190 g. The maker describes it as an inshore boat rod, with the short grip for casting and the long grip for jigging. It packs down to 46.5 cm.</p><ul><li>2.13 m (7′0″) or 2.28 m (7′6″), depending on the butt grip</li><li>6+1 pieces, packed length 46.5 cm</li><li>Lure 12–80 g, jigs to 100 g</li><li>Line PE 1.5–3</li><li>Rod weight 178 g or 190 g</li><li>Fast action, MHH power</li><li>Fuji SiC guides</li></ul>",
+  "seo": {
+   "title": "Arisu The Solution 700-6+1 Travel Casting Rod",
+   "description": "Arisu The Solution 700-6+1 travel casting rod: 2.13 m or 2.28 m with two butt grips, packs to 46.5 cm, 12–80 g lures, jigs to 100 g, PE 1.5–3."
+  },
+  "productOptions": [
+   {
+    "name": "Title",
+    "position": 1,
+    "values": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "optionValues": [
+     {
+      "optionName": "Title",
+      "name": "Default Title"
+     }
+    ],
+    "price": "659.00",
+    "sku": "AR-700-6-1",
+    "inventoryPolicy": "DENY",
+    "inventoryItem": {
+     "tracked": true,
+     "requiresShipping": true,
+     "measurement": {
+      "weight": {
+       "unit": "KILOGRAMS",
+       "value": 0.6
+      }
+     }
+    },
+    "inventoryQuantities": [
+     {
+      "locationId": "gid://shopify/Location/114439815444",
+      "name": "available",
+      "quantity": 0
+     }
+    ]
+   }
+  ]
+ },
+ "files": [
+  {
+   "key": "p1",
+   "filename": "lxsig-ar700-p1-x.jpg",
+   "alt": "Arisu The Solution 700-6+1 travel casting rod: labelled blank, reel seat and butt cap",
+   "w": 971,
+   "h": 971,
+   "kb": 41
+  },
+  {
+   "key": "p2",
+   "filename": "lxsig-ar700-p2-x.jpg",
+   "alt": "The Solution 700-6+1 guide sections, labelled blank, butt cap and two grips",
+   "w": 1747,
+   "h": 971,
+   "kb": 64
+  },
+  {
+   "key": "hero",
+   "filename": "lxsig-ar700-hero-x.jpg",
+   "alt": "Arisu The Solution 700-6+1 blank label and butt cap with guide sections above",
+   "w": 1296,
+   "h": 1296,
+   "kb": 53
+  },
+  {
+   "key": "g1",
+   "filename": "lxsig-ar700-g1-x.jpg",
+   "alt": "Six Arisu blanks side by side, printed The Whiskers MGS, The DarkWhip STD, The Magician STD, The Solution STD, The Caster STD and The Double Punch EXP",
+   "w": 1080,
+   "h": 785,
+   "kb": 64
+  },
+  {
+   "key": "g2",
+   "filename": "lxsig-ar700-g2-x.jpg",
+   "alt": "Arisu butt sections arranged as a star, with butt caps printed 710-5, 700, 611-4, 608-4 and 602-4",
+   "w": 1080,
+   "h": 917,
+   "kb": 68
+  }
+ ],
+ "specs": [
+  {
+   "k": "Model",
+   "v": "700-6+1"
+  },
+  {
+   "k": "Length",
+   "v": "2.13 m (7′0″) with the short grip · 2.28 m (7′6″) with the long grip"
+  },
+  {
+   "k": "Pieces",
+   "v": "6+1"
+  },
+  {
+   "k": "Packed length",
+   "v": "46.5 cm"
+  },
+  {
+   "k": "Lure weight",
+   "v": "12–80 g; jigs to 100 g"
+  },
+  {
+   "k": "Line",
+   "v": "PE 1.5–3"
+  },
+  {
+   "k": "Rod weight",
+   "v": "178 g (short grip) · 190 g (long grip)"
+  },
+  {
+   "k": "Action",
+   "v": "Fast (F)"
+  },
+  {
+   "k": "Power",
+   "v": "MHH"
+  },
+  {
+   "k": "Guides",
+   "v": "Fuji SiC"
+  },
+  {
+   "k": "Handle",
+   "v": "Casting, two butt grips"
+  },
+  {
+   "k": "Series",
+   "v": "STD"
+  }
+ ],
+ "sig": {
+  "maker": "Arisu by Black Ops.",
+  "name": "The Solution",
+  "line": "A casting rod with two butt grips: 2.13 m with the short one, 2.28 m with the long one.",
+  "hero": {
+   "key": "hero",
+   "fit": "frame",
+   "pos": "50% 50%"
+  },
+  "strip": [
+   [
+    "Length",
+    "2.13 / 2.28 m"
+   ],
+   [
+    "Pieces",
+    "6+1"
+   ],
+   [
+    "Packed",
+    "46.5 cm"
+   ],
+   [
+    "Lure",
+    "12–80 g"
+   ]
+  ],
+  "lengths": {
+   "title": "Two butt grips, two lengths",
+   "intro": "The rod comes with a short and a long butt grip. The maker lists 2.13 m and 178 g with the short grip, and 2.28 m and 190 g with the long grip, which it describes as the grip for jigging.",
+   "foot": "Lengths and weights are the maker’s figures. The diagram shows which parts are fitted and is not to scale.",
+   "start": 0,
+   "segs": [
+    {
+     "id": "a",
+     "kind": "tip",
+     "f": 37
+    },
+    {
+     "id": "b",
+     "kind": "blank",
+     "f": 37
+    },
+    {
+     "id": "c",
+     "kind": "blank",
+     "f": 37
+    },
+    {
+     "id": "d",
+     "kind": "blank",
+     "f": 37
+    },
+    {
+     "id": "e",
+     "kind": "blank",
+     "f": 37
+    },
+    {
+     "id": "g1",
+     "kind": "grip",
+     "f": 28
+    },
+    {
+     "id": "g2",
+     "kind": "grip",
+     "f": 43
+    }
+   ],
+   "items": [
+    {
+     "len": 213,
+     "name": "213 cm",
+     "ft": "7′0″",
+     "use": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "g1"
+     ],
+     "grip": "Short",
+     "weight": "178 g"
+    },
+    {
+     "len": 228,
+     "name": "228 cm",
+     "ft": "7′6″",
+     "use": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "g2"
+     ],
+     "grip": "Long",
+     "weight": "190 g"
+    }
+   ],
+   "cols": [
+    [
+     "name",
+     "Length"
+    ],
+    [
+     "ft",
+     "Feet and inches"
+    ],
+    [
+     "grip",
+     "Butt grip"
+    ],
+    [
+     "weight",
+     "Rod weight"
+    ]
+   ]
+  },
+  "gallery": {
+   "title": "More photos",
+   "keys": [
+    "g1",
+    "g2"
+   ]
+  },
+  "specs_note": "Figures are the maker’s published specifications.",
+  "tone": "night"
+ },
+ "sig_light": []
+}

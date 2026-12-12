@@ -1,0 +1,211 @@
+{
+ "input": {
+  "title": "Arisu Moonless 603-4 Travel Casting Rod",
+  "handle": "arisu-603-4-moonless-travel-rod",
+  "vendor": "Black Ops",
+  "productType": "Travel Rod",
+  "status": "DRAFT",
+  "templateSuffix": "signature",
+  "tags": [
+   "Travel Rod",
+   "Arisu",
+   "Black Ops",
+   "standard-freight",
+   "house-range",
+   "Baitcast"
+  ],
+  "descriptionHtml": "<p>The Moonless 603-4 is a light four-piece casting rod for 3–12 g lures. It is 1.91 m long, weighs 105 g and packs down to 55 cm.</p><ul><li>1.91 m (6′3″), four pieces</li><li>Packed length 55 cm</li><li>Lure 3–12 g, line PE 0.6–1</li><li>Rod weight 105 g</li><li>Fast action, light power</li><li>Fuji SiC guides</li></ul>",
+  "seo": {
+   "title": "Arisu Moonless 603-4 Travel Casting Rod",
+   "description": "Arisu Moonless 603-4 travel casting rod: 1.91 m in four pieces, packs to 55 cm, 3–12 g lures, PE 0.6–1 line, 105 g. Fast action, light power."
+  },
+  "productOptions": [
+   {
+    "name": "Title",
+    "position": 1,
+    "values": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "optionValues": [
+     {
+      "optionName": "Title",
+      "name": "Default Title"
+     }
+    ],
+    "price": "489.00",
+    "sku": "AR-603-4",
+    "inventoryPolicy": "DENY",
+    "inventoryItem": {
+     "tracked": true,
+     "requiresShipping": true,
+     "measurement": {
+      "weight": {
+       "unit": "KILOGRAMS",
+       "value": 0.6
+      }
+     }
+    },
+    "inventoryQuantities": [
+     {
+      "locationId": "gid://shopify/Location/114439815444",
+      "name": "available",
+      "quantity": 6
+     }
+    ]
+   }
+  ]
+ },
+ "files": [
+  {
+   "key": "p1",
+   "filename": "lxsig-ar603-p1-x.jpg",
+   "alt": "Arisu Moonless 603-4 travel casting rod: butt cap printed 603-4 and blank printed Arisu Moonless",
+   "w": 1482,
+   "h": 1481,
+   "kb": 423
+  },
+  {
+   "key": "hero",
+   "filename": "lxsig-ar603-hero-x.jpg",
+   "alt": "Arisu Moonless 603-4 resting on a navy Black Ops. cap",
+   "w": 2600,
+   "h": 1462,
+   "kb": 762
+  },
+  {
+   "key": "c1",
+   "filename": "lxsig-ar603-c1-x.jpg",
+   "alt": "The four pieces of the Arisu Moonless 603-4 laid out",
+   "w": 1350,
+   "h": 900,
+   "kb": 32
+  },
+  {
+   "key": "c2",
+   "filename": "lxsig-ar603-c2-x.jpg",
+   "alt": "Arisu Moonless 603-4 packed down and held with a Black Ops. strap",
+   "w": 2600,
+   "h": 1730,
+   "kb": 574
+  }
+ ],
+ "specs": [
+  {
+   "k": "Model",
+   "v": "603-4"
+  },
+  {
+   "k": "Length",
+   "v": "1.91 m (6′3″)"
+  },
+  {
+   "k": "Pieces",
+   "v": "4"
+  },
+  {
+   "k": "Packed length",
+   "v": "55 cm"
+  },
+  {
+   "k": "Lure weight",
+   "v": "3–12 g"
+  },
+  {
+   "k": "Line",
+   "v": "PE 0.6–1"
+  },
+  {
+   "k": "Rod weight",
+   "v": "105 g"
+  },
+  {
+   "k": "Action",
+   "v": "Fast (F)"
+  },
+  {
+   "k": "Power",
+   "v": "Light (L)"
+  },
+  {
+   "k": "Guides",
+   "v": "Fuji SiC"
+  },
+  {
+   "k": "Handle",
+   "v": "Casting"
+  }
+ ],
+ "sig": {
+  "maker": "Arisu by Black Ops.",
+  "name": "Moonless",
+  "line": "A light four-piece casting rod for 3–12 g lures.",
+  "hero": {
+   "key": "hero",
+   "fit": "cover",
+   "pos": "69% 50%"
+  },
+  "strip": [
+   [
+    "Length",
+    "1.91 m"
+   ],
+   [
+    "Pieces",
+    "4"
+   ],
+   [
+    "Packed",
+    "55 cm"
+   ],
+   [
+    "Lure",
+    "3–12 g"
+   ]
+  ],
+  "story": {
+   "title": "In detail",
+   "intro": "The 603-4 is 1.91 m long and weighs 105 g. The maker rates it light power with a fast action, for PE 0.6–1 line."
+  },
+  "chapters": [
+   {
+    "key": "c1",
+    "title": "Four pieces",
+    "body": "The rod comes apart into four pieces: the casting grip section and three blank sections.",
+    "list": [
+     [
+      "Length",
+      "1.91 m"
+     ],
+     [
+      "Pieces",
+      "4"
+     ],
+     [
+      "Rod weight",
+      "105 g"
+     ]
+    ]
+   },
+   {
+    "key": "c2",
+    "title": "Packs to 55 cm",
+    "body": "Packed down, the four pieces measure 55 cm. The butt cap carries the model number, 603-4.",
+    "list": [
+     [
+      "Packed length",
+      "55 cm"
+     ]
+    ]
+   }
+  ],
+  "specs_note": "Figures are the maker’s published specifications.",
+  "tone": "night"
+ },
+ "sig_light": []
+}

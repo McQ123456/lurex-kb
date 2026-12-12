@@ -1,0 +1,260 @@
+{
+ "input": {
+  "title": "Flight Feather × Traveler FFT2 HD TAKEN Baitcasting Reel",
+  "handle": "flight-feather-fft2-hd-taken-baitcasting-reel",
+  "vendor": "Flight Feather",
+  "productType": "Baitcast Reel",
+  "status": "DRAFT",
+  "templateSuffix": "signature",
+  "tags": [
+   "bass-freshwater",
+   "Baitcast",
+   "Flight Feather",
+   "Traveler",
+   "FFT2",
+   "TAKEN",
+   "house-range"
+  ],
+  "descriptionHtml": "<p>The FFT2 HD TAKEN is the FFT2 HD fitted with TAKEN’s metal handle and knobs. This is the gold version, which is the 5.8:1 ratio, in left hand.</p><ul><li>173 g, 33 mm HD spool</li><li>Max drag 7.5 kg</li><li>5.8:1, 60 cm per handle turn</li><li>Holds PE 2 / 190 m, PE 3 / 130 m or PE 4 / 100 m</li><li>100 mm TAKEN metal handle, H9 all-metal knobs</li><li>Fresh and salt water</li></ul>",
+  "seo": {
+   "title": "Flight Feather × Traveler FFT2 HD TAKEN Baitcasting Reel",
+   "description": "FFT2 HD TAKEN baitcaster in gold: 173 g, deep 33 mm spool, 7.5 kg drag, 5.8:1 gearing, 100 mm TAKEN metal handle with H9 metal knobs. Left-hand model."
+  },
+  "productOptions": [
+   {
+    "name": "Gear ratio",
+    "position": 1,
+    "values": [
+     {
+      "name": "5.8:1 (Gold)"
+     }
+    ]
+   },
+   {
+    "name": "Handle",
+    "position": 2,
+    "values": [
+     {
+      "name": "Left hand"
+     }
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "optionValues": [
+     {
+      "optionName": "Gear ratio",
+      "name": "5.8:1 (Gold)"
+     },
+     {
+      "optionName": "Handle",
+      "name": "Left hand"
+     }
+    ],
+    "price": "629.00",
+    "sku": "FF-FFT2-335HD-TAKEN-L",
+    "inventoryPolicy": "DENY",
+    "inventoryItem": {
+     "tracked": true,
+     "requiresShipping": true,
+     "measurement": {
+      "weight": {
+       "unit": "KILOGRAMS",
+       "value": 0.45
+      }
+     }
+    },
+    "inventoryQuantities": [
+     {
+      "locationId": "gid://shopify/Location/114439815444",
+      "name": "available",
+      "quantity": 10
+     }
+    ]
+   }
+  ]
+ },
+ "files": [
+  {
+   "key": "p1",
+   "filename": "lxsig-fft2taken-p1-x.jpg",
+   "alt": "Flight Feather × Traveler FFT2 HD TAKEN baitcasting reel, gold version, handle side",
+   "w": 1300,
+   "h": 1300,
+   "kb": 89
+  },
+  {
+   "key": "hero",
+   "filename": "lxsig-fft2taken-hero-x.jpg",
+   "alt": "Palm side of the FFT2 HD TAKEN: side plate printed TAKEN, gold spool and metal handle",
+   "w": 1400,
+   "h": 1280,
+   "kb": 92
+  },
+  {
+   "key": "c1",
+   "filename": "lxsig-fft2taken-c1-x.jpg",
+   "alt": "TAKEN metal handle with gold handle nut and H9 metal knobs",
+   "w": 1170,
+   "h": 780,
+   "kb": 75
+  },
+  {
+   "key": "c2",
+   "filename": "lxsig-fft2taken-c2-x.jpg",
+   "alt": "FFT2 HD TAKEN from above: deep gold spool and metal handle",
+   "w": 1350,
+   "h": 900,
+   "kb": 52
+  },
+  {
+   "key": "c3",
+   "filename": "lxsig-fft2taken-c3-x.jpg",
+   "alt": "Close-up of the palm-side plate of the FFT2 HD TAKEN: TAKEN print, adjustment dial and gold spool",
+   "w": 990,
+   "h": 660,
+   "kb": 77
+  }
+ ],
+ "specs": [
+  {
+   "k": "Weight",
+   "v": "173 g"
+  },
+  {
+   "k": "Gear ratio",
+   "v": "5.8:1 (gold)"
+  },
+  {
+   "k": "Retrieve per handle turn",
+   "v": "60 cm"
+  },
+  {
+   "k": "Max drag",
+   "v": "7.5 kg"
+  },
+  {
+   "k": "Bearings",
+   "v": "11+1"
+  },
+  {
+   "k": "Spool",
+   "v": "33 mm HD, 10.1 g without bearings"
+  },
+  {
+   "k": "Braid capacity",
+   "v": "PE 2 / 190 m · PE 3 / 130 m · PE 4 / 100 m"
+  },
+  {
+   "k": "Mono capacity",
+   "v": "14 lb / 120 m · 16 lb / 90 m · 20 lb / 70 m"
+  },
+  {
+   "k": "Handle",
+   "v": "100 mm TAKEN, metal"
+  },
+  {
+   "k": "Knobs",
+   "v": "TAKEN H9, all metal"
+  },
+  {
+   "k": "Body",
+   "v": "Magnesium alloy, X4 surface treatment"
+  },
+  {
+   "k": "Gears",
+   "v": "Armor Gear 1.1"
+  },
+  {
+   "k": "Stability system",
+   "v": "Taishan 2.0SE"
+  },
+  {
+   "k": "Water",
+   "v": "Fresh and salt; rinse after salt water"
+  }
+ ],
+ "sig": {
+  "maker": "Flight Feather × Traveler",
+  "name": "FFT2 HD TAKEN",
+  "line": "The FFT2 HD with TAKEN’s 100 mm metal handle and H9 metal knobs. Gold, 5.8:1.",
+  "hero": {
+   "key": "hero",
+   "fit": "side",
+   "pos": "58% 46%"
+  },
+  "strip": [
+   [
+    "Weight",
+    "173 g"
+   ],
+   [
+    "Max drag",
+    "7.5 kg"
+   ],
+   [
+    "Gear ratio",
+    "5.8:1"
+   ],
+   [
+    "Handle",
+    "100 mm"
+   ]
+  ],
+  "story": {
+   "title": "In detail",
+   "intro": "The TAKEN edition is an FFT2 HD with a different handle and knobs. Spool, drag, gears and line capacity are the same as the HD; the weight goes from 165 g to 173 g."
+  },
+  "chapters": [
+   {
+    "key": "c1",
+    "title": "TAKEN metal handle, 100 mm",
+    "body": "In place of the HD’s 95 mm carbon handle and EVA knobs, this edition has a 100 mm TAKEN metal handle with H9 all-metal knobs.",
+    "body2": "Gold parts mark the 5.8:1 ratio, which retrieves 60 cm per handle turn.",
+    "list": [
+     [
+      "Handle length",
+      "100 mm"
+     ],
+     [
+      "Knobs",
+      "TAKEN H9, all metal"
+     ],
+     [
+      "5.8:1",
+      "60 cm per turn"
+     ]
+    ]
+   },
+   {
+    "key": "c2",
+    "title": "A deeper spool for heavier line",
+    "body": "The 33 mm HD spool takes 100 m of PE 4, 130 m of PE 3 or 190 m of PE 2. In mono it holds 70 m of 20 lb.",
+    "list": [
+     [
+      "Spool diameter",
+      "33 mm"
+     ],
+     [
+      "Spool weight",
+      "10.1 g"
+     ],
+     [
+      "Max drag",
+      "7.5 kg"
+     ]
+    ]
+   },
+   {
+    "key": "c3",
+    "title": "Magnesium body, TAKEN side plate",
+    "body": "The palm-side plate is printed TAKEN. The body is magnesium alloy with the maker’s X4 surface treatment, rated for fresh and salt water.",
+    "body2": "According to the maker’s test data the gearbox is 25% stronger and 60% stiffer than the first-generation FF01."
+   }
+  ],
+  "specs_note": "Figures are the maker’s published specifications.",
+  "tone": "night"
+ },
+ "sig_light": []
+}

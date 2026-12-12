@@ -1,0 +1,159 @@
+{
+ "input": {
+  "title": "Arisu Black Ops Ti 610-4Ti Travel Casting Rod",
+  "handle": "arisu-610-4ti-black-ops-ti-travel-rod",
+  "vendor": "Black Ops",
+  "productType": "Travel Rod",
+  "status": "DRAFT",
+  "templateSuffix": "signature",
+  "tags": [
+   "Travel Rod",
+   "Arisu",
+   "Black Ops",
+   "standard-freight",
+   "house-range",
+   "Baitcast"
+  ],
+  "descriptionHtml": "<p>The Black Ops Ti 610-4Ti is the titanium edition of the 610-4: a four-piece casting rod with an extra-fast action and Fuji Titanium SiC guides. The maker lists it at 2.08 m and 122 g, for 3–18 g lures and PE 0.6–1.5 line. It packs down to 61 cm.</p><ul><li>2.08 m (6′10″), four pieces</li><li>Packed length 61 cm</li><li>Lure 3–18 g, line PE 0.6–1.5</li><li>Rod weight 122 g</li><li>Extra-fast action, MMH power</li><li>Fuji Titanium SiC guides</li></ul>",
+  "seo": {
+   "title": "Arisu Black Ops Ti 610-4Ti Travel Casting Rod",
+   "description": "Black Ops Ti 610-4Ti travel casting rod: 2.08 m in four pieces, packs to 61 cm, 3–18 g lures, PE 0.6–1.5 line, 122 g. Fuji Titanium SiC guides."
+  },
+  "productOptions": [
+   {
+    "name": "Title",
+    "position": 1,
+    "values": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "optionValues": [
+     {
+      "optionName": "Title",
+      "name": "Default Title"
+     }
+    ],
+    "price": "799.00",
+    "sku": "AR-610-4TI",
+    "inventoryPolicy": "DENY",
+    "inventoryItem": {
+     "tracked": true,
+     "requiresShipping": true,
+     "measurement": {
+      "weight": {
+       "unit": "KILOGRAMS",
+       "value": 0.6
+      }
+     }
+    },
+    "inventoryQuantities": [
+     {
+      "locationId": "gid://shopify/Location/114439815444",
+      "name": "available",
+      "quantity": 0
+     }
+    ]
+   }
+  ]
+ },
+ "files": [
+  {
+   "key": "p1",
+   "filename": "lxsig-ar610ti-p1-x.jpg",
+   "alt": "Black Ops Ti 610-4Ti travel casting rod: the four pieces, from the maker’s catalogue",
+   "w": 1500,
+   "h": 1500,
+   "kb": 41
+  },
+  {
+   "key": "hero",
+   "filename": "lxsig-ar610ti-hero-x.jpg",
+   "alt": "Rod tube and the four pieces of the Black Ops Ti 610-4Ti, from the maker’s catalogue",
+   "w": 1600,
+   "h": 1280,
+   "kb": 61
+  }
+ ],
+ "specs": [
+  {
+   "k": "Model",
+   "v": "610-4Ti"
+  },
+  {
+   "k": "Length",
+   "v": "2.08 m (6′10″)"
+  },
+  {
+   "k": "Pieces",
+   "v": "4"
+  },
+  {
+   "k": "Packed length",
+   "v": "61 cm"
+  },
+  {
+   "k": "Lure weight",
+   "v": "3–18 g"
+  },
+  {
+   "k": "Line",
+   "v": "PE 0.6–1.5"
+  },
+  {
+   "k": "Rod weight",
+   "v": "122 g"
+  },
+  {
+   "k": "Action",
+   "v": "Extra-fast (XF)"
+  },
+  {
+   "k": "Power",
+   "v": "MMH"
+  },
+  {
+   "k": "Guides",
+   "v": "Fuji Titanium SiC"
+  },
+  {
+   "k": "Handle",
+   "v": "Casting"
+  }
+ ],
+ "sig": {
+  "maker": "Arisu by Black Ops.",
+  "name": "Black Ops Ti",
+  "line": "The titanium edition of the 610-4, with Fuji Titanium SiC guides.",
+  "hero": {
+   "key": "hero",
+   "fit": "frame",
+   "pos": "50% 50%"
+  },
+  "strip": [
+   [
+    "Length",
+    "2.08 m"
+   ],
+   [
+    "Pieces",
+    "4"
+   ],
+   [
+    "Packed",
+    "61 cm"
+   ],
+   [
+    "Lure",
+    "3–18 g"
+   ]
+  ],
+  "specs_note": "Figures are the maker’s published specifications.",
+  "tone": "night"
+ },
+ "sig_light": []
+}

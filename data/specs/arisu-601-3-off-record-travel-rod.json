@@ -1,0 +1,264 @@
+{
+ "input": {
+  "title": "Arisu Off Record 601-3 Travel Casting Rod",
+  "handle": "arisu-601-3-off-record-travel-rod",
+  "vendor": "Black Ops",
+  "productType": "Travel Rod",
+  "status": "DRAFT",
+  "templateSuffix": "signature",
+  "tags": [
+   "Travel Rod",
+   "Arisu",
+   "Black Ops",
+   "standard-freight",
+   "house-range",
+   "Baitcast"
+  ],
+  "descriptionHtml": "<p>The Off Record 601-3 is a three-piece casting rod from the EXP series. The maker rates it XXXH, for 12–220 g lures and PE 4–6 line. It is 1.85 m long and packs down to 72 cm.</p><ul><li>1.85 m (6′1″), three pieces</li><li>Packed length 72 cm</li><li>Lure 12–220 g, line PE 4–6</li><li>Rod weight 202 g</li><li>Fast action, XXXH power</li><li>Fuji SiC guides</li></ul>",
+  "seo": {
+   "title": "Arisu Off Record 601-3 Travel Casting Rod",
+   "description": "Arisu Off Record 601-3 travel casting rod: 1.85 m in three pieces, packs to 72 cm, 12–220 g lures, PE 4–6 line, XXXH power, 202 g. EXP series."
+  },
+  "productOptions": [
+   {
+    "name": "Title",
+    "position": 1,
+    "values": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "optionValues": [
+     {
+      "optionName": "Title",
+      "name": "Default Title"
+     }
+    ],
+    "price": "599.00",
+    "sku": "AR-601-3",
+    "inventoryPolicy": "DENY",
+    "inventoryItem": {
+     "tracked": true,
+     "requiresShipping": true,
+     "measurement": {
+      "weight": {
+       "unit": "KILOGRAMS",
+       "value": 0.6
+      }
+     }
+    },
+    "inventoryQuantities": [
+     {
+      "locationId": "gid://shopify/Location/114439815444",
+      "name": "available",
+      "quantity": 5
+     }
+    ]
+   }
+  ]
+ },
+ "files": [
+  {
+   "key": "p1",
+   "filename": "lxsig-ar601-p1-x.jpg",
+   "alt": "Arisu Off Record 601-3 travel casting rod: blank printed Off Record EXP and butt cap printed 601-3",
+   "w": 2560,
+   "h": 2564,
+   "kb": 601
+  },
+  {
+   "key": "hero",
+   "filename": "lxsig-ar601-hero-x.jpg",
+   "alt": "Arisu Off Record 601-3 casting grip, blank label and butt cap",
+   "w": 2600,
+   "h": 1433,
+   "kb": 759
+  },
+  {
+   "key": "c1",
+   "filename": "lxsig-ar601-c1-x.jpg",
+   "alt": "Off Record 601-3 blank label with the EXP mark and the 601-3 butt cap, on the rod sleeve",
+   "w": 2600,
+   "h": 1731,
+   "kb": 809
+  },
+  {
+   "key": "c2",
+   "filename": "lxsig-ar601-c2-x.jpg",
+   "alt": "The three pieces of the Arisu Off Record 601-3 laid out",
+   "w": 1350,
+   "h": 900,
+   "kb": 28
+  },
+  {
+   "key": "g1",
+   "filename": "lxsig-ar601-g1-x.jpg",
+   "alt": "Arisu Off Record 601-3 inside a clear Black Ops. rod tube",
+   "w": 2600,
+   "h": 1730,
+   "kb": 633
+  },
+  {
+   "key": "g2",
+   "filename": "lxsig-ar601-g2-x.jpg",
+   "alt": "Grips with butt caps 601-3, 609-4 and 78-86 above blanks labelled Off Record, Ripple and Dark Blade",
+   "w": 2600,
+   "h": 1730,
+   "kb": 440
+  },
+  {
+   "key": "g3",
+   "filename": "lxsig-ar601-g3-x.jpg",
+   "alt": "Three Arisu blanks side by side: Off Record EXP, Ripple SST and Dark Blade STD",
+   "w": 2600,
+   "h": 1730,
+   "kb": 519
+  },
+  {
+   "key": "g4",
+   "filename": "lxsig-ar601-g4-x.jpg",
+   "alt": "Four Arisu blanks: Off Record, Ripple and two Dark Blade sections",
+   "w": 2600,
+   "h": 1505,
+   "kb": 438
+  }
+ ],
+ "specs": [
+  {
+   "k": "Model",
+   "v": "601-3"
+  },
+  {
+   "k": "Length",
+   "v": "1.85 m (6′1″)"
+  },
+  {
+   "k": "Pieces",
+   "v": "3"
+  },
+  {
+   "k": "Packed length",
+   "v": "72 cm"
+  },
+  {
+   "k": "Lure weight",
+   "v": "12–220 g"
+  },
+  {
+   "k": "Line",
+   "v": "PE 4–6"
+  },
+  {
+   "k": "Rod weight",
+   "v": "202 g"
+  },
+  {
+   "k": "Action",
+   "v": "Fast (F)"
+  },
+  {
+   "k": "Power",
+   "v": "XXXH"
+  },
+  {
+   "k": "Guides",
+   "v": "Fuji SiC"
+  },
+  {
+   "k": "Handle",
+   "v": "Casting"
+  },
+  {
+   "k": "Series",
+   "v": "EXP"
+  }
+ ],
+ "sig": {
+  "maker": "Arisu by Black Ops.",
+  "name": "Off Record",
+  "line": "A three-piece casting rod from the EXP series, rated XXXH for 12–220 g lures.",
+  "hero": {
+   "key": "hero",
+   "fit": "cover",
+   "pos": "75% 50%"
+  },
+  "strip": [
+   [
+    "Length",
+    "1.85 m"
+   ],
+   [
+    "Pieces",
+    "3"
+   ],
+   [
+    "Packed",
+    "72 cm"
+   ],
+   [
+    "Lure",
+    "12–220 g"
+   ]
+  ],
+  "story": {
+   "title": "In detail",
+   "intro": "The 601-3 is 1.85 m long and weighs 202 g. The maker rates it XXXH, with a fast action, for 12–220 g lures and PE 4–6 line."
+  },
+  "chapters": [
+   {
+    "key": "c1",
+    "title": "Blank and butt cap",
+    "body": "The blank is printed Arisu Off Record with the EXP series mark. The butt cap carries the model number, 601-3.",
+    "list": [
+     [
+      "Series",
+      "EXP"
+     ],
+     [
+      "Power",
+      "XXXH"
+     ],
+     [
+      "Action",
+      "Fast (F)"
+     ]
+    ]
+   },
+   {
+    "key": "c2",
+    "title": "Three pieces, 72 cm packed",
+    "body": "The rod comes apart into three pieces and measures 72 cm packed.",
+    "list": [
+     [
+      "Length",
+      "1.85 m"
+     ],
+     [
+      "Pieces",
+      "3"
+     ],
+     [
+      "Packed length",
+      "72 cm"
+     ]
+    ]
+   }
+  ],
+  "gallery": {
+   "title": "More photos",
+   "keys": [
+    "g1",
+    "g2",
+    "g3",
+    "g4"
+   ]
+  },
+  "specs_note": "Figures are the maker’s published specifications.",
+  "tone": "night"
+ },
+ "sig_light": []
+}

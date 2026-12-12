@@ -1,0 +1,252 @@
+{
+ "input": {
+  "title": "Arisu The Magician 611-4 Travel Rod",
+  "handle": "arisu-611-4-the-magician-travel-rod",
+  "vendor": "Black Ops",
+  "productType": "Travel Rod",
+  "status": "DRAFT",
+  "templateSuffix": "signature",
+  "tags": [
+   "Travel Rod",
+   "Arisu",
+   "Black Ops",
+   "standard-freight",
+   "house-range",
+   "Baitcast",
+   "Spinning"
+  ],
+  "descriptionHtml": "<p>The Magician 611-4 is a four-piece rod with a fast action and medium-heavy power, for 8–35 g lures and PE 1–2 line. It is made in two versions: casting (611-4, 143 g) and spinning (611-4S, 135 g). The maker describes it as a rod for bottom, surface and heavy-cover fishing.</p><ul><li>2.10 m (6′11″), four pieces</li><li>Packed length 60.5 cm</li><li>Lure 8–35 g, line PE 1–2</li><li>Rod weight 143 g (casting) or 135 g (spinning)</li><li>Fast action, medium-heavy power</li><li>Fuji SiC guides</li></ul>",
+  "seo": {
+   "title": "Arisu The Magician 611-4 Travel Rod, Casting or Spinning",
+   "description": "Arisu The Magician 611-4 travel rod: 2.10 m in four pieces, packs to 60.5 cm, 8–35 g lures, PE 1–2 line. Casting (143 g) or spinning (135 g)."
+  },
+  "productOptions": [
+   {
+    "name": "Type",
+    "position": 1,
+    "values": [
+     {
+      "name": "Casting (611-4)"
+     },
+     {
+      "name": "Spinning (611-4S)"
+     }
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "optionValues": [
+     {
+      "optionName": "Type",
+      "name": "Casting (611-4)"
+     }
+    ],
+    "price": "569.00",
+    "sku": "AR-611-4C",
+    "inventoryPolicy": "DENY",
+    "inventoryItem": {
+     "tracked": true,
+     "requiresShipping": true,
+     "measurement": {
+      "weight": {
+       "unit": "KILOGRAMS",
+       "value": 0.6
+      }
+     }
+    },
+    "inventoryQuantities": [
+     {
+      "locationId": "gid://shopify/Location/114439815444",
+      "name": "available",
+      "quantity": 0
+     }
+    ]
+   },
+   {
+    "optionValues": [
+     {
+      "optionName": "Type",
+      "name": "Spinning (611-4S)"
+     }
+    ],
+    "price": "569.00",
+    "sku": "AR-611-4S",
+    "inventoryPolicy": "DENY",
+    "inventoryItem": {
+     "tracked": true,
+     "requiresShipping": true,
+     "measurement": {
+      "weight": {
+       "unit": "KILOGRAMS",
+       "value": 0.6
+      }
+     }
+    },
+    "inventoryQuantities": [
+     {
+      "locationId": "gid://shopify/Location/114439815444",
+      "name": "available",
+      "quantity": 8
+     }
+    ]
+   }
+  ]
+ },
+ "files": [
+  {
+   "key": "p1",
+   "filename": "lxsig-ar611-p1-x.jpg",
+   "alt": "Arisu The Magician 611-4 travel rod: blank printed The Magician STD, reel seat and butt cap printed 611-4",
+   "w": 1057,
+   "h": 1058,
+   "kb": 42
+  },
+  {
+   "key": "hero",
+   "filename": "lxsig-ar611-hero-x.jpg",
+   "alt": "Arisu The Magician 611-4 blank label, reel seat and butt cap",
+   "w": 1748,
+   "h": 1400,
+   "kb": 69
+  },
+  {
+   "key": "c1",
+   "filename": "lxsig-ar611-c1-x.jpg",
+   "alt": "Blank printed Arisu The Magician STD and butt cap printed 611-4",
+   "w": 1393,
+   "h": 929,
+   "kb": 50
+  },
+  {
+   "key": "g5",
+   "filename": "lxsig-ar611-g5-x.jpg",
+   "alt": "Six Arisu blanks side by side, printed The Whiskers MGS, The DarkWhip STD, The Magician STD, The Solution STD, The Caster STD and The Double Punch EXP",
+   "w": 1080,
+   "h": 785,
+   "kb": 64
+  },
+  {
+   "key": "g6",
+   "filename": "lxsig-ar611-g6-x.jpg",
+   "alt": "Arisu butt sections arranged as a star, with butt caps printed 710-5, 700, 611-4, 608-4 and 602-4",
+   "w": 1080,
+   "h": 917,
+   "kb": 68
+  }
+ ],
+ "specs": [
+  {
+   "k": "Model",
+   "v": "611-4 casting (611-4C in the maker’s table) · 611-4S spinning"
+  },
+  {
+   "k": "Length",
+   "v": "2.10 m (6′11″)"
+  },
+  {
+   "k": "Pieces",
+   "v": "4"
+  },
+  {
+   "k": "Packed length",
+   "v": "60.5 cm"
+  },
+  {
+   "k": "Lure weight",
+   "v": "8–35 g"
+  },
+  {
+   "k": "Line",
+   "v": "PE 1–2"
+  },
+  {
+   "k": "Rod weight",
+   "v": "143 g (casting) · 135 g (spinning)"
+  },
+  {
+   "k": "Action",
+   "v": "Fast (F)"
+  },
+  {
+   "k": "Power",
+   "v": "Medium-heavy (MH)"
+  },
+  {
+   "k": "Guides",
+   "v": "Fuji SiC"
+  },
+  {
+   "k": "Handle",
+   "v": "Casting or spinning"
+  },
+  {
+   "k": "Series",
+   "v": "STD"
+  }
+ ],
+ "sig": {
+  "maker": "Arisu by Black Ops.",
+  "name": "The Magician",
+  "line": "A 2.10 m four-piece rod for 8–35 g lures, made with a casting or a spinning handle.",
+  "hero": {
+   "key": "hero",
+   "fit": "frame",
+   "pos": "68% 50%"
+  },
+  "strip": [
+   [
+    "Length",
+    "2.10 m"
+   ],
+   [
+    "Pieces",
+    "4"
+   ],
+   [
+    "Packed",
+    "60.5 cm"
+   ],
+   [
+    "Lure",
+    "8–35 g"
+   ]
+  ],
+  "story": {
+   "title": "In detail",
+   "intro": "The 611-4 is 2.10 m long in four pieces. The maker rates it medium-heavy power with a fast action, for 8–35 g lures and PE 1–2 line."
+  },
+  "chapters": [
+   {
+    "key": "c1",
+    "title": "Casting or spinning",
+    "body": "The maker’s table lists two versions: the 611-4C with a casting handle at 143 g, and the 611-4S with a spinning handle at 135 g. Length, lure and line ratings are the same for both.",
+    "body2": "The butt cap is printed 611-4 on both versions.",
+    "list": [
+     [
+      "Casting",
+      "143 g"
+     ],
+     [
+      "Spinning",
+      "135 g"
+     ],
+     [
+      "Series",
+      "STD"
+     ]
+    ]
+   }
+  ],
+  "gallery": {
+   "title": "More photos",
+   "keys": [
+    "g5",
+    "g6"
+   ]
+  },
+  "specs_note": "Figures are the maker’s published specifications.",
+  "tone": "night"
+ },
+ "sig_light": []
+}

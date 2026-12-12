@@ -1,0 +1,69 @@
+name: Daily update
+
+# Every day: pull the store's public data, rebuild the knowledge base, run the quality gate,
+# and publish to GitHub Pages only if every check passes. See WORKFLOW.md.
+on:
+  schedule:
+    - cron: "0 17 * * *"     # 04:00 Melbourne (AEDT) / 03:00 (AEST)
+  workflow_dispatch:
+    inputs:
+      note:
+        description: "Optional line for the public change log (e.g. a policy change)"
+        required: false
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: Sync from lurexfishing.com.au
+        run: uv run -q --python 3.12 --with markdown --with markdownify --with beautifulsoup4 python -I sync.py
+      - name: Build
+        env:
+          NOTE: ${{ github.event.inputs.note }}
+        run: uv run -q --python 3.12 --with markdown --with markdownify --with beautifulsoup4 python -I build.py
+      - name: Quality check (blocks publishing on any FAIL)
+        run: uv run -q --python 3.12 --with beautifulsoup4 python -I check.py
+      - name: Save quality report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: check-report
+          path: check-report.md
+      - name: Keep the change log
+        run: |
+          if ! git diff --quiet data/history.json; then
+            git config user.name "lurex-kb-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/history.json
+            git commit -m "Change log: $(date -u +%F)"
+            git push
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+      - uses: actions/checkout@v4
+      - name: Tell Bing (IndexNow) the site changed
+        run: sh indexnow.sh || true

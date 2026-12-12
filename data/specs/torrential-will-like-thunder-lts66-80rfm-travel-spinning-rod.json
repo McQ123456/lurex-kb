@@ -1,0 +1,436 @@
+{
+ "input": {
+  "title": "Torrential Will Like Thunder LTS66-80RFM 6-in-1 Travel Spinning Rod",
+  "handle": "torrential-will-like-thunder-lts66-80rfm-travel-spinning-rod",
+  "vendor": "Torrential Will",
+  "productType": "Travel Rod",
+  "status": "DRAFT",
+  "templateSuffix": "signature",
+  "tags": [
+   "Travel Rod",
+   "Torrential Will",
+   "Like Thunder",
+   "standard-freight",
+   "house-range",
+   "bass-freshwater",
+   "Spinning"
+  ],
+  "descriptionHtml": "<p>The LTS66-80RFM is the spinning model in the Like Thunder travel series. One rod builds into six lengths, from 198 cm to 244 cm, and packs down to 54.2 cm.</p><ul><li>Six lengths: 198, 203, 210.5, 231.5, 236.5 and 244 cm</li><li>Packed length 54.2 cm</li><li>Lures 5–25 g (56 g maximum), line up to PE 3</li><li>Regular-fast action, Medium power</li><li>Fuji SiC guides and Fuji VSS reel seat</li><li>Three butt grips, three 10 g balance weights and a neoprene sleeve included</li></ul>",
+  "seo": {
+   "title": "Torrential Will Like Thunder LTS66-80RFM 6-in-1 Travel Spinning Rod",
+   "description": "Like Thunder LTS66-80RFM travel spinning rod: six lengths from 198 to 244 cm, packs to 54.2 cm, 5–25 g lures, Medium power, Fuji guides and reel seat."
+  },
+  "productOptions": [
+   {
+    "name": "Title",
+    "position": 1,
+    "values": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "optionValues": [
+     {
+      "optionName": "Title",
+      "name": "Default Title"
+     }
+    ],
+    "price": "489.00",
+    "sku": "TW-LTS66-80RFM",
+    "inventoryPolicy": "DENY",
+    "inventoryItem": {
+     "tracked": true,
+     "requiresShipping": true,
+     "measurement": {
+      "weight": {
+       "unit": "KILOGRAMS",
+       "value": 0.7
+      }
+     }
+    },
+    "inventoryQuantities": [
+     {
+      "locationId": "gid://shopify/Location/114439815444",
+      "name": "available",
+      "quantity": 10
+     }
+    ]
+   }
+  ]
+ },
+ "files": [
+  {
+   "key": "p2",
+   "filename": "lxsig-lts66-p2-x.jpg",
+   "alt": "Torrential Will Like Thunder LTS66-80RFM 6-in-1 travel spinning rod: every part supplied, laid out",
+   "w": 1600,
+   "h": 1600,
+   "kb": 70
+  },
+  {
+   "key": "p1",
+   "filename": "lxsig-lts66-p1-x.jpg",
+   "alt": "Torrential Will Like Thunder LTS66-80RFM travel spinning rod: Fuji VSS reel seat, with two rod sections beside it",
+   "w": 2600,
+   "h": 2600,
+   "kb": 434
+  },
+  {
+   "key": "hero",
+   "filename": "lxsig-lts66-hero-x.jpg",
+   "alt": "Like Thunder spinning handle and rod sections with Fuji guides on black",
+   "w": 2600,
+   "h": 2016,
+   "kb": 225
+  },
+  {
+   "key": "c2",
+   "filename": "lxsig-lts66-c2-x.jpg",
+   "alt": "LTS66-80RFM broken down: handle, spare butt grips, extension and rod sections",
+   "w": 2600,
+   "h": 1734,
+   "kb": 149
+  },
+  {
+   "key": "g1",
+   "filename": "lxsig-lts66-g1-x.jpg",
+   "alt": "Rear grip and woven carbon handle section of the LTS66-80RFM, with the tip section lying across it",
+   "w": 2463,
+   "h": 2006,
+   "kb": 264
+  },
+  {
+   "key": "c1",
+   "filename": "lxsig-lts66-c1-x.jpg",
+   "alt": "Fuji VSS spinning reel seat and foregrip on the LTS66-80RFM",
+   "w": 2600,
+   "h": 1109,
+   "kb": 228
+  },
+  {
+   "key": "c3",
+   "filename": "lxsig-lts66-c3-x.jpg",
+   "alt": "Spinning handle with two spare butt grips and their threaded joints",
+   "w": 2600,
+   "h": 1733,
+   "kb": 208
+  },
+  {
+   "key": "g2",
+   "filename": "lxsig-lts66-g2-x.jpg",
+   "alt": "Stripper guide and section ends of the Like Thunder spinning rod",
+   "w": 2600,
+   "h": 2167,
+   "kb": 259
+  }
+ ],
+ "specs": [
+  {
+   "k": "Model",
+   "v": "LTS66-80RFM 6in1"
+  },
+  {
+   "k": "Lengths",
+   "v": "198 · 203 · 210.5 · 231.5 · 236.5 · 244 cm"
+  },
+  {
+   "k": "Packed length",
+   "v": "54.2 cm"
+  },
+  {
+   "k": "Parts",
+   "v": "4 rod sections, 1 extension section, 3 butt grips"
+  },
+  {
+   "k": "Action",
+   "v": "Regular-fast"
+  },
+  {
+   "k": "Power",
+   "v": "Medium"
+  },
+  {
+   "k": "Lure weight",
+   "v": "5–25 g (56 g maximum)"
+  },
+  {
+   "k": "Line",
+   "v": "Up to PE 3"
+  },
+  {
+   "k": "Rod weight",
+   "v": "136–196 g, depending on length"
+  },
+  {
+   "k": "Reel seat",
+   "v": "Fuji VSS (spinning)"
+  },
+  {
+   "k": "Guides",
+   "v": "Fuji SiC"
+  },
+  {
+   "k": "Joints",
+   "v": "CNC 7075 aluminium, reverse thread"
+  },
+  {
+   "k": "Balance weights",
+   "v": "3 × 10 g, fitted in the butt"
+  },
+  {
+   "k": "Supplied with",
+   "v": "Neoprene roll-up sleeve"
+  }
+ ],
+ "sig": {
+  "maker": "Torrential Will · Like Thunder",
+  "name": "LTS66-80RFM",
+  "line": "One spinning rod that builds into six lengths, from 198 to 244 cm, and packs down to 54.2 cm.",
+  "hero": {
+   "key": "hero",
+   "fit": "cover",
+   "pos": "60% 68%"
+  },
+  "strip": [
+   [
+    "Lengths",
+    "198–244 cm"
+   ],
+   [
+    "Packed",
+    "54.2 cm"
+   ],
+   [
+    "Lure",
+    "5–25 g"
+   ],
+   [
+    "Power",
+    "Medium"
+   ]
+  ],
+  "story": {
+   "title": "In detail",
+   "intro": "The LTS66-80RFM is the spinning rod in the Like Thunder series of multi-section travel rods. Its butt grips swap with those of the casting models."
+  },
+  "chapters": [
+   {
+    "key": "c1",
+    "wide": true,
+    "ar": "21/9",
+    "pos": "50% 50%",
+    "title": "Fuji VSS reel seat",
+    "body": "The spinning model has a straight handle with a Fuji VSS reel seat on a thickened grip.",
+    "body2": "Guides are Fuji SiC along the whole rod."
+   },
+   {
+    "key": "c2",
+    "title": "Four sections, one extension, three grips",
+    "body": "The blank is four sections plus a 33.5 cm extension section with its own guide. Fit the extension or leave it out, then choose one of three butt grips: six lengths from one rod.",
+    "body2": "Broken down, the longest part is 54.2 cm. The rod comes in a neoprene roll-up sleeve.",
+    "list": [
+     [
+      "Without extension",
+      "198 · 203 · 210.5 cm"
+     ],
+     [
+      "With extension",
+      "231.5 · 236.5 · 244 cm"
+     ]
+    ]
+   },
+   {
+    "key": "c3",
+    "title": "Butt grips on 7075 aluminium joints",
+    "body": "The joints are CNC-machined 7075 aluminium. The thread is reversed: turn clockwise to loosen and anticlockwise to tighten.",
+    "body2": "Up to three 10 g balance weights fit in the butt to balance the rod against the reel.",
+    "list": [
+     [
+      "Mid grip",
+      "+5 cm"
+     ],
+     [
+      "Long grip",
+      "+12.5 cm"
+     ],
+     [
+      "Balance weights",
+      "3 × 10 g"
+     ]
+    ]
+   }
+  ],
+  "lengths": {
+   "title": "Choose a length",
+   "intro": "Six lengths from the same parts. Rod weight runs from 136 g at the shortest to 196 g at the longest.",
+   "foot": "Lengths are the maker’s figures. The diagram shows which parts are fitted and is not to scale.",
+   "start": 0,
+   "segs": [
+    {
+     "id": "a",
+     "kind": "tip",
+     "f": 48
+    },
+    {
+     "id": "b",
+     "kind": "blank",
+     "f": 48
+    },
+    {
+     "id": "c",
+     "kind": "blank",
+     "f": 48
+    },
+    {
+     "id": "d",
+     "kind": "ext",
+     "f": 33.5
+    },
+    {
+     "id": "e",
+     "kind": "blank",
+     "f": 46
+    },
+    {
+     "id": "h",
+     "kind": "grip",
+     "f": 8
+    },
+    {
+     "id": "g",
+     "kind": "grip",
+     "f": 13
+    },
+    {
+     "id": "f",
+     "kind": "grip",
+     "f": 20.5
+    }
+   ],
+   "items": [
+    {
+     "len": 198,
+     "name": "198 cm",
+     "ft": "6′6″",
+     "use": [
+      "a",
+      "b",
+      "c",
+      "e",
+      "h"
+     ],
+     "ext": "Not fitted",
+     "grip": "Short"
+    },
+    {
+     "len": 203,
+     "name": "203 cm",
+     "ft": "6′8″",
+     "use": [
+      "a",
+      "b",
+      "c",
+      "e",
+      "g"
+     ],
+     "ext": "Not fitted",
+     "grip": "Mid"
+    },
+    {
+     "len": 210.5,
+     "name": "210.5 cm",
+     "ft": "6′11″",
+     "use": [
+      "a",
+      "b",
+      "c",
+      "e",
+      "f"
+     ],
+     "ext": "Not fitted",
+     "grip": "Long"
+    },
+    {
+     "len": 231.5,
+     "name": "231.5 cm",
+     "ft": "7′7″",
+     "use": [
+      "a",
+      "b",
+      "c",
+      "e",
+      "d",
+      "h"
+     ],
+     "ext": "Fitted",
+     "grip": "Short"
+    },
+    {
+     "len": 236.5,
+     "name": "236.5 cm",
+     "ft": "7′9″",
+     "use": [
+      "a",
+      "b",
+      "c",
+      "e",
+      "d",
+      "g"
+     ],
+     "ext": "Fitted",
+     "grip": "Mid"
+    },
+    {
+     "len": 244,
+     "name": "244 cm",
+     "ft": "8′0″",
+     "use": [
+      "a",
+      "b",
+      "c",
+      "e",
+      "d",
+      "f"
+     ],
+     "ext": "Fitted",
+     "grip": "Long"
+    }
+   ],
+   "cols": [
+    [
+     "name",
+     "Length"
+    ],
+    [
+     "ft",
+     "Feet and inches"
+    ],
+    [
+     "ext",
+     "Extension"
+    ],
+    [
+     "grip",
+     "Butt grip"
+    ]
+   ],
+   "lap": 6.2
+  },
+  "gallery": {
+   "title": "More photos",
+   "keys": [
+    "g1",
+    "g2"
+   ]
+  },
+  "specs_note": "Figures are the maker’s published specifications.",
+  "tone": "night"
+ },
+ "sig_light": [
+  "p2"
+ ]
+}

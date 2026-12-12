@@ -1,0 +1,224 @@
+{
+ "input": {
+  "title": "Arisu The DarkWhip II 608-4 Travel Casting Rod",
+  "handle": "arisu-608-4-the-darkwhip-ii-travel-rod",
+  "vendor": "Black Ops",
+  "productType": "Travel Rod",
+  "status": "DRAFT",
+  "templateSuffix": "signature",
+  "tags": [
+   "Travel Rod",
+   "Arisu",
+   "Black Ops",
+   "standard-freight",
+   "house-range",
+   "Baitcast"
+  ],
+  "descriptionHtml": "<p>The DarkWhip II 608-4 is a four-piece casting rod for light rigs and small lures of 3–15 g. The maker lists a Toray T1100 blank with a fine, soft tip. It is 2.03 m long, weighs 122 g and packs down to 59 cm.</p><ul><li>2.03 m (6′8″), four pieces</li><li>Packed length 59 cm</li><li>Lure 3–15 g, line PE 0.4–0.8</li><li>Rod weight 122 g</li><li>Fast action, medium-light power</li><li>Fuji SiC guides</li><li>Toray T1100 blank</li></ul>",
+  "seo": {
+   "title": "Arisu The DarkWhip II 608-4 Travel Casting Rod",
+   "description": "Arisu The DarkWhip II 608-4 travel casting rod: 2.03 m in four pieces, packs to 59 cm, 3–15 g lures, PE 0.4–0.8 line, 122 g. Toray T1100 blank."
+  },
+  "productOptions": [
+   {
+    "name": "Title",
+    "position": 1,
+    "values": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "optionValues": [
+     {
+      "optionName": "Title",
+      "name": "Default Title"
+     }
+    ],
+    "price": "569.00",
+    "sku": "AR-608-4",
+    "inventoryPolicy": "DENY",
+    "inventoryItem": {
+     "tracked": true,
+     "requiresShipping": true,
+     "measurement": {
+      "weight": {
+       "unit": "KILOGRAMS",
+       "value": 0.6
+      }
+     }
+    },
+    "inventoryQuantities": [
+     {
+      "locationId": "gid://shopify/Location/114439815444",
+      "name": "available",
+      "quantity": 3
+     }
+    ]
+   }
+  ]
+ },
+ "files": [
+  {
+   "key": "p1",
+   "filename": "lxsig-ar608-p1-x.jpg",
+   "alt": "Arisu The DarkWhip II 608-4 travel casting rod: blank printed The DarkWhip STD, reel seat and butt cap printed 608-4",
+   "w": 1049,
+   "h": 1050,
+   "kb": 55
+  },
+  {
+   "key": "hero",
+   "filename": "lxsig-ar608-hero-x.jpg",
+   "alt": "Arisu The DarkWhip 608-4 blank label, casting reel seat and butt cap",
+   "w": 1748,
+   "h": 1400,
+   "kb": 87
+  },
+  {
+   "key": "c1",
+   "filename": "lxsig-ar608-c1-x.jpg",
+   "alt": "Blank printed The DarkWhip STD and butt cap printed 608-4",
+   "w": 1302,
+   "h": 868,
+   "kb": 63
+  },
+  {
+   "key": "g1",
+   "filename": "lxsig-ar608-g1-x.jpg",
+   "alt": "Six Arisu blanks side by side, printed The Whiskers MGS, The DarkWhip STD, The Magician STD, The Solution STD, The Caster STD and The Double Punch EXP",
+   "w": 1080,
+   "h": 785,
+   "kb": 64
+  },
+  {
+   "key": "g2",
+   "filename": "lxsig-ar608-g2-x.jpg",
+   "alt": "Arisu butt sections arranged as a star, with butt caps printed 710-5, 700, 611-4, 608-4 and 602-4",
+   "w": 1080,
+   "h": 917,
+   "kb": 68
+  }
+ ],
+ "specs": [
+  {
+   "k": "Model",
+   "v": "608-4"
+  },
+  {
+   "k": "Length",
+   "v": "2.03 m (6′8″)"
+  },
+  {
+   "k": "Pieces",
+   "v": "4"
+  },
+  {
+   "k": "Packed length",
+   "v": "59 cm"
+  },
+  {
+   "k": "Lure weight",
+   "v": "3–15 g"
+  },
+  {
+   "k": "Line",
+   "v": "PE 0.4–0.8"
+  },
+  {
+   "k": "Rod weight",
+   "v": "122 g"
+  },
+  {
+   "k": "Action",
+   "v": "Fast (F)"
+  },
+  {
+   "k": "Power",
+   "v": "Medium-light (ML)"
+  },
+  {
+   "k": "Guides",
+   "v": "Fuji SiC"
+  },
+  {
+   "k": "Handle",
+   "v": "Casting"
+  },
+  {
+   "k": "Series",
+   "v": "STD"
+  },
+  {
+   "k": "Blank",
+   "v": "Toray T1100 carbon"
+  }
+ ],
+ "sig": {
+  "maker": "Arisu by Black Ops.",
+  "name": "The DarkWhip II",
+  "line": "A four-piece casting rod on a Toray T1100 blank, for 3–15 g lures.",
+  "hero": {
+   "key": "hero",
+   "fit": "frame",
+   "pos": "55% 50%"
+  },
+  "strip": [
+   [
+    "Length",
+    "2.03 m"
+   ],
+   [
+    "Pieces",
+    "4"
+   ],
+   [
+    "Packed",
+    "59 cm"
+   ],
+   [
+    "Lure",
+    "3–15 g"
+   ]
+  ],
+  "story": {
+   "title": "In detail",
+   "intro": "The 608-4 is 2.03 m long in four pieces and weighs 122 g. The maker rates it medium-light power with a fast action, for PE 0.4–0.8 line."
+  },
+  "chapters": [
+   {
+    "key": "c1",
+    "title": "Toray T1100 blank",
+    "body": "The maker lists a Toray T1100 carbon blank with a fine, soft tip.",
+    "body2": "On the rod the blank is printed The DarkWhip with the STD series mark, and the butt cap carries 608-4.",
+    "list": [
+     [
+      "Blank",
+      "Toray T1100"
+     ],
+     [
+      "Series",
+      "STD"
+     ],
+     [
+      "Power",
+      "Medium-light (ML)"
+     ]
+    ]
+   }
+  ],
+  "gallery": {
+   "title": "More photos",
+   "keys": [
+    "g1",
+    "g2"
+   ]
+  },
+  "specs_note": "Figures are the maker’s published specifications.",
+  "tone": "night"
+ },
+ "sig_light": []
+}

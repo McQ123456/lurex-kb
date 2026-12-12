@@ -1,0 +1,232 @@
+{
+ "input": {
+  "title": "Arisu Ripple 609-4 Travel Casting Rod",
+  "handle": "arisu-609-4-ripple-travel-rod",
+  "vendor": "Black Ops",
+  "productType": "Travel Rod",
+  "status": "DRAFT",
+  "templateSuffix": "signature",
+  "tags": [
+   "Travel Rod",
+   "Arisu",
+   "Black Ops",
+   "standard-freight",
+   "house-range",
+   "Baitcast"
+  ],
+  "descriptionHtml": "<p>The Ripple 609-4 is a four-piece casting rod with heavy power and a fast action, for 10–42 g lures and PE 1–3 line. It is 2.04 m long, weighs 138 g and packs down to 60 cm. The maker’s catalogue page refers to snakehead and topwater fishing.</p><ul><li>2.04 m (6′9″), four pieces</li><li>Packed length 60 cm</li><li>Lure 10–42 g, line PE 1–3</li><li>Rod weight 138 g</li><li>Fast action, heavy power</li><li>Fuji SiC guides</li></ul>",
+  "seo": {
+   "title": "Arisu Ripple 609-4 Travel Casting Rod",
+   "description": "Arisu Ripple 609-4 travel casting rod: 2.04 m in four pieces, packs to 60 cm, 10–42 g lures, PE 1–3 line, 138 g. Fast action, heavy power."
+  },
+  "productOptions": [
+   {
+    "name": "Title",
+    "position": 1,
+    "values": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "optionValues": [
+     {
+      "optionName": "Title",
+      "name": "Default Title"
+     }
+    ],
+    "price": "569.00",
+    "sku": "AR-609-4",
+    "inventoryPolicy": "DENY",
+    "inventoryItem": {
+     "tracked": true,
+     "requiresShipping": true,
+     "measurement": {
+      "weight": {
+       "unit": "KILOGRAMS",
+       "value": 0.6
+      }
+     }
+    },
+    "inventoryQuantities": [
+     {
+      "locationId": "gid://shopify/Location/114439815444",
+      "name": "available",
+      "quantity": 0
+     }
+    ]
+   }
+  ]
+ },
+ "files": [
+  {
+   "key": "p1",
+   "filename": "lxsig-ar609-p1-x.jpg",
+   "alt": "Arisu Ripple 609-4 travel casting rod: casting grip, labelled blank, butt cap and tip sections",
+   "w": 2600,
+   "h": 2600,
+   "kb": 827
+  },
+  {
+   "key": "hero",
+   "filename": "lxsig-ar609-hero-x.jpg",
+   "alt": "Arisu Ripple 609-4 casting grip, blank label and butt cap on a dark surface",
+   "w": 2600,
+   "h": 1462,
+   "kb": 599
+  },
+  {
+   "key": "c1",
+   "filename": "lxsig-ar609-c1-x.jpg",
+   "alt": "Ripple 609-4 blank label with the SST mark and the 609-4 butt cap",
+   "w": 2600,
+   "h": 1733,
+   "kb": 632
+  },
+  {
+   "key": "g1",
+   "filename": "lxsig-ar609-g1-x.jpg",
+   "alt": "Grips with butt caps 601-3, 609-4 and 78-86 above blanks labelled Off Record, Ripple and Dark Blade",
+   "w": 2600,
+   "h": 1730,
+   "kb": 440
+  },
+  {
+   "key": "g2",
+   "filename": "lxsig-ar609-g2-x.jpg",
+   "alt": "Three Arisu blanks side by side: Off Record EXP, Ripple SST and Dark Blade STD",
+   "w": 2600,
+   "h": 1730,
+   "kb": 519
+  },
+  {
+   "key": "g3",
+   "filename": "lxsig-ar609-g3-x.jpg",
+   "alt": "Four Arisu blanks: Off Record, Ripple and two Dark Blade sections",
+   "w": 2600,
+   "h": 1505,
+   "kb": 438
+  }
+ ],
+ "specs": [
+  {
+   "k": "Model",
+   "v": "609-4"
+  },
+  {
+   "k": "Length",
+   "v": "2.04 m (6′9″)"
+  },
+  {
+   "k": "Pieces",
+   "v": "4"
+  },
+  {
+   "k": "Packed length",
+   "v": "60 cm"
+  },
+  {
+   "k": "Lure weight",
+   "v": "10–42 g"
+  },
+  {
+   "k": "Line",
+   "v": "PE 1–3"
+  },
+  {
+   "k": "Rod weight",
+   "v": "138 g"
+  },
+  {
+   "k": "Action",
+   "v": "Fast (F)"
+  },
+  {
+   "k": "Power",
+   "v": "Heavy (H)"
+  },
+  {
+   "k": "Guides",
+   "v": "Fuji SiC"
+  },
+  {
+   "k": "Handle",
+   "v": "Casting"
+  },
+  {
+   "k": "Series",
+   "v": "SST"
+  },
+  {
+   "k": "Blank",
+   "v": "Carbon; the maker’s catalogue page names T800 and T1100"
+  }
+ ],
+ "sig": {
+  "maker": "Arisu by Black Ops.",
+  "name": "Ripple",
+  "line": "A heavy-power four-piece casting rod for 10–42 g lures that weighs 138 g.",
+  "hero": {
+   "key": "hero",
+   "fit": "cover",
+   "pos": "45% 50%"
+  },
+  "strip": [
+   [
+    "Length",
+    "2.04 m"
+   ],
+   [
+    "Pieces",
+    "4"
+   ],
+   [
+    "Packed",
+    "60 cm"
+   ],
+   [
+    "Lure",
+    "10–42 g"
+   ]
+  ],
+  "story": {
+   "title": "In detail",
+   "intro": "The 609-4 is 2.04 m long in four pieces and weighs 138 g. The maker rates it heavy power with a fast action, for PE 1–3 line."
+  },
+  "chapters": [
+   {
+    "key": "c1",
+    "title": "Blank and butt cap",
+    "body": "The blank is printed Arisu Ripple with the SST series mark, and the butt cap carries 609-4.",
+    "list": [
+     [
+      "Series",
+      "SST"
+     ],
+     [
+      "Power",
+      "Heavy (H)"
+     ],
+     [
+      "Action",
+      "Fast (F)"
+     ]
+    ]
+   }
+  ],
+  "gallery": {
+   "title": "More photos",
+   "keys": [
+    "g1",
+    "g2",
+    "g3"
+   ]
+  },
+  "specs_note": "Figures are the maker’s published specifications.",
+  "tone": "night"
+ },
+ "sig_light": []
+}

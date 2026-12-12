@@ -1,0 +1,221 @@
+{
+ "input": {
+  "title": "Arisu The Caster 710-5 Travel Casting Rod",
+  "handle": "arisu-710-5-the-caster-travel-rod",
+  "vendor": "Black Ops",
+  "productType": "Travel Rod",
+  "status": "DRAFT",
+  "templateSuffix": "signature",
+  "tags": [
+   "Travel Rod",
+   "Arisu",
+   "Black Ops",
+   "standard-freight",
+   "house-range",
+   "Baitcast"
+  ],
+  "descriptionHtml": "<p>The Caster 710-5 is a five-piece casting rod, 2.38 m long, for 10–65 g lures and PE 2–4 line. It weighs 176 g and packs down to 52.5 cm. The maker reports grouper to 50 kg landed on it.</p><ul><li>2.38 m (7′10″), five pieces</li><li>Packed length 52.5 cm</li><li>Lure 10–65 g, line PE 2–4</li><li>Rod weight 176 g</li><li>Regular-fast action, heavy power</li><li>Fuji SiC guides</li></ul>",
+  "seo": {
+   "title": "Arisu The Caster 710-5 Travel Casting Rod",
+   "description": "Arisu The Caster 710-5 travel casting rod: 2.38 m in five pieces, packs to 52.5 cm, 10–65 g lures, PE 2–4 line, 176 g. Heavy power."
+  },
+  "productOptions": [
+   {
+    "name": "Title",
+    "position": 1,
+    "values": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "optionValues": [
+     {
+      "optionName": "Title",
+      "name": "Default Title"
+     }
+    ],
+    "price": "629.00",
+    "sku": "AR-710-5",
+    "inventoryPolicy": "DENY",
+    "inventoryItem": {
+     "tracked": true,
+     "requiresShipping": true,
+     "measurement": {
+      "weight": {
+       "unit": "KILOGRAMS",
+       "value": 0.6
+      }
+     }
+    },
+    "inventoryQuantities": [
+     {
+      "locationId": "gid://shopify/Location/114439815444",
+      "name": "available",
+      "quantity": 5
+     }
+    ]
+   }
+  ]
+ },
+ "files": [
+  {
+   "key": "p1",
+   "filename": "lxsig-ar710-p1-x.jpg",
+   "alt": "Arisu The Caster 710-5 travel casting rod: blank printed The Caster STD, reel seat and butt cap printed 710-5",
+   "w": 1049,
+   "h": 1049,
+   "kb": 40
+  },
+  {
+   "key": "hero",
+   "filename": "lxsig-ar710-hero-x.jpg",
+   "alt": "Arisu The Caster 710-5 blank label, reel seat and butt cap",
+   "w": 1748,
+   "h": 1400,
+   "kb": 57
+  },
+  {
+   "key": "c1",
+   "filename": "lxsig-ar710-c1-x.jpg",
+   "alt": "The Caster 710-5 butt section with a baitcast reel on wooden planks",
+   "w": 1187,
+   "h": 523,
+   "kb": 86
+  },
+  {
+   "key": "g5",
+   "filename": "lxsig-ar710-g5-x.jpg",
+   "alt": "Six Arisu blanks side by side, printed The Whiskers MGS, The DarkWhip STD, The Magician STD, The Solution STD, The Caster STD and The Double Punch EXP",
+   "w": 1080,
+   "h": 785,
+   "kb": 64
+  },
+  {
+   "key": "g6",
+   "filename": "lxsig-ar710-g6-x.jpg",
+   "alt": "Arisu butt sections arranged as a star, with butt caps printed 710-5, 700, 611-4, 608-4 and 602-4",
+   "w": 1080,
+   "h": 917,
+   "kb": 68
+  }
+ ],
+ "specs": [
+  {
+   "k": "Model",
+   "v": "710-5"
+  },
+  {
+   "k": "Length",
+   "v": "2.38 m (7′10″)"
+  },
+  {
+   "k": "Pieces",
+   "v": "5"
+  },
+  {
+   "k": "Packed length",
+   "v": "52.5 cm"
+  },
+  {
+   "k": "Lure weight",
+   "v": "10–65 g"
+  },
+  {
+   "k": "Line",
+   "v": "PE 2–4"
+  },
+  {
+   "k": "Rod weight",
+   "v": "176 g"
+  },
+  {
+   "k": "Action",
+   "v": "Regular-fast (RF)"
+  },
+  {
+   "k": "Power",
+   "v": "Heavy (H)"
+  },
+  {
+   "k": "Guides",
+   "v": "Fuji SiC"
+  },
+  {
+   "k": "Handle",
+   "v": "Casting"
+  },
+  {
+   "k": "Series",
+   "v": "STD"
+  }
+ ],
+ "sig": {
+  "maker": "Arisu by Black Ops.",
+  "name": "The Caster",
+  "line": "A 2.38 m five-piece casting rod for 10–65 g lures and PE 2–4 line.",
+  "hero": {
+   "key": "hero",
+   "fit": "frame",
+   "pos": "40% 50%"
+  },
+  "strip": [
+   [
+    "Length",
+    "2.38 m"
+   ],
+   [
+    "Pieces",
+    "5"
+   ],
+   [
+    "Packed",
+    "52.5 cm"
+   ],
+   [
+    "Lure",
+    "10–65 g"
+   ]
+  ],
+  "story": {
+   "title": "In detail",
+   "intro": "The 710-5 is 2.38 m long in five pieces and weighs 176 g. The maker rates it heavy power with a regular-fast action."
+  },
+  "chapters": [
+   {
+    "key": "c1",
+    "wide": true,
+    "ar": "21/9",
+    "title": "Heavy power, PE 2–4",
+    "body": "The maker rates the rod for 10–65 g lures and PE 2–4 line, and reports grouper to 50 kg landed on it.",
+    "list": [
+     [
+      "Power",
+      "Heavy (H)"
+     ],
+     [
+      "Lure weight",
+      "10–65 g"
+     ],
+     [
+      "Line",
+      "PE 2–4"
+     ]
+    ]
+   }
+  ],
+  "gallery": {
+   "title": "More photos",
+   "keys": [
+    "g5",
+    "g6"
+   ]
+  },
+  "specs_note": "Figures are the maker’s published specifications.",
+  "tone": "night"
+ },
+ "sig_light": []
+}
