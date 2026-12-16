@@ -220,6 +220,16 @@
    "price": 24.25,
    "in_stock": true
   },
+  "accuphy-pinglive-mini-live-sonar": {
+   "title": "Accuphy PingLive Mini Portable Live Sonar",
+   "price": 879.0,
+   "in_stock": true
+  },
+  "accuphy-pinglive-live-sonar": {
+   "title": "Accuphy PingLive Wireless Live Sonar",
+   "price": 2099.0,
+   "in_stock": true
+  },
   "blueblue-gachipop-tulipa-230-slim-popper": {
    "title": "BlueBlue Gachipop Tulipa 230 Slim Popper",
    "price": 43.15,
@@ -398,7 +408,7 @@
   "daiwa-lurenist-mobile-86ml-4-travel-rod": {
    "title": "Daiwa Lurenist Mobile 86ML-4 Travel Rod",
    "price": 149.0,
-   "in_stock": false
+   "in_stock": true
   },
   "daiwa-slp-works-25-saltiga-8000-h-semi-order-spinning-reel": {
    "title": "Daiwa SLP Works 25 Saltiga 8000-H Semi-Order Spinning Reel",
@@ -445,14 +455,169 @@
    "price": 9.99,
    "in_stock": true
   },
+  "deps-akican-vib-diy-vibe-kit-7g": {
+   "title": "deps Akican Vib DIY Vibe Kit 7g (Makes 2)",
+   "price": 12.55,
+   "in_stock": true
+  },
+  "deps-b-custom-spinnerbait": {
+   "title": "deps B Custom Spinnerbait",
+   "price": 27.85,
+   "in_stock": true
+  },
+  "deps-balisong-minnow-100sp-130sp-jerkbait": {
+   "title": "deps Balisong Minnow 100SP & 130SP Jerkbait",
+   "price": 33.25,
+   "in_stock": true
+  },
+  "deps-bumble-shad-paddle-tail-soft-plastic": {
+   "title": "deps Bumble Shad Paddle-Tail Soft Plastic",
+   "price": 18.85,
+   "in_stock": true
+  },
+  "deps-bumblehead-swimbait-jig-head": {
+   "title": "deps Bumblehead Swimbait Jig Head",
+   "price": 10.75,
+   "in_stock": true
+  },
+  "deps-buzzjet-jr-surface-lure": {
+   "title": "deps Buzzjet & Buzzjet Jr. Surface Lure",
+   "price": 35.95,
+   "in_stock": true
+  },
+  "deps-evoke-4-0-deep-crankbait": {
+   "title": "deps Evoke 4.0 Deep Crankbait",
+   "price": 49.45,
+   "in_stock": true
+  },
+  "deps-evoke-zero-150-prop-surface-lure": {
+   "title": "deps Evoke Zero 150 Prop Surface Lure",
+   "price": 62.95,
+   "in_stock": true
+  },
+  "deps-folding-container-50l": {
+   "title": "deps Folding Container 50L",
+   "price": 143.0,
+   "in_stock": true
+  },
   "deps-giragira-kougeki-370mm-glide-bait": {
    "title": "deps Giragira Kougeki 370mm Glide Bait",
    "price": 269.0,
    "in_stock": true
   },
+  "deps-huge-buzzbait-type-ii-type-iii": {
+   "title": "deps HUGE Buzzbait Type II & Type III",
+   "price": 35.05,
+   "in_stock": true
+  },
+  "deps-huge-circuit-vib-blade-bait": {
+   "title": "deps HUGE Circuit Vib Blade Bait",
+   "price": 26.05,
+   "in_stock": true
+  },
   "deps-huge-spinnerbait": {
    "title": "deps HUGE Spinnerbait",
    "price": 33.25,
+   "in_stock": true
+  },
+  "deps-hook-sharpener-ii": {
+   "title": "deps Hook Sharpener II",
+   "price": 17.05,
+   "in_stock": true
+  },
+  "deps-huge-custom-h2n-64r-3-piece-travel-rod": {
+   "title": "deps Huge Custom H2N-64R 3-Piece Travel Rod",
+   "price": 998.0,
+   "in_stock": true
+  },
+  "deps-huge-custom-tuna-743xxx-783xxx-3-piece-tuna-rod": {
+   "title": "deps Huge Custom TUNA-743XXX & 783XXX 3-Piece Tuna Rod",
+   "price": 1250.0,
+   "in_stock": true
+  },
+  "deps-kro-spintail-blade-bait": {
+   "title": "deps KRO Spintail Blade Bait",
+   "price": 26.05,
+   "in_stock": true
+  },
+  "deps-lure-sleeve-3-pack": {
+   "title": "deps Lure Sleeve (3-Pack)",
+   "price": 29.65,
+   "in_stock": true
+  },
+  "deps-ms-vibration-lipless-crankbait": {
+   "title": "deps MS Vibration Lipless Crankbait",
+   "price": 31.45,
+   "in_stock": true
+  },
+  "deps-mt-wake-jointed-wakebait": {
+   "title": "deps MT Wake Jointed Wakebait",
+   "price": 43.15,
+   "in_stock": true
+  },
+  "deps-mini-bros-spinnerbait": {
+   "title": "deps Mini Bros Spinnerbait",
+   "price": 24.25,
+   "in_stock": true
+  },
+  "deps-nz-crawler-jr-surface-lure": {
+   "title": "deps NZ Crawler & NZ Crawler Jr. Surface Lure",
+   "price": 78.25,
+   "in_stock": true
+  },
+  "deps-new-highsider-172-220-swimbait": {
+   "title": "deps New Highsider 172 & 220 Swimbait",
+   "price": 98.1,
+   "in_stock": true
+  },
+  "deps-new-mad-waver-buzzbait": {
+   "title": "deps New Mad Waver Buzzbait",
+   "price": 31.45,
+   "in_stock": true
+  },
+  "deps-new-silent-killer-175-swimbait": {
+   "title": "deps New Silent Killer 175 Swimbait",
+   "price": 98.1,
+   "in_stock": true
+  },
+  "deps-new-slide-swimmer-175-250-swimbait": {
+   "title": "deps New Slide Swimmer 175 & 250 Swimbait",
+   "price": 107.0,
+   "in_stock": true
+  },
+  "deps-polartec-neck-warmer": {
+   "title": "deps Polartec Neck Warmer",
+   "price": 78.25,
+   "in_stock": true
+  },
+  "deps-pulse-cod-jr-popper": {
+   "title": "deps Pulse Cod & Pulse Cod Jr. Popper",
+   "price": 29.65,
+   "in_stock": true
+  },
+  "deps-sakamata-shad-soft-plastic": {
+   "title": "deps Sakamata Shad Soft Plastic",
+   "price": 19.75,
+   "in_stock": true
+  },
+  "deps-sidewinder-great-performer-baitcasting-rod": {
+   "title": "deps Sidewinder Great Performer Baitcasting Rod",
+   "price": 854.0,
+   "in_stock": true
+  },
+  "deps-sidewinder-strong-mind-strong-jerk-swimbait-rod": {
+   "title": "deps Sidewinder Strong Mind & Strong Jerk Swimbait Rod",
+   "price": 1106.0,
+   "in_stock": true
+  },
+  "deps-stainless-pliers": {
+   "title": "deps Stainless Pliers",
+   "price": 152.0,
+   "in_stock": true
+  },
+  "deps-tackle-box": {
+   "title": "deps Tackle Box",
+   "price": 14.35,
    "in_stock": true
   },
   "fishman-seadz-varuna-j-631-baitcasting-rod": {
@@ -873,6 +1038,45 @@
   "hiking-trout-fishing-pack-rod-high-country"
  ],
  "log": [
+  {
+   "date": "2026-12-16",
+   "items": [
+    "New product: [Accuphy PingLive Mini Portable Live Sonar](products/accuphy-pinglive-mini-live-sonar.html)",
+    "New product: [Accuphy PingLive Wireless Live Sonar](products/accuphy-pinglive-live-sonar.html)",
+    "New product: [deps Akican Vib DIY Vibe Kit 7g (Makes 2)](products/deps-akican-vib-diy-vibe-kit-7g.html)",
+    "New product: [deps B Custom Spinnerbait](products/deps-b-custom-spinnerbait.html)",
+    "New product: [deps Balisong Minnow 100SP & 130SP Jerkbait](products/deps-balisong-minnow-100sp-130sp-jerkbait.html)",
+    "New product: [deps Bumble Shad Paddle-Tail Soft Plastic](products/deps-bumble-shad-paddle-tail-soft-plastic.html)",
+    "New product: [deps Bumblehead Swimbait Jig Head](products/deps-bumblehead-swimbait-jig-head.html)",
+    "New product: [deps Buzzjet & Buzzjet Jr. Surface Lure](products/deps-buzzjet-jr-surface-lure.html)",
+    "New product: [deps Evoke 4.0 Deep Crankbait](products/deps-evoke-4-0-deep-crankbait.html)",
+    "New product: [deps Evoke Zero 150 Prop Surface Lure](products/deps-evoke-zero-150-prop-surface-lure.html)",
+    "New product: [deps Folding Container 50L](products/deps-folding-container-50l.html)",
+    "New product: [deps HUGE Buzzbait Type II & Type III](products/deps-huge-buzzbait-type-ii-type-iii.html)",
+    "New product: [deps HUGE Circuit Vib Blade Bait](products/deps-huge-circuit-vib-blade-bait.html)",
+    "New product: [deps Hook Sharpener II](products/deps-hook-sharpener-ii.html)",
+    "New product: [deps Huge Custom H2N-64R 3-Piece Travel Rod](products/deps-huge-custom-h2n-64r-3-piece-travel-rod.html)",
+    "New product: [deps Huge Custom TUNA-743XXX & 783XXX 3-Piece Tuna Rod](products/deps-huge-custom-tuna-743xxx-783xxx-3-piece-tuna-rod.html)",
+    "New product: [deps KRO Spintail Blade Bait](products/deps-kro-spintail-blade-bait.html)",
+    "New product: [deps Lure Sleeve (3-Pack)](products/deps-lure-sleeve-3-pack.html)",
+    "New product: [deps MS Vibration Lipless Crankbait](products/deps-ms-vibration-lipless-crankbait.html)",
+    "New product: [deps MT Wake Jointed Wakebait](products/deps-mt-wake-jointed-wakebait.html)",
+    "New product: [deps Mini Bros Spinnerbait](products/deps-mini-bros-spinnerbait.html)",
+    "New product: [deps NZ Crawler & NZ Crawler Jr. Surface Lure](products/deps-nz-crawler-jr-surface-lure.html)",
+    "New product: [deps New Highsider 172 & 220 Swimbait](products/deps-new-highsider-172-220-swimbait.html)",
+    "New product: [deps New Mad Waver Buzzbait](products/deps-new-mad-waver-buzzbait.html)",
+    "New product: [deps New Silent Killer 175 Swimbait](products/deps-new-silent-killer-175-swimbait.html)",
+    "New product: [deps New Slide Swimmer 175 & 250 Swimbait](products/deps-new-slide-swimmer-175-250-swimbait.html)",
+    "New product: [deps Polartec Neck Warmer](products/deps-polartec-neck-warmer.html)",
+    "New product: [deps Pulse Cod & Pulse Cod Jr. Popper](products/deps-pulse-cod-jr-popper.html)",
+    "New product: [deps Sakamata Shad Soft Plastic](products/deps-sakamata-shad-soft-plastic.html)",
+    "New product: [deps Sidewinder Great Performer Baitcasting Rod](products/deps-sidewinder-great-performer-baitcasting-rod.html)",
+    "New product: [deps Sidewinder Strong Mind & Strong Jerk Swimbait Rod](products/deps-sidewinder-strong-mind-strong-jerk-swimbait-rod.html)",
+    "New product: [deps Stainless Pliers](products/deps-stainless-pliers.html)",
+    "New product: [deps Tackle Box](products/deps-tackle-box.html)",
+    "Back in stock: [Daiwa Lurenist Mobile 86ML-4 Travel Rod](products/daiwa-lurenist-mobile-86ml-4-travel-rod.html)"
+   ]
+  },
   {
    "date": "2026-12-12",
    "items": [
