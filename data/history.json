@@ -65,6 +65,71 @@
    "price": 440.0,
    "in_stock": true
   },
+  "studio-composite-oval-wire-split-ring": {
+   "title": "Studio Composite Oval Wire Split Ring",
+   "price": 9.45,
+   "in_stock": true
+  },
+  "studio-composite-paradox-baitcasting-rod": {
+   "title": "Studio Composite Paradox Baitcasting Rod",
+   "price": 799.0,
+   "in_stock": true
+  },
+  "studio-composite-paradox-parker-baitcasting-rod": {
+   "title": "Studio Composite Paradox Parker Baitcasting Rod",
+   "price": 799.0,
+   "in_stock": true
+  },
+  "studio-composite-paradox-spinning-rod": {
+   "title": "Studio Composite Paradox Spinning Rod",
+   "price": 799.0,
+   "in_stock": true
+  },
+  "studio-composite-rc-sc-ex-plus-carbon-baitcaster-handle": {
+   "title": "Studio Composite RC-SC EX Plus Carbon Baitcaster Handle",
+   "price": 229.0,
+   "in_stock": true
+  },
+  "studio-composite-rc-sc-ex-plus-p-finesse-handle": {
+   "title": "Studio Composite RC-SC EX Plus P Finesse Handle",
+   "price": 229.0,
+   "in_stock": true
+  },
+  "studio-composite-rat-man-carbon-rat-lure": {
+   "title": "Studio Composite Rat Man Carbon Rat Lure",
+   "price": 139.0,
+   "in_stock": true
+  },
+  "studio-composite-twin-dm-big-bait-twin-hook": {
+   "title": "Studio Composite Twin DM Big Bait Twin Hook",
+   "price": 12.45,
+   "in_stock": true
+  },
+  "studio-composite-volta-235-swimbait": {
+   "title": "Studio Composite Volta 235 Swimbait",
+   "price": 169.0,
+   "in_stock": true
+  },
+  "studio-composite-volta-325-swimbait": {
+   "title": "Studio Composite Volta 325 Swimbait",
+   "price": 319.0,
+   "in_stock": true
+  },
+  "studio-composite-volta-375-swimbait": {
+   "title": "Studio Composite Volta 375 Swimbait",
+   "price": 339.0,
+   "in_stock": true
+  },
+  "studio-composite-volta-t3-280-330-swimbait": {
+   "title": "Studio Composite Volta T3 280 & 330 Swimbait",
+   "price": 239.0,
+   "in_stock": true
+  },
+  "studio-composite-world-breaker-carbon-handle": {
+   "title": "Studio Composite World Breaker Carbon Handle",
+   "price": 249.0,
+   "in_stock": true
+  },
   "torrential-will-like-thunder-ltc411-70rl-travel-casting-rod": {
    "title": "Torrential Will Like Thunder LTC411-70RL+ 12-in-1 Travel Casting Rod",
    "price": 440.0,
@@ -1038,6 +1103,24 @@
   "hiking-trout-fishing-pack-rod-high-country"
  ],
  "log": [
+  {
+   "date": "2026-12-17",
+   "items": [
+    "New product: [Studio Composite Oval Wire Split Ring](products/studio-composite-oval-wire-split-ring.html)",
+    "New product: [Studio Composite Paradox Baitcasting Rod](products/studio-composite-paradox-baitcasting-rod.html)",
+    "New product: [Studio Composite Paradox Parker Baitcasting Rod](products/studio-composite-paradox-parker-baitcasting-rod.html)",
+    "New product: [Studio Composite Paradox Spinning Rod](products/studio-composite-paradox-spinning-rod.html)",
+    "New product: [Studio Composite RC-SC EX Plus Carbon Baitcaster Handle](products/studio-composite-rc-sc-ex-plus-carbon-baitcaster-handle.html)",
+    "New product: [Studio Composite RC-SC EX Plus P Finesse Handle](products/studio-composite-rc-sc-ex-plus-p-finesse-handle.html)",
+    "New product: [Studio Composite Rat Man Carbon Rat Lure](products/studio-composite-rat-man-carbon-rat-lure.html)",
+    "New product: [Studio Composite Twin DM Big Bait Twin Hook](products/studio-composite-twin-dm-big-bait-twin-hook.html)",
+    "New product: [Studio Composite Volta 235 Swimbait](products/studio-composite-volta-235-swimbait.html)",
+    "New product: [Studio Composite Volta 325 Swimbait](products/studio-composite-volta-325-swimbait.html)",
+    "New product: [Studio Composite Volta 375 Swimbait](products/studio-composite-volta-375-swimbait.html)",
+    "New product: [Studio Composite Volta T3 280 & 330 Swimbait](products/studio-composite-volta-t3-280-330-swimbait.html)",
+    "New product: [Studio Composite World Breaker Carbon Handle](products/studio-composite-world-breaker-carbon-handle.html)"
+   ]
+  },
   {
    "date": "2026-12-16",
    "items": [
