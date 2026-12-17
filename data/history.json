@@ -285,6 +285,16 @@
    "price": 24.25,
    "in_stock": true
   },
+  "abu-garcia-salty-style-egi-syes-832ml-squid-rod": {
+   "title": "Abu Garcia Salty Style Egi SYES-832ML Squid Rod",
+   "price": 229.0,
+   "in_stock": true
+  },
+  "abu-garcia-zoom-safari-zmss-705ml-travel-spinning-rod": {
+   "title": "Abu Garcia Zoom Safari ZMSS-705ML Travel Spinning Rod",
+   "price": 149.0,
+   "in_stock": true
+  },
   "accuphy-pinglive-mini-live-sonar": {
    "title": "Accuphy PingLive Mini Portable Live Sonar",
    "price": 879.0,
@@ -293,6 +303,26 @@
   "accuphy-pinglive-live-sonar": {
    "title": "Accuphy PingLive Wireless Live Sonar",
    "price": 2099.0,
+   "in_stock": true
+  },
+  "bassday-mononofu-oomasu-sinking-trout-minnow": {
+   "title": "Bassday Mononofu Oomasu Sinking Trout Minnow",
+   "price": 19.95,
+   "in_stock": true
+  },
+  "bassday-mononofu-sinking-trout-minnow": {
+   "title": "Bassday Mononofu Sinking Trout Minnow",
+   "price": 18.95,
+   "in_stock": true
+  },
+  "bassday-orc-range-vib-45es-trout-vibe": {
+   "title": "Bassday ORC Range Vib 45ES Trout Vibe",
+   "price": 18.95,
+   "in_stock": true
+  },
+  "bassday-sugar-minnow-bottom-twitcher-sinking-trout-minnow": {
+   "title": "Bassday Sugar Minnow Bottom Twitcher Sinking Trout Minnow",
+   "price": 19.95,
    "in_stock": true
   },
   "blueblue-gachipop-tulipa-230-slim-popper": {
@@ -308,6 +338,11 @@
   "blueblue-snecon-180s-sinking-pencil": {
    "title": "BlueBlue Snecon 180S / 220S Sinking Pencil",
    "price": 37.75,
+   "in_stock": true
+  },
+  "breaden-squid-wicked-game-specimen-88-swingtop-squid-rod": {
+   "title": "Breaden Squid Wicked Game Specimen 88 Swingtop Squid Rod",
+   "price": 779.0,
    "in_stock": true
   },
   "crono-look": {
@@ -350,6 +385,11 @@
    "price": 638.0,
    "in_stock": true
   },
+  "daiwa-24-luvias-st-sf2500ss-h-spinning-reel": {
+   "title": "Daiwa 24 Luvias ST SF2500SS-H Spinning Reel",
+   "price": 499.0,
+   "in_stock": true
+  },
   "daiwa-25-black-label-c66l-2-bf-baitcasting-rod": {
    "title": "Daiwa 25 Black Label C66L+・2・BF Baitcasting Rod",
    "price": 494.0,
@@ -378,6 +418,11 @@
   "daiwa-25-emeraldas-x-il-egi-rod-interline": {
    "title": "Daiwa 25 Emeraldas X IL Interline Squid Rod",
    "price": 233.0,
+   "in_stock": true
+  },
+  "daiwa-25-gekkabijin-mx-74ul-s-j-light-game-rod": {
+   "title": "Daiwa 25 Gekkabijin MX 74UL-S・J Light Game Rod",
+   "price": 369.0,
    "in_stock": true
   },
   "daiwa-26-certate-sw-14000-xh-spinning-reel": {
@@ -410,6 +455,16 @@
    "price": 809.0,
    "in_stock": true
   },
+  "daiwa-26-steez-c64l-sv-st-bf-bait-finesse-rod": {
+   "title": "Daiwa 26 Steez C64L-SV·ST·BF Bait Finesse Rod",
+   "price": 1157.0,
+   "in_stock": true
+  },
+  "daiwa-eg-snap-eging-snap-value-pack": {
+   "title": "Daiwa EG Snap Eging Snap Value Pack",
+   "price": 8.95,
+   "in_stock": true
+  },
   "daiwa-eg-snap-tsuyojiku-sokkou": {
    "title": "Daiwa EG Snap Tsuyojiku Sokkou",
    "price": 6.99,
@@ -418,6 +473,11 @@
   "daiwa-emeraldas-amorous-joint-2-5-egi": {
    "title": "Daiwa Emeraldas Amorous Joint 2.5 Jointed Squid Jig",
    "price": 21.55,
+   "in_stock": true
+  },
+  "daiwa-emeraldas-dart-lc-neguard-squid-jig": {
+   "title": "Daiwa Emeraldas Dart LC Neguard Squid Jig",
+   "price": 22.95,
    "in_stock": true
   },
   "emeraldas-dart-lc": {
@@ -470,6 +530,46 @@
    "price": 1999.0,
    "in_stock": false
   },
+  "daiwa-field-pliers-r-130h-fishing-pliers": {
+   "title": "Daiwa Field Pliers R 130H Fishing Pliers",
+   "price": 27.95,
+   "in_stock": true
+  },
+  "daiwa-gekkabijin-ajing-beam-2-soft-plastic": {
+   "title": "Daiwa Gekkabijin Ajing Beam 2 Soft Plastic",
+   "price": 9.95,
+   "in_stock": true
+  },
+  "daiwa-gekkabijin-ajing-beam-fat-1-5-soft-plastic": {
+   "title": "Daiwa Gekkabijin Ajing Beam FAT 1.5 Soft Plastic",
+   "price": 9.95,
+   "in_stock": true
+  },
+  "daiwa-gekkabijin-beam-stick-1-5-soft-plastic": {
+   "title": "Daiwa Gekkabijin Beam Stick 1.5 Soft Plastic",
+   "price": 9.95,
+   "in_stock": true
+  },
+  "daiwa-gekkabijin-chibi-shad-2-0-soft-plastic": {
+   "title": "Daiwa Gekkabijin Chibi Shad 2.0 Soft Plastic",
+   "price": 6.95,
+   "in_stock": true
+  },
+  "daiwa-gekkabijin-ex-ags-57ul-t-ajing-rod": {
+   "title": "Daiwa Gekkabijin EX AGS 57UL-T Ajing Rod",
+   "price": 839.0,
+   "in_stock": true
+  },
+  "daiwa-gekkabijin-kotetsu-3g-vibe": {
+   "title": "Daiwa Gekkabijin Kotetsu 3g Vibe",
+   "price": 9.95,
+   "in_stock": true
+  },
+  "daiwa-gekkabijin-shirasu-j-55s-jointed-sinking-pencil": {
+   "title": "Daiwa Gekkabijin Shirasu J 55S Jointed Sinking Pencil",
+   "price": 19.95,
+   "in_stock": true
+  },
   "daiwa-lurenist-mobile-86ml-4-travel-rod": {
    "title": "Daiwa Lurenist Mobile 86ML-4 Travel Rod",
    "price": 149.0,
@@ -485,6 +585,16 @@
    "price": 89.95,
    "in_stock": false
   },
+  "daiwa-silver-creek-minnow-sinking-trout-minnow": {
+   "title": "Daiwa Silver Creek Minnow Sinking Trout Minnow",
+   "price": 24.95,
+   "in_stock": true
+  },
+  "daiwa-silver-creek-trad-4-piece-trout-rod": {
+   "title": "Daiwa Silver Creek Trad 4-Piece Trout Rod",
+   "price": 429.0,
+   "in_stock": true
+  },
   "daiwa-steez-sc-c69m-plus-2-st-fire-wolf-casting-rod": {
    "title": "Daiwa Steez SC C69M+-2・ST Fire Wolf Casting Rod",
    "price": 879.0,
@@ -493,6 +603,11 @@
   "daiwa-steez-sc-s64l-2-sv-st-fire-flash-spinning-rod": {
    "title": "Daiwa Steez SC S64L-2・SV・ST Fire Flash Spinning Rod",
    "price": 919.0,
+   "in_stock": true
+  },
+  "daiwa-tb-stocker-tray-40s-egi-storage-tray": {
+   "title": "Daiwa TB Stocker Tray 40S Egi Storage Tray",
+   "price": 17.95,
    "in_stock": true
   },
   "decoy-chinu-head-sv-30-5-pcs": {
@@ -710,6 +825,11 @@
    "price": 43.99,
    "in_stock": true
   },
+  "harimitsu-sumizoku-ve-22-normal-squid-jig": {
+   "title": "Harimitsu Sumizoku VE-22 Normal Squid Jig",
+   "price": 21.95,
+   "in_stock": true
+  },
   "hayashi-egi-zaru-normal-3-5-red-tape": {
    "title": "Hayashi Egi Zaru Normal 3.5 Red Tape Squid Jig",
    "price": 34.99,
@@ -720,14 +840,149 @@
    "price": 36.99,
    "in_stock": true
   },
+  "ima-aldente-95s-sinking-pencil": {
+   "title": "ima Aldente 95S Sinking Pencil",
+   "price": 23.95,
+   "in_stock": true
+  },
+  "ima-ataru-70s-sinking-shad": {
+   "title": "ima Ataru 70S Sinking Shad",
+   "price": 23.95,
+   "in_stock": true
+  },
+  "ima-b-tai-70-sinking-shad": {
+   "title": "ima B-Tai 70 Sinking Shad",
+   "price": 23.95,
+   "in_stock": true
+  },
+  "ima-empathy-sinking-lure": {
+   "title": "ima Empathy Sinking Lure",
+   "price": 28.95,
+   "in_stock": true
+  },
+  "ima-flute-floating-finesse-minnow": {
+   "title": "ima Flute Floating Finesse Minnow",
+   "price": 33.95,
+   "in_stock": true
+  },
+  "ima-k-tai-77-suspend-minnow": {
+   "title": "ima K-Tai 77 Suspend Minnow",
+   "price": 23.95,
+   "in_stock": true
+  },
+  "ima-komomo-counter-minnow": {
+   "title": "ima Komomo Counter Minnow",
+   "price": 28.95,
+   "in_stock": true
+  },
+  "ima-komomo-ii-floating-lipless-minnow": {
+   "title": "ima Komomo II Floating Lipless Minnow",
+   "price": 26.95,
+   "in_stock": true
+  },
+  "ima-komomo-sf-110-floating-minnow": {
+   "title": "ima Komomo SF-110 Floating Minnow",
+   "price": 30.95,
+   "in_stock": true
+  },
+  "ima-komomo-sf-125-floating-minnow": {
+   "title": "ima Komomo SF-125 Floating Minnow",
+   "price": 33.95,
+   "in_stock": true
+  },
+  "ima-komomo-sf-95-slim-floating-minnow": {
+   "title": "ima Komomo SF-95 Slim Floating Minnow",
+   "price": 28.95,
+   "in_stock": true
+  },
+  "ima-kosuke-110f-floating-minnow": {
+   "title": "ima Kosuke 110F Floating Minnow",
+   "price": 30.95,
+   "in_stock": true
+  },
+  "ima-koume-60-heavy-vibe": {
+   "title": "ima Koume 60 Heavy Vibe",
+   "price": 27.95,
+   "in_stock": true
+  },
+  "ima-pugachevs-cobra-kulbit-surface-lure": {
+   "title": "ima Pugachev's Cobra Kulbit Surface Lure",
+   "price": 29.95,
+   "in_stock": true
+  },
+  "ima-pugachevs-cobra-pencil-surface-lure": {
+   "title": "ima Pugachev's Cobra Pencil Surface Lure",
+   "price": 29.95,
+   "in_stock": true
+  },
+  "ima-raikiri-sinking-dart-vibe": {
+   "title": "ima Raikiri Sinking Dart Vibe",
+   "price": 19.95,
+   "in_stock": true
+  },
+  "ima-sasuke-120-reppa-floating-minnow": {
+   "title": "ima Sasuke 120 Reppa Floating Minnow",
+   "price": 32.95,
+   "in_stock": true
+  },
+  "ima-sasuke-140-shin-reppa-floating-minnow": {
+   "title": "ima Sasuke 140 Shin-Reppa Floating Minnow",
+   "price": 33.95,
+   "in_stock": true
+  },
+  "ima-sasuke-sf-ss-minnow": {
+   "title": "ima Sasuke SF and SS Minnow",
+   "price": 23.95,
+   "in_stock": true
+  },
+  "ima-sobat-sinking-minnow": {
+   "title": "ima Sobat Sinking Minnow",
+   "price": 25.95,
+   "in_stock": true
+  },
+  "ima-somari-90-slow-sinking-pencil": {
+   "title": "ima Somari 90 Slow Sinking Pencil",
+   "price": 28.95,
+   "in_stock": true
+  },
+  "ima-iborn-shallow-floating-minnow": {
+   "title": "ima iBorn Shallow Floating Minnow",
+   "price": 29.95,
+   "in_stock": true
+  },
   "jackall-revoltage-rvii-2-piece-spinning-rod": {
    "title": "Jackall Revoltage RVII 2-Piece Spinning Rod",
    "price": 399.0,
    "in_stock": false
   },
+  "jackson-trout-signal-area-trout-rod": {
+   "title": "Jackson Trout Signal AREA Trout Rod",
+   "price": 189.0,
+   "in_stock": true
+  },
+  "jackson-trout-signal-trout-rod": {
+   "title": "Jackson Trout Signal Trout Rod",
+   "price": 159.0,
+   "in_stock": true
+  },
+  "keystone-egi-sharp-v1-squid-jig": {
+   "title": "Keystone Egi Sharp V1 Squid Jig",
+   "price": 17.99,
+   "in_stock": true
+  },
   "livre-custom-balancer-type2-c1-titanium": {
    "title": "Livre Custom Balancer Type2 C1 · Titanium",
    "price": 71.95,
+   "in_stock": true
+  },
+  "magbite-vacuum-ring-2-inch-soft-plastic": {
+   "title": "Magbite Vacuum Ring 2 Ajing Soft Plastic",
+   "price": 5.95,
+   "in_stock": true
+  },
+  "major-craft-aji-do-7g-ad7-592l-s-ajing-rod": {
+   "title": "Major Craft Aji-Do 7G AD7-592L/S Ajing Rod",
+   "price": 579.0,
    "in_stock": true
   },
   "major-craft-exhaust-3g-egi-rod": {
@@ -738,6 +993,11 @@
   "megabass-2026-fukubukuro-lucky-bag-salt": {
    "title": "Megabass 2026 Fukubukuro Lucky Bag SALT",
    "price": 170.0,
+   "in_stock": true
+  },
+  "prox-micro-salt-te-telescopic-spinning-rod": {
+   "title": "PROX Micro Salt TE Telescopic Spinning Rod",
+   "price": 109.0,
    "in_stock": true
   },
   "shimano-18-iso-limited-aero-force-08-530-iso-rod": {
@@ -787,7 +1047,7 @@
   },
   "shimano-24-soare-limited-s64ul-s-ajing-rod": {
    "title": "Shimano 24 Soare Limited S64UL-S Ajing Rod",
-   "price": 989.0,
+   "price": 890.1,
    "in_stock": true
   },
   "shimano-25-sephia-limited-s84l-egi-rod": {
@@ -802,7 +1062,7 @@
   },
   "shimano-25-soare-xr-spinning-reel": {
    "title": "Shimano 25 Soare XR Spinning Reel",
-   "price": 399.0,
+   "price": 359.1,
    "in_stock": true
   },
   "shimano-26-calcutta-conquest-bfs-ltd-xg-baitcast-reel": {
@@ -820,6 +1080,16 @@
    "price": 969.0,
    "in_stock": true
   },
+  "shimano-26-lunamis-seabass-spinning-rod": {
+   "title": "Shimano 26 Lunamis Seabass Spinning Rod",
+   "price": 579.0,
+   "in_stock": true
+  },
+  "shimano-26-nessa-xr-s1010m-plus-surf-rod": {
+   "title": "Shimano 26 Nessa XR S1010M+ Surf Rod",
+   "price": 659.0,
+   "in_stock": true
+  },
   "shimano-26-ocea-jigger-infinity-b65-2-jigging-rod": {
    "title": "Shimano 26 Ocea Jigger Infinity B65-2 Jigging Rod",
    "price": 849.0,
@@ -835,15 +1105,30 @@
    "price": 755.0,
    "in_stock": true
   },
-  "shimano-26-soare-xtune-ajing-rod": {
-   "title": "Shimano 26 Soare XTUNE Ajing Rod",
-   "price": 789.0,
+  "shimano-26-soare-bb-spinning-reel": {
+   "title": "Shimano 26 Soare BB Spinning Reel",
+   "price": 209.0,
    "in_stock": true
   },
-  "shimano-sephia-bb-eging-rod": {
-   "title": "Shimano Sephia BB S89ML Squid Rod",
-   "price": 179.0,
-   "in_stock": false
+  "shimano-26-soare-xtune-ajing-rod": {
+   "title": "Shimano 26 Soare XTUNE Ajing Rod",
+   "price": 749.55,
+   "in_stock": true
+  },
+  "shimano-26-zodias-baitcasting-bass-rod": {
+   "title": "Shimano 26 Zodias Baitcasting Bass Rod",
+   "price": 339.0,
+   "in_stock": true
+  },
+  "shimano-26-zodias-spinning-bass-rod": {
+   "title": "Shimano 26 Zodias Spinning Bass Rod",
+   "price": 339.0,
+   "in_stock": true
+  },
+  "shimano-cardiff-native-special-trout-rod": {
+   "title": "Shimano Cardiff Native Special Trout Rod",
+   "price": 529.0,
+   "in_stock": true
   },
   "smith-suirin-sr-s455-br-pack-rod": {
    "title": "SMITH Suirin SR-S455-BR Pack Rod",
@@ -1012,7 +1297,7 @@
   },
   "yamaga-blanks-blue-current-73-plug-tz-nano-light-game-rod": {
    "title": "Yamaga Blanks Blue Current 73 Plug TZ/NANO Ajing Rod",
-   "price": 689.0,
+   "price": 620.1,
    "in_stock": true
   },
   "yamaga-blanks-blue-sniper-100m-mh-shore-casting-rod": {
@@ -1064,6 +1349,31 @@
    "title": "Yamashita EGI OH SEARCH Squid Jig",
    "price": 16.39,
    "in_stock": true
+  },
+  "yamashita-egi-oh-eging-snap": {
+   "title": "Yamashita Egi-Oh Eging Snap",
+   "price": 6.95,
+   "in_stock": true
+  },
+  "zipbaits-rigge-deep-70f-floating-trout-minnow": {
+   "title": "ZipBaits Rigge Deep 70F Floating Trout Minnow",
+   "price": 26.95,
+   "in_stock": true
+  },
+  "zipbaits-rigge-flat-sinking-trout-minnow": {
+   "title": "ZipBaits Rigge Flat Sinking Trout Minnow",
+   "price": 22.95,
+   "in_stock": true
+  },
+  "zipbaits-rigge-slim-60ss-slow-sinking-trout-minnow": {
+   "title": "ZipBaits Rigge Slim 60SS Slow Sinking Trout Minnow",
+   "price": 21.95,
+   "in_stock": true
+  },
+  "zipbaits-rigge-trout-minnow": {
+   "title": "ZipBaits Rigge Trout Minnow",
+   "price": 25.95,
+   "in_stock": true
   }
  },
  "guides": [
@@ -1103,6 +1413,79 @@
   "hiking-trout-fishing-pack-rod-high-country"
  ],
  "log": [
+  {
+   "date": "2026-12-18",
+   "items": [
+    "New product: [Abu Garcia Salty Style Egi SYES-832ML Squid Rod](products/abu-garcia-salty-style-egi-syes-832ml-squid-rod.html)",
+    "New product: [Abu Garcia Zoom Safari ZMSS-705ML Travel Spinning Rod](products/abu-garcia-zoom-safari-zmss-705ml-travel-spinning-rod.html)",
+    "New product: [Bassday Mononofu Oomasu Sinking Trout Minnow](products/bassday-mononofu-oomasu-sinking-trout-minnow.html)",
+    "New product: [Bassday Mononofu Sinking Trout Minnow](products/bassday-mononofu-sinking-trout-minnow.html)",
+    "New product: [Bassday ORC Range Vib 45ES Trout Vibe](products/bassday-orc-range-vib-45es-trout-vibe.html)",
+    "New product: [Bassday Sugar Minnow Bottom Twitcher Sinking Trout Minnow](products/bassday-sugar-minnow-bottom-twitcher-sinking-trout-minnow.html)",
+    "New product: [Breaden Squid Wicked Game Specimen 88 Swingtop Squid Rod](products/breaden-squid-wicked-game-specimen-88-swingtop-squid-rod.html)",
+    "New product: [Daiwa 24 Luvias ST SF2500SS-H Spinning Reel](products/daiwa-24-luvias-st-sf2500ss-h-spinning-reel.html)",
+    "New product: [Daiwa 25 Gekkabijin MX 74UL-S・J Light Game Rod](products/daiwa-25-gekkabijin-mx-74ul-s-j-light-game-rod.html)",
+    "New product: [Daiwa 26 Steez C64L-SV·ST·BF Bait Finesse Rod](products/daiwa-26-steez-c64l-sv-st-bf-bait-finesse-rod.html)",
+    "New product: [Daiwa EG Snap Eging Snap Value Pack](products/daiwa-eg-snap-eging-snap-value-pack.html)",
+    "New product: [Daiwa Emeraldas Dart LC Neguard Squid Jig](products/daiwa-emeraldas-dart-lc-neguard-squid-jig.html)",
+    "New product: [Daiwa Field Pliers R 130H Fishing Pliers](products/daiwa-field-pliers-r-130h-fishing-pliers.html)",
+    "New product: [Daiwa Gekkabijin Ajing Beam 2 Soft Plastic](products/daiwa-gekkabijin-ajing-beam-2-soft-plastic.html)",
+    "New product: [Daiwa Gekkabijin Ajing Beam FAT 1.5 Soft Plastic](products/daiwa-gekkabijin-ajing-beam-fat-1-5-soft-plastic.html)",
+    "New product: [Daiwa Gekkabijin Beam Stick 1.5 Soft Plastic](products/daiwa-gekkabijin-beam-stick-1-5-soft-plastic.html)",
+    "New product: [Daiwa Gekkabijin Chibi Shad 2.0 Soft Plastic](products/daiwa-gekkabijin-chibi-shad-2-0-soft-plastic.html)",
+    "New product: [Daiwa Gekkabijin EX AGS 57UL-T Ajing Rod](products/daiwa-gekkabijin-ex-ags-57ul-t-ajing-rod.html)",
+    "New product: [Daiwa Gekkabijin Kotetsu 3g Vibe](products/daiwa-gekkabijin-kotetsu-3g-vibe.html)",
+    "New product: [Daiwa Gekkabijin Shirasu J 55S Jointed Sinking Pencil](products/daiwa-gekkabijin-shirasu-j-55s-jointed-sinking-pencil.html)",
+    "New product: [Daiwa Silver Creek Minnow Sinking Trout Minnow](products/daiwa-silver-creek-minnow-sinking-trout-minnow.html)",
+    "New product: [Daiwa Silver Creek Trad 4-Piece Trout Rod](products/daiwa-silver-creek-trad-4-piece-trout-rod.html)",
+    "New product: [Daiwa TB Stocker Tray 40S Egi Storage Tray](products/daiwa-tb-stocker-tray-40s-egi-storage-tray.html)",
+    "New product: [Harimitsu Sumizoku VE-22 Normal Squid Jig](products/harimitsu-sumizoku-ve-22-normal-squid-jig.html)",
+    "New product: [ima Aldente 95S Sinking Pencil](products/ima-aldente-95s-sinking-pencil.html)",
+    "New product: [ima Ataru 70S Sinking Shad](products/ima-ataru-70s-sinking-shad.html)",
+    "New product: [ima B-Tai 70 Sinking Shad](products/ima-b-tai-70-sinking-shad.html)",
+    "New product: [ima Empathy Sinking Lure](products/ima-empathy-sinking-lure.html)",
+    "New product: [ima Flute Floating Finesse Minnow](products/ima-flute-floating-finesse-minnow.html)",
+    "New product: [ima K-Tai 77 Suspend Minnow](products/ima-k-tai-77-suspend-minnow.html)",
+    "New product: [ima Komomo Counter Minnow](products/ima-komomo-counter-minnow.html)",
+    "New product: [ima Komomo II Floating Lipless Minnow](products/ima-komomo-ii-floating-lipless-minnow.html)",
+    "New product: [ima Komomo SF-110 Floating Minnow](products/ima-komomo-sf-110-floating-minnow.html)",
+    "New product: [ima Komomo SF-125 Floating Minnow](products/ima-komomo-sf-125-floating-minnow.html)",
+    "New product: [ima Komomo SF-95 Slim Floating Minnow](products/ima-komomo-sf-95-slim-floating-minnow.html)",
+    "New product: [ima Kosuke 110F Floating Minnow](products/ima-kosuke-110f-floating-minnow.html)",
+    "New product: [ima Koume 60 Heavy Vibe](products/ima-koume-60-heavy-vibe.html)",
+    "New product: [ima Pugachev's Cobra Kulbit Surface Lure](products/ima-pugachevs-cobra-kulbit-surface-lure.html)",
+    "New product: [ima Pugachev's Cobra Pencil Surface Lure](products/ima-pugachevs-cobra-pencil-surface-lure.html)",
+    "New product: [ima Raikiri Sinking Dart Vibe](products/ima-raikiri-sinking-dart-vibe.html)",
+    "New product: [ima Sasuke 120 Reppa Floating Minnow](products/ima-sasuke-120-reppa-floating-minnow.html)",
+    "New product: [ima Sasuke 140 Shin-Reppa Floating Minnow](products/ima-sasuke-140-shin-reppa-floating-minnow.html)",
+    "New product: [ima Sasuke SF and SS Minnow](products/ima-sasuke-sf-ss-minnow.html)",
+    "New product: [ima Sobat Sinking Minnow](products/ima-sobat-sinking-minnow.html)",
+    "New product: [ima Somari 90 Slow Sinking Pencil](products/ima-somari-90-slow-sinking-pencil.html)",
+    "New product: [ima iBorn Shallow Floating Minnow](products/ima-iborn-shallow-floating-minnow.html)",
+    "New product: [Jackson Trout Signal AREA Trout Rod](products/jackson-trout-signal-area-trout-rod.html)",
+    "New product: [Jackson Trout Signal Trout Rod](products/jackson-trout-signal-trout-rod.html)",
+    "New product: [Keystone Egi Sharp V1 Squid Jig](products/keystone-egi-sharp-v1-squid-jig.html)",
+    "New product: [Magbite Vacuum Ring 2 Ajing Soft Plastic](products/magbite-vacuum-ring-2-inch-soft-plastic.html)",
+    "New product: [Major Craft Aji-Do 7G AD7-592L/S Ajing Rod](products/major-craft-aji-do-7g-ad7-592l-s-ajing-rod.html)",
+    "New product: [PROX Micro Salt TE Telescopic Spinning Rod](products/prox-micro-salt-te-telescopic-spinning-rod.html)",
+    "New product: [Shimano 26 Lunamis Seabass Spinning Rod](products/shimano-26-lunamis-seabass-spinning-rod.html)",
+    "New product: [Shimano 26 Nessa XR S1010M+ Surf Rod](products/shimano-26-nessa-xr-s1010m-plus-surf-rod.html)",
+    "New product: [Shimano 26 Soare BB Spinning Reel](products/shimano-26-soare-bb-spinning-reel.html)",
+    "New product: [Shimano 26 Zodias Baitcasting Bass Rod](products/shimano-26-zodias-baitcasting-bass-rod.html)",
+    "New product: [Shimano 26 Zodias Spinning Bass Rod](products/shimano-26-zodias-spinning-bass-rod.html)",
+    "New product: [Shimano Cardiff Native Special Trout Rod](products/shimano-cardiff-native-special-trout-rod.html)",
+    "New product: [Yamashita Egi-Oh Eging Snap](products/yamashita-egi-oh-eging-snap.html)",
+    "New product: [ZipBaits Rigge Deep 70F Floating Trout Minnow](products/zipbaits-rigge-deep-70f-floating-trout-minnow.html)",
+    "New product: [ZipBaits Rigge Flat Sinking Trout Minnow](products/zipbaits-rigge-flat-sinking-trout-minnow.html)",
+    "New product: [ZipBaits Rigge Slim 60SS Slow Sinking Trout Minnow](products/zipbaits-rigge-slim-60ss-slow-sinking-trout-minnow.html)",
+    "New product: [ZipBaits Rigge Trout Minnow](products/zipbaits-rigge-trout-minnow.html)",
+    "No longer listed: Shimano Sephia BB S89ML Squid Rod",
+    "Price change: [Shimano 24 Soare Limited S64UL-S Ajing Rod](products/shimano-24-soare-limited-s64ul-s-ajing-rod.html) A$989 → A$890.10",
+    "Price change: [Shimano 25 Soare XR Spinning Reel](products/shimano-25-soare-xr-spinning-reel.html) A$399 → A$359.10",
+    "Price change: [Shimano 26 Soare XTUNE Ajing Rod](products/shimano-26-soare-xtune-ajing-rod.html) A$789 → A$749.55",
+    "Price change: [Yamaga Blanks Blue Current 73 Plug TZ/NANO Ajing Rod](products/yamaga-blanks-blue-current-73-plug-tz-nano-light-game-rod.html) A$689 → A$620.10"
+   ]
+  },
   {
    "date": "2026-12-17",
    "items": [
