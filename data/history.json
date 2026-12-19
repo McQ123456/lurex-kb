@@ -762,7 +762,7 @@
   },
   "deps-new-slide-swimmer-175-250-swimbait": {
    "title": "deps New Slide Swimmer 175 & 250 Swimbait",
-   "price": 107.0,
+   "price": 109.0,
    "in_stock": true
   },
   "deps-polartec-neck-warmer": {
@@ -977,7 +977,7 @@
   },
   "magbite-vacuum-ring-2-inch-soft-plastic": {
    "title": "Magbite Vacuum Ring 2 Ajing Soft Plastic",
-   "price": 5.95,
+   "price": 6.49,
    "in_stock": true
   },
   "major-craft-aji-do-7g-ad7-592l-s-ajing-rod": {
@@ -1033,7 +1033,7 @@
   "shimano-23-world-shaula-limited-2832r-2-spinning-rod": {
    "title": "Shimano 23 World Shaula Limited 2832R-2 Spinning Rod",
    "price": 1489.0,
-   "in_stock": true
+   "in_stock": false
   },
   "shimano-24-ocea-plugger-full-throttle-casting-rod": {
    "title": "Shimano 24 Ocea Plugger Full Throttle Casting Rod",
@@ -1413,6 +1413,14 @@
   "hiking-trout-fishing-pack-rod-high-country"
  ],
  "log": [
+  {
+   "date": "2026-12-20",
+   "items": [
+    "Price change: [deps New Slide Swimmer 175 & 250 Swimbait](products/deps-new-slide-swimmer-175-250-swimbait.html) A$107 → A$109",
+    "Price change: [Magbite Vacuum Ring 2 Ajing Soft Plastic](products/magbite-vacuum-ring-2-inch-soft-plastic.html) A$5.95 → A$6.49",
+    "Sold out: [Shimano 23 World Shaula Limited 2832R-2 Spinning Rod](products/shimano-23-world-shaula-limited-2832r-2-spinning-rod.html)"
+   ]
+  },
   {
    "date": "2026-12-19",
    "items": [
