@@ -255,6 +255,121 @@
    "price": 9.85,
    "in_stock": true
   },
+  "boxing-day-bassday-stream-pool": {
+   "title": "Boxing Day · Bassday Stream & Pool Kit with GOSEN PE",
+   "price": 64.95,
+   "in_stock": true
+  },
+  "boxing-day-crono-5-pack": {
+   "title": "Boxing Day · Crono Squid Jigs · 5-Pack",
+   "price": 75.0,
+   "in_stock": true
+  },
+  "boxing-day-x-il-basic": {
+   "title": "Boxing Day · Daiwa 25 Emeraldas X IL 86ML-J · Basic",
+   "price": 285.0,
+   "in_stock": true
+  },
+  "boxing-day-x-il-full-kit": {
+   "title": "Boxing Day · Daiwa 25 Emeraldas X IL 86ML-J · Full Kit",
+   "price": 489.0,
+   "in_stock": true
+  },
+  "boxing-day-x-il-plus": {
+   "title": "Boxing Day · Daiwa 25 Emeraldas X IL 86ML-J · Plus",
+   "price": 329.0,
+   "in_stock": true
+  },
+  "boxing-day-mx-il-basic": {
+   "title": "Boxing Day · Daiwa 26 Emeraldas MX IL 86ML-V · Basic",
+   "price": 439.0,
+   "in_stock": true
+  },
+  "boxing-day-mx-il-full-kit": {
+   "title": "Boxing Day · Daiwa 26 Emeraldas MX IL 86ML-V · Full Kit",
+   "price": 689.0,
+   "in_stock": true
+  },
+  "boxing-day-mx-il-plus": {
+   "title": "Boxing Day · Daiwa 26 Emeraldas MX IL 86ML-V · Plus",
+   "price": 485.0,
+   "in_stock": true
+  },
+  "boxing-day-light-game-shad-kit": {
+   "title": "Boxing Day · Daiwa Chibi Shad & DECOY Light Game Kit",
+   "price": 17.95,
+   "in_stock": true
+  },
+  "boxing-day-dart-lc-neguard-pick-2": {
+   "title": "Boxing Day · Daiwa Emeraldas Dart LC Neguard · Pick 2 Jigs",
+   "price": 39.0,
+   "in_stock": true
+  },
+  "boxing-day-stoist-il-basic": {
+   "title": "Boxing Day · Daiwa Emeraldas Stoist RT IL 84MLM · Basic",
+   "price": 1039.0,
+   "in_stock": true
+  },
+  "boxing-day-stoist-il-full-kit": {
+   "title": "Boxing Day · Daiwa Emeraldas Stoist RT IL 84MLM · Full Kit",
+   "price": 1549.0,
+   "in_stock": true
+  },
+  "boxing-day-gekkabijin-pick-3": {
+   "title": "Boxing Day · Daiwa Gekkabijin · Pick 3 Soft Plastic Packs",
+   "price": 24.95,
+   "in_stock": true
+  },
+  "boxing-day-eging-line-and-tools": {
+   "title": "Boxing Day · Eging Kit · GOSEN Braid, Snaps & Squid Spike",
+   "price": 74.95,
+   "in_stock": true
+  },
+  "boxing-day-sumizoku-ve22-pick-2": {
+   "title": "Boxing Day · Harimitsu Sumizoku VE-22 · Pick 2 Jigs",
+   "price": 39.0,
+   "in_stock": true
+  },
+  "boxing-day-hayashi-two-depths": {
+   "title": "Boxing Day · Hayashi Egi Zaru 3.5 · Two Depths",
+   "price": 59.95,
+   "in_stock": true
+  },
+  "boxing-day-major-craft-3g-combo": {
+   "title": "Boxing Day · Major Craft Exhaust 3G + 5 EGI OH K + Leader",
+   "price": 279.0,
+   "in_stock": true
+  },
+  "boxing-day-mixed-15-pack": {
+   "title": "Boxing Day · Mixed Squid Jigs · 15-Pack",
+   "price": 209.0,
+   "in_stock": true
+  },
+  "boxing-day-varivas-eging-line-kit": {
+   "title": "Boxing Day · VARIVAS Eging Line Kit · 3 Braid + 2 Leader",
+   "price": 149.0,
+   "in_stock": true
+  },
+  "boxing-day-varivas-kingfish-casting": {
+   "title": "Boxing Day · VARIVAS Kingfish Casting Set · PE #8 + #4",
+   "price": 159.0,
+   "in_stock": true
+  },
+  "boxing-day-yamashita-10-pack": {
+   "title": "Boxing Day · Yamashita Squid Jigs · 10-Pack",
+   "price": 149.0,
+   "in_stock": true
+  },
+  "boxing-day-deps-wild-scale-pair": {
+   "title": "Boxing Day · deps Slide Swimmer 175 + 250 · Wild Scale",
+   "price": 229.0,
+   "in_stock": true
+  },
+  "boxing-day-ima-two-depths": {
+   "title": "Boxing Day · ima Sasuke 120 + Koume 60 Heavy",
+   "price": 49.95,
+   "in_stock": true
+  },
   "iron-plate": {
    "title": "IRON PLATE Blade Jig",
    "price": 14.35,
@@ -412,7 +527,7 @@
   },
   "daiwa-25-emeraldas-x-86ml-j-egi-rod": {
    "title": "Daiwa 25 Emeraldas X 86ML・J Squid Rod",
-   "price": 244.4,
+   "price": 220.0,
    "in_stock": true
   },
   "daiwa-25-emeraldas-x-il-egi-rod-interline": {
@@ -452,7 +567,7 @@
   },
   "daiwa-26-morethan-tw-150xhl-pe-special-baitcasting-reel": {
    "title": "Daiwa 26 Morethan TW150XHLPESP Baitcast Reel",
-   "price": 809.0,
+   "price": 769.0,
    "in_stock": true
   },
   "daiwa-26-steez-c64l-sv-st-bf-bait-finesse-rod": {
@@ -557,7 +672,7 @@
   },
   "daiwa-gekkabijin-ex-ags-57ul-t-ajing-rod": {
    "title": "Daiwa Gekkabijin EX AGS 57UL-T Ajing Rod",
-   "price": 839.0,
+   "price": 729.0,
    "in_stock": true
   },
   "daiwa-gekkabijin-kotetsu-3g-vibe": {
@@ -587,12 +702,12 @@
   },
   "daiwa-silver-creek-minnow-sinking-trout-minnow": {
    "title": "Daiwa Silver Creek Minnow Sinking Trout Minnow",
-   "price": 24.95,
+   "price": 17.95,
    "in_stock": true
   },
   "daiwa-silver-creek-trad-4-piece-trout-rod": {
    "title": "Daiwa Silver Creek Trad 4-Piece Trout Rod",
-   "price": 429.0,
+   "price": 379.0,
    "in_stock": true
   },
   "daiwa-steez-sc-c69m-plus-2-st-fire-wolf-casting-rod": {
@@ -632,7 +747,7 @@
   },
   "decoy-violence-jighead-vj-31f-5-pcs": {
    "title": "DECOY Violence Jighead VJ-31F (5 pcs)",
-   "price": 9.99,
+   "price": 6.99,
    "in_stock": true
   },
   "deps-akican-vib-diy-vibe-kit-7g": {
@@ -712,7 +827,7 @@
   },
   "deps-huge-custom-tuna-743xxx-783xxx-3-piece-tuna-rod": {
    "title": "deps Huge Custom TUNA-743XXX & 783XXX 3-Piece Tuna Rod",
-   "price": 1250.0,
+   "price": 1125.0,
    "in_stock": true
   },
   "deps-kro-spintail-blade-bait": {
@@ -777,7 +892,7 @@
   },
   "deps-sakamata-shad-soft-plastic": {
    "title": "deps Sakamata Shad Soft Plastic",
-   "price": 19.75,
+   "price": 14.95,
    "in_stock": true
   },
   "deps-sidewinder-great-performer-baitcasting-rod": {
@@ -817,12 +932,12 @@
   },
   "gosen-answer-jigging-pe8-400m": {
    "title": "GOSEN Answer Jigging PE×8 400m",
-   "price": 99.99,
+   "price": 69.0,
    "in_stock": true
   },
   "hapyson-yf-970-uv-led-glow-charger": {
    "title": "Hapyson YF-970 UV LED Glow Charger",
-   "price": 43.99,
+   "price": 37.95,
    "in_stock": true
   },
   "harimitsu-sumizoku-ve-22-normal-squid-jig": {
@@ -887,7 +1002,7 @@
   },
   "ima-komomo-sf-125-floating-minnow": {
    "title": "ima Komomo SF-125 Floating Minnow",
-   "price": 33.95,
+   "price": 25.95,
    "in_stock": true
   },
   "ima-komomo-sf-95-slim-floating-minnow": {
@@ -962,7 +1077,7 @@
   },
   "jackson-trout-signal-trout-rod": {
    "title": "Jackson Trout Signal Trout Rod",
-   "price": 159.0,
+   "price": 152.0,
    "in_stock": true
   },
   "keystone-egi-sharp-v1-squid-jig": {
@@ -977,12 +1092,12 @@
   },
   "magbite-vacuum-ring-2-inch-soft-plastic": {
    "title": "Magbite Vacuum Ring 2 Ajing Soft Plastic",
-   "price": 6.49,
+   "price": 5.49,
    "in_stock": true
   },
   "major-craft-aji-do-7g-ad7-592l-s-ajing-rod": {
    "title": "Major Craft Aji-Do 7G AD7-592L/S Ajing Rod",
-   "price": 579.0,
+   "price": 499.0,
    "in_stock": true
   },
   "major-craft-exhaust-3g-egi-rod": {
@@ -998,6 +1113,11 @@
   "prox-micro-salt-te-telescopic-spinning-rod": {
    "title": "PROX Micro Salt TE Telescopic Spinning Rod",
    "price": 109.0,
+   "in_stock": true
+  },
+  "traveler-raycrew-scaly-polarised-fishing-sunglasses": {
+   "title": "Traveler × Raycrew SCALY Polarised Fishing Sunglasses",
+   "price": 169.9,
    "in_stock": true
   },
   "shimano-18-iso-limited-aero-force-08-530-iso-rod": {
@@ -1022,7 +1142,7 @@
   },
   "shimano-23-calcutta-conquest-md-400xg-baitcast-reel": {
    "title": "Shimano 23 Calcutta Conquest MD 400XG Baitcast Reel",
-   "price": 779.0,
+   "price": 659.0,
    "in_stock": true
   },
   "shimano-23-cardiff-xr-c2000s-spinning-reel": {
@@ -1067,12 +1187,12 @@
   },
   "shimano-26-calcutta-conquest-bfs-ltd-xg-baitcast-reel": {
    "title": "Shimano 26 Calcutta Conquest BFS LTD XG Baitcast Reel",
-   "price": 719.0,
+   "price": 649.0,
    "in_stock": true
   },
   "shimano-26-calcutta-conquest-dc200hg-baitcast-reel": {
    "title": "Shimano 26 Calcutta Conquest DC Baitcast Reel",
-   "price": 1089.0,
+   "price": 799.0,
    "in_stock": true
   },
   "shimano-26-exsence-genos-rock-shore-seabass-rod": {
@@ -1082,7 +1202,7 @@
   },
   "shimano-26-lunamis-seabass-spinning-rod": {
    "title": "Shimano 26 Lunamis Seabass Spinning Rod",
-   "price": 579.0,
+   "price": 469.0,
    "in_stock": true
   },
   "shimano-26-nessa-xr-s1010m-plus-surf-rod": {
@@ -1107,7 +1227,7 @@
   },
   "shimano-26-soare-bb-spinning-reel": {
    "title": "Shimano 26 Soare BB Spinning Reel",
-   "price": 209.0,
+   "price": 179.0,
    "in_stock": true
   },
   "shimano-26-soare-xtune-ajing-rod": {
@@ -1117,12 +1237,12 @@
   },
   "shimano-26-zodias-baitcasting-bass-rod": {
    "title": "Shimano 26 Zodias Baitcasting Bass Rod",
-   "price": 339.0,
+   "price": 269.0,
    "in_stock": true
   },
   "shimano-26-zodias-spinning-bass-rod": {
    "title": "Shimano 26 Zodias Spinning Bass Rod",
-   "price": 339.0,
+   "price": 289.0,
    "in_stock": true
   },
   "shimano-cardiff-native-special-trout-rod": {
@@ -1357,7 +1477,7 @@
   },
   "zipbaits-rigge-deep-70f-floating-trout-minnow": {
    "title": "ZipBaits Rigge Deep 70F Floating Trout Minnow",
-   "price": 26.95,
+   "price": 21.95,
    "in_stock": true
   },
   "zipbaits-rigge-flat-sinking-trout-minnow": {
@@ -1413,6 +1533,57 @@
   "hiking-trout-fishing-pack-rod-high-country"
  ],
  "log": [
+  {
+   "date": "2026-12-23",
+   "items": [
+    "New product: [Boxing Day · Bassday Stream & Pool Kit with GOSEN PE](products/boxing-day-bassday-stream-pool.html)",
+    "New product: [Boxing Day · Crono Squid Jigs · 5-Pack](products/boxing-day-crono-5-pack.html)",
+    "New product: [Boxing Day · Daiwa 25 Emeraldas X IL 86ML-J · Basic](products/boxing-day-x-il-basic.html)",
+    "New product: [Boxing Day · Daiwa 25 Emeraldas X IL 86ML-J · Full Kit](products/boxing-day-x-il-full-kit.html)",
+    "New product: [Boxing Day · Daiwa 25 Emeraldas X IL 86ML-J · Plus](products/boxing-day-x-il-plus.html)",
+    "New product: [Boxing Day · Daiwa 26 Emeraldas MX IL 86ML-V · Basic](products/boxing-day-mx-il-basic.html)",
+    "New product: [Boxing Day · Daiwa 26 Emeraldas MX IL 86ML-V · Full Kit](products/boxing-day-mx-il-full-kit.html)",
+    "New product: [Boxing Day · Daiwa 26 Emeraldas MX IL 86ML-V · Plus](products/boxing-day-mx-il-plus.html)",
+    "New product: [Boxing Day · Daiwa Chibi Shad & DECOY Light Game Kit](products/boxing-day-light-game-shad-kit.html)",
+    "New product: [Boxing Day · Daiwa Emeraldas Dart LC Neguard · Pick 2 Jigs](products/boxing-day-dart-lc-neguard-pick-2.html)",
+    "New product: [Boxing Day · Daiwa Emeraldas Stoist RT IL 84MLM · Basic](products/boxing-day-stoist-il-basic.html)",
+    "New product: [Boxing Day · Daiwa Emeraldas Stoist RT IL 84MLM · Full Kit](products/boxing-day-stoist-il-full-kit.html)",
+    "New product: [Boxing Day · Daiwa Gekkabijin · Pick 3 Soft Plastic Packs](products/boxing-day-gekkabijin-pick-3.html)",
+    "New product: [Boxing Day · Eging Kit · GOSEN Braid, Snaps & Squid Spike](products/boxing-day-eging-line-and-tools.html)",
+    "New product: [Boxing Day · Harimitsu Sumizoku VE-22 · Pick 2 Jigs](products/boxing-day-sumizoku-ve22-pick-2.html)",
+    "New product: [Boxing Day · Hayashi Egi Zaru 3.5 · Two Depths](products/boxing-day-hayashi-two-depths.html)",
+    "New product: [Boxing Day · Major Craft Exhaust 3G + 5 EGI OH K + Leader](products/boxing-day-major-craft-3g-combo.html)",
+    "New product: [Boxing Day · Mixed Squid Jigs · 15-Pack](products/boxing-day-mixed-15-pack.html)",
+    "New product: [Boxing Day · VARIVAS Eging Line Kit · 3 Braid + 2 Leader](products/boxing-day-varivas-eging-line-kit.html)",
+    "New product: [Boxing Day · VARIVAS Kingfish Casting Set · PE #8 + #4](products/boxing-day-varivas-kingfish-casting.html)",
+    "New product: [Boxing Day · Yamashita Squid Jigs · 10-Pack](products/boxing-day-yamashita-10-pack.html)",
+    "New product: [Boxing Day · deps Slide Swimmer 175 + 250 · Wild Scale](products/boxing-day-deps-wild-scale-pair.html)",
+    "New product: [Boxing Day · ima Sasuke 120 + Koume 60 Heavy](products/boxing-day-ima-two-depths.html)",
+    "New product: [Traveler × Raycrew SCALY Polarised Fishing Sunglasses](products/traveler-raycrew-scaly-polarised-fishing-sunglasses.html)",
+    "Price change: [Daiwa 25 Emeraldas X 86ML・J Squid Rod](products/daiwa-25-emeraldas-x-86ml-j-egi-rod.html) A$244.40 → A$220",
+    "Price change: [Daiwa 26 Morethan TW150XHLPESP Baitcast Reel](products/daiwa-26-morethan-tw-150xhl-pe-special-baitcasting-reel.html) A$809 → A$769",
+    "Price change: [Daiwa Gekkabijin EX AGS 57UL-T Ajing Rod](products/daiwa-gekkabijin-ex-ags-57ul-t-ajing-rod.html) A$839 → A$729",
+    "Price change: [Daiwa Silver Creek Minnow Sinking Trout Minnow](products/daiwa-silver-creek-minnow-sinking-trout-minnow.html) A$24.95 → A$17.95",
+    "Price change: [Daiwa Silver Creek Trad 4-Piece Trout Rod](products/daiwa-silver-creek-trad-4-piece-trout-rod.html) A$429 → A$379",
+    "Price change: [DECOY Violence Jighead VJ-31F (5 pcs)](products/decoy-violence-jighead-vj-31f-5-pcs.html) A$9.99 → A$6.99",
+    "Price change: [deps Huge Custom TUNA-743XXX & 783XXX 3-Piece Tuna Rod](products/deps-huge-custom-tuna-743xxx-783xxx-3-piece-tuna-rod.html) A$1,250 → A$1,125",
+    "Price change: [deps Sakamata Shad Soft Plastic](products/deps-sakamata-shad-soft-plastic.html) A$19.75 → A$14.95",
+    "Price change: [GOSEN Answer Jigging PE×8 400m](products/gosen-answer-jigging-pe8-400m.html) A$99.99 → A$69",
+    "Price change: [Hapyson YF-970 UV LED Glow Charger](products/hapyson-yf-970-uv-led-glow-charger.html) A$43.99 → A$37.95",
+    "Price change: [ima Komomo SF-125 Floating Minnow](products/ima-komomo-sf-125-floating-minnow.html) A$33.95 → A$25.95",
+    "Price change: [Jackson Trout Signal Trout Rod](products/jackson-trout-signal-trout-rod.html) A$159 → A$152",
+    "Price change: [Magbite Vacuum Ring 2 Ajing Soft Plastic](products/magbite-vacuum-ring-2-inch-soft-plastic.html) A$6.49 → A$5.49",
+    "Price change: [Major Craft Aji-Do 7G AD7-592L/S Ajing Rod](products/major-craft-aji-do-7g-ad7-592l-s-ajing-rod.html) A$579 → A$499",
+    "Price change: [Shimano 23 Calcutta Conquest MD 400XG Baitcast Reel](products/shimano-23-calcutta-conquest-md-400xg-baitcast-reel.html) A$779 → A$659",
+    "Price change: [Shimano 26 Calcutta Conquest BFS LTD XG Baitcast Reel](products/shimano-26-calcutta-conquest-bfs-ltd-xg-baitcast-reel.html) A$719 → A$649",
+    "Price change: [Shimano 26 Calcutta Conquest DC Baitcast Reel](products/shimano-26-calcutta-conquest-dc200hg-baitcast-reel.html) A$1,089 → A$799",
+    "Price change: [Shimano 26 Lunamis Seabass Spinning Rod](products/shimano-26-lunamis-seabass-spinning-rod.html) A$579 → A$469",
+    "Price change: [Shimano 26 Soare BB Spinning Reel](products/shimano-26-soare-bb-spinning-reel.html) A$209 → A$179",
+    "Price change: [Shimano 26 Zodias Baitcasting Bass Rod](products/shimano-26-zodias-baitcasting-bass-rod.html) A$339 → A$269",
+    "Price change: [Shimano 26 Zodias Spinning Bass Rod](products/shimano-26-zodias-spinning-bass-rod.html) A$339 → A$289",
+    "Price change: [ZipBaits Rigge Deep 70F Floating Trout Minnow](products/zipbaits-rigge-deep-70f-floating-trout-minnow.html) A$26.95 → A$21.95"
+   ]
+  },
   {
    "date": "2026-12-21",
    "items": [
