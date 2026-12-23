@@ -402,12 +402,12 @@
   },
   "abu-garcia-salty-style-egi-syes-832ml-squid-rod": {
    "title": "Abu Garcia Salty Style Egi SYES-832ML Squid Rod",
-   "price": 229.0,
+   "price": 222.0,
    "in_stock": true
   },
   "abu-garcia-zoom-safari-zmss-705ml-travel-spinning-rod": {
    "title": "Abu Garcia Zoom Safari ZMSS-705ML Travel Spinning Rod",
-   "price": 149.0,
+   "price": 143.0,
    "in_stock": true
   },
   "accuphy-pinglive-mini-live-sonar": {
@@ -458,7 +458,7 @@
   "breaden-squid-wicked-game-specimen-88-swingtop-squid-rod": {
    "title": "Breaden Squid Wicked Game Specimen 88 Swingtop Squid Rod",
    "price": 779.0,
-   "in_stock": true
+   "in_stock": false
   },
   "crono-look": {
    "title": "Crono LOOK Egi Sight-Marker Stickers",
@@ -482,12 +482,17 @@
   },
   "crono-short-gaff-400": {
    "title": "Crono Short Gaff",
-   "price": 195.0,
+   "price": 184.0,
    "in_stock": true
   },
   "daiwa-21-emeraldas-mx-76ul-s-n-egi-rod": {
    "title": "Daiwa 21 Emeraldas MX 76UL-S N Squid Rod",
-   "price": 349.0,
+   "price": 319.0,
+   "in_stock": true
+  },
+  "daiwa-23-airity-lt2000s-h-spinning-reel": {
+   "title": "Daiwa 23 Airity LT2000S-H Spinning Reel",
+   "price": 749.0,
    "in_stock": true
   },
   "daiwa-23-emeraldas-stoist-st-82ml-5-travel-egi-rod-5-piece": {
@@ -498,6 +503,11 @@
   "daiwa-24-emeraldas-air-egi-rod": {
    "title": "Daiwa 24 Emeraldas AIR Squid Rod",
    "price": 638.0,
+   "in_stock": true
+  },
+  "daiwa-24-emeraldas-x-lt2500-dh-spinning-reel": {
+   "title": "Daiwa 24 Emeraldas X LT2500-DH Spinning Reel",
+   "price": 249.0,
    "in_stock": true
   },
   "daiwa-24-luvias-st-sf2500ss-h-spinning-reel": {
@@ -538,6 +548,11 @@
   "daiwa-25-gekkabijin-mx-74ul-s-j-light-game-rod": {
    "title": "Daiwa 25 Gekkabijin MX 74UL-S・J Light Game Rod",
    "price": 369.0,
+   "in_stock": true
+  },
+  "daiwa-26-certate-hd-spinning-reel": {
+   "title": "Daiwa 26 Certate HD Spinning Reel",
+   "price": 719.0,
    "in_stock": true
   },
   "daiwa-26-certate-sw-14000-xh-spinning-reel": {
@@ -682,7 +697,7 @@
   },
   "daiwa-gekkabijin-shirasu-j-55s-jointed-sinking-pencil": {
    "title": "Daiwa Gekkabijin Shirasu J 55S Jointed Sinking Pencil",
-   "price": 19.95,
+   "price": 17.95,
    "in_stock": true
   },
   "daiwa-lurenist-mobile-86ml-4-travel-rod": {
@@ -717,7 +732,7 @@
   },
   "daiwa-steez-sc-s64l-2-sv-st-fire-flash-spinning-rod": {
    "title": "Daiwa Steez SC S64L-2・SV・ST Fire Flash Spinning Rod",
-   "price": 919.0,
+   "price": 879.0,
    "in_stock": true
   },
   "daiwa-tb-stocker-tray-40s-egi-storage-tray": {
@@ -725,18 +740,58 @@
    "price": 17.95,
    "in_stock": true
   },
+  "decoy-aji-drive-sv-55-ajing-jig-head-5-pcs": {
+   "title": "DECOY Aji Drive SV-55 Ajing Jig Head (5 pcs)",
+   "price": 7.99,
+   "in_stock": true
+  },
+  "decoy-bottom-drive-sv-53-jig-head": {
+   "title": "DECOY Bottom Drive SV-53 Jig Head",
+   "price": 7.99,
+   "in_stock": true
+  },
   "decoy-chinu-head-sv-30-5-pcs": {
    "title": "DECOY Chinu Head SV-30 (5 pcs)",
    "price": 7.99,
    "in_stock": true
   },
+  "decoy-delta-magic-sv-51-ajing-jig-head-5-pcs": {
+   "title": "DECOY Delta Magic SV-51 Ajing Jig Head (5 pcs)",
+   "price": 7.99,
+   "in_stock": true
+  },
   "decoy-rock-bomb-sv-57": {
    "title": "DECOY Rock Bomb SV-57",
+   "price": 6.75,
+   "in_stock": true
+  },
+  "decoy-rocket-magic-sv-70-ajing-jig-head-5-pcs": {
+   "title": "DECOY Rocket Magic SV-70 Ajing Jig Head (5 pcs)",
    "price": 7.99,
    "in_stock": true
   },
   "decoy-s-w-head-sv-60": {
    "title": "DECOY S.W. Head SV-60",
+   "price": 7.99,
+   "in_stock": true
+  },
+  "decoy-slide-bomb-sv-45-weedless-jig-head": {
+   "title": "DECOY Slide Bomb SV-45 Weedless Jig Head",
+   "price": 7.99,
+   "in_stock": true
+  },
+  "decoy-split-ring-light-class-r-1-matte-black-20-pcs": {
+   "title": "DECOY Split Ring Light Class R-1 Matte Black (20 pcs)",
+   "price": 5.95,
+   "in_stock": true
+  },
+  "decoy-split-ring-medium-class-r-3-silver": {
+   "title": "DECOY Split Ring Medium Class R-3 Silver",
+   "price": 7.95,
+   "in_stock": true
+  },
+  "decoy-swivel-ring-r-52-quick-change-lure-ring": {
+   "title": "DECOY Swivel Ring R-52 Quick-Change Lure Ring",
    "price": 7.99,
    "in_stock": true
   },
@@ -757,22 +812,22 @@
   },
   "deps-b-custom-spinnerbait": {
    "title": "deps B Custom Spinnerbait",
-   "price": 27.85,
+   "price": 23.95,
    "in_stock": true
   },
   "deps-balisong-minnow-100sp-130sp-jerkbait": {
    "title": "deps Balisong Minnow 100SP & 130SP Jerkbait",
-   "price": 33.25,
+   "price": 28.95,
    "in_stock": true
   },
   "deps-bumble-shad-paddle-tail-soft-plastic": {
    "title": "deps Bumble Shad Paddle-Tail Soft Plastic",
-   "price": 18.85,
+   "price": 15.95,
    "in_stock": true
   },
   "deps-bumblehead-swimbait-jig-head": {
    "title": "deps Bumblehead Swimbait Jig Head",
-   "price": 10.75,
+   "price": 9.25,
    "in_stock": true
   },
   "deps-buzzjet-jr-surface-lure": {
@@ -782,7 +837,7 @@
   },
   "deps-evoke-4-0-deep-crankbait": {
    "title": "deps Evoke 4.0 Deep Crankbait",
-   "price": 49.45,
+   "price": 42.95,
    "in_stock": true
   },
   "deps-evoke-zero-150-prop-surface-lure": {
@@ -807,7 +862,7 @@
   },
   "deps-huge-circuit-vib-blade-bait": {
    "title": "deps HUGE Circuit Vib Blade Bait",
-   "price": 26.05,
+   "price": 22.95,
    "in_stock": true
   },
   "deps-huge-spinnerbait": {
@@ -817,12 +872,12 @@
   },
   "deps-hook-sharpener-ii": {
    "title": "deps Hook Sharpener II",
-   "price": 17.05,
+   "price": 14.95,
    "in_stock": true
   },
   "deps-huge-custom-h2n-64r-3-piece-travel-rod": {
    "title": "deps Huge Custom H2N-64R 3-Piece Travel Rod",
-   "price": 998.0,
+   "price": 889.0,
    "in_stock": true
   },
   "deps-huge-custom-tuna-743xxx-783xxx-3-piece-tuna-rod": {
@@ -832,7 +887,7 @@
   },
   "deps-kro-spintail-blade-bait": {
    "title": "deps KRO Spintail Blade Bait",
-   "price": 26.05,
+   "price": 22.95,
    "in_stock": true
   },
   "deps-lure-sleeve-3-pack": {
@@ -842,7 +897,7 @@
   },
   "deps-ms-vibration-lipless-crankbait": {
    "title": "deps MS Vibration Lipless Crankbait",
-   "price": 31.45,
+   "price": 26.95,
    "in_stock": true
   },
   "deps-mt-wake-jointed-wakebait": {
@@ -852,7 +907,7 @@
   },
   "deps-mini-bros-spinnerbait": {
    "title": "deps Mini Bros Spinnerbait",
-   "price": 24.25,
+   "price": 20.95,
    "in_stock": true
   },
   "deps-nz-crawler-jr-surface-lure": {
@@ -862,12 +917,12 @@
   },
   "deps-new-highsider-172-220-swimbait": {
    "title": "deps New Highsider 172 & 220 Swimbait",
-   "price": 98.1,
+   "price": 84.95,
    "in_stock": true
   },
   "deps-new-mad-waver-buzzbait": {
    "title": "deps New Mad Waver Buzzbait",
-   "price": 31.45,
+   "price": 26.95,
    "in_stock": true
   },
   "deps-new-silent-killer-175-swimbait": {
@@ -902,7 +957,7 @@
   },
   "deps-sidewinder-strong-mind-strong-jerk-swimbait-rod": {
    "title": "deps Sidewinder Strong Mind & Strong Jerk Swimbait Rod",
-   "price": 1106.0,
+   "price": 979.0,
    "in_stock": true
   },
   "deps-stainless-pliers": {
@@ -915,9 +970,34 @@
    "price": 14.35,
    "in_stock": true
   },
+  "ecogear-aji-shokunin-aji-must-ajing-soft-plastic-12-pcs": {
+   "title": "Ecogear Aji Shokunin Aji Must Ajing Soft Plastic (12 pcs)",
+   "price": 7.95,
+   "in_stock": true
+  },
   "fishman-seadz-varuna-j-631-baitcasting-rod": {
    "title": "Fishman Seadz Varuna J-631 Baitcasting Rod",
    "price": 729.0,
+   "in_stock": true
+  },
+  "gamakatsu-horizon-head-jig-head-2-1-8-g-4-pcs": {
+   "title": "Gamakatsu Horizon Head Jig Head #2 – 1.8 g (4 pcs)",
+   "price": 7.95,
+   "in_stock": true
+  },
+  "gamakatsu-horizon-head-lg-g-jig-head-1-0-3-5-g-4-pcs": {
+   "title": "Gamakatsu Horizon Head LG+G Jig Head 1/0 – 3.5 g (4 pcs)",
+   "price": 9.95,
+   "in_stock": true
+  },
+  "gamakatsu-le149-fish-grip-25-cm": {
+   "title": "Gamakatsu LE149 Fish Grip 25 cm",
+   "price": 39.95,
+   "in_stock": true
+  },
+  "gamakatsu-luxxe-yoihime-aluminium-fish-grip-2-0-le161-black": {
+   "title": "Gamakatsu Luxxe Yoihime Aluminium Fish Grip 2.0 LE161 Black",
+   "price": 79.95,
    "in_stock": true
   },
   "gomexus-exoskeleton-7-stainless-fishing-pliers": {
@@ -962,7 +1042,7 @@
   },
   "ima-ataru-70s-sinking-shad": {
    "title": "ima Ataru 70S Sinking Shad",
-   "price": 23.95,
+   "price": 20.95,
    "in_stock": true
   },
   "ima-b-tai-70-sinking-shad": {
@@ -1027,12 +1107,12 @@
   },
   "ima-pugachevs-cobra-pencil-surface-lure": {
    "title": "ima Pugachev's Cobra Pencil Surface Lure",
-   "price": 29.95,
+   "price": 25.95,
    "in_stock": true
   },
   "ima-raikiri-sinking-dart-vibe": {
    "title": "ima Raikiri Sinking Dart Vibe",
-   "price": 19.95,
+   "price": 17.95,
    "in_stock": true
   },
   "ima-sasuke-120-reppa-floating-minnow": {
@@ -1042,7 +1122,7 @@
   },
   "ima-sasuke-140-shin-reppa-floating-minnow": {
    "title": "ima Sasuke 140 Shin-Reppa Floating Minnow",
-   "price": 33.95,
+   "price": 28.95,
    "in_stock": true
   },
   "ima-sasuke-sf-ss-minnow": {
@@ -1062,7 +1142,7 @@
   },
   "ima-iborn-shallow-floating-minnow": {
    "title": "ima iBorn Shallow Floating Minnow",
-   "price": 29.95,
+   "price": 25.95,
    "in_stock": true
   },
   "jackall-revoltage-rvii-2-piece-spinning-rod": {
@@ -1072,7 +1152,7 @@
   },
   "jackson-trout-signal-area-trout-rod": {
    "title": "Jackson Trout Signal AREA Trout Rod",
-   "price": 189.0,
+   "price": 184.0,
    "in_stock": true
   },
   "jackson-trout-signal-trout-rod": {
@@ -1105,9 +1185,54 @@
    "price": 239.0,
    "in_stock": true
   },
+  "major-craft-finetail-eden-45ss-slow-sinking-trout-minnow": {
+   "title": "Major Craft Finetail Eden 45SS Slow Sinking Trout Minnow",
+   "price": 15.95,
+   "in_stock": true
+  },
+  "major-craft-jigpara-micro-jpm-micro-metal-jig": {
+   "title": "Major Craft Jigpara Micro JPM Micro Metal Jig",
+   "price": 12.95,
+   "in_stock": true
+  },
   "megabass-2026-fukubukuro-lucky-bag-salt": {
    "title": "Megabass 2026 Fukubukuro Lucky Bag SALT",
    "price": 170.0,
+   "in_stock": true
+  },
+  "owner-cultiva-ft-81-uv-light-for-glow-lures": {
+   "title": "Owner C'ultiva FT-81 UV Light for Glow Lures",
+   "price": 14.95,
+   "in_stock": true
+  },
+  "owner-cultiva-p-12-hyper-wire-split-ring-7-13-pcs": {
+   "title": "Owner C'ultiva P-12 Hyper Wire Split Ring #7 (13 pcs)",
+   "price": 8.95,
+   "in_stock": true
+  },
+  "owner-cultiva-sbt-67-spinnerbait-trailer-hook-1-0-6-pcs": {
+   "title": "Owner C'ultiva SBT-67 Spinnerbait Trailer Hook 1/0 (6 pcs)",
+   "price": 5.95,
+   "in_stock": true
+  },
+  "owner-cultiva-st-36bc-stinger-treble-hooks-8-pcs": {
+   "title": "Owner C'ultiva ST-36BC Stinger Treble Hooks (8 pcs)",
+   "price": 9.95,
+   "in_stock": true
+  },
+  "owner-cultiva-st-46-stinger-treble-hooks": {
+   "title": "Owner C'ultiva ST-46 Stinger Treble Hooks",
+   "price": 12.95,
+   "in_stock": true
+  },
+  "owner-cultiva-st-66-stinger-treble-hook-4-0-5-pcs": {
+   "title": "Owner C'ultiva ST-66 Stinger Treble Hook 4/0 (5 pcs)",
+   "price": 21.95,
+   "in_stock": true
+  },
+  "owner-jungle-wide-gap-offset-worm-hook-7-0": {
+   "title": "Owner Jungle Wide Gap Offset Worm Hook 7/0",
+   "price": 7.95,
    "in_stock": true
   },
   "prox-micro-salt-te-telescopic-spinning-rod": {
@@ -1120,9 +1245,24 @@
    "price": 169.9,
    "in_stock": true
   },
+  "ryugi-mono-guard-vespa-svs185-tungsten-weedless-jig-head": {
+   "title": "RYUGI Mono Guard Vespa SVS185 Tungsten Weedless Jig Head",
+   "price": 14.95,
+   "in_stock": true
+  },
+  "ryugi-vespa-svs085-tungsten-finesse-jig-head": {
+   "title": "RYUGI Vespa SVS085 Tungsten Finesse Jig Head",
+   "price": 13.95,
+   "in_stock": true
+  },
   "shimano-18-iso-limited-aero-force-08-530-iso-rod": {
    "title": "Shimano 18 Iso Limited Aero Force 08-530 Iso Rod",
    "price": 1639.0,
+   "in_stock": true
+  },
+  "shimano-22-grappler-bb-151hg-light-jigging-reel-left-hand": {
+   "title": "Shimano 22 Grappler BB 151HG Light Jigging Reel (Left Hand)",
+   "price": 199.0,
    "in_stock": true
   },
   "shimano-22-sephia-bb-spinning-reel": {
@@ -1357,7 +1497,7 @@
   },
   "varivas-avani-ikametal-shock-leader-ester-30m": {
    "title": "VARIVAS Avani Ikametal Shock Leader Ester 30m",
-   "price": 14.49,
+   "price": 12.95,
    "in_stock": true
   },
   "varivas-avani-sea-bass-max-power-pe-x9-150m": {
@@ -1372,7 +1512,7 @@
   },
   "varivas-expert-stillwater-fht-tapered-leader-14ft": {
    "title": "VARIVAS Expert Stillwater FHT Tapered Leader 14ft",
-   "price": 12.99,
+   "price": 10.95,
    "in_stock": true
   },
   "varivas-graphite-works-steelydeep-dr-sth-612dr-travel-rod": {
@@ -1412,7 +1552,7 @@
   },
   "varivas-super-yamame-flat-butt-st-tapered-leader-15ft": {
    "title": "VARIVAS Super Yamame Flat Butt ST Tapered Leader 15ft",
-   "price": 10.99,
+   "price": 8.95,
    "in_stock": true
   },
   "yamaga-blanks-blue-current-73-plug-tz-nano-light-game-rod": {
@@ -1533,6 +1673,70 @@
   "hiking-trout-fishing-pack-rod-high-country"
  ],
  "log": [
+  {
+   "date": "2026-12-24",
+   "items": [
+    "New product: [Daiwa 23 Airity LT2000S-H Spinning Reel](products/daiwa-23-airity-lt2000s-h-spinning-reel.html)",
+    "New product: [Daiwa 24 Emeraldas X LT2500-DH Spinning Reel](products/daiwa-24-emeraldas-x-lt2500-dh-spinning-reel.html)",
+    "New product: [Daiwa 26 Certate HD Spinning Reel](products/daiwa-26-certate-hd-spinning-reel.html)",
+    "New product: [DECOY Aji Drive SV-55 Ajing Jig Head (5 pcs)](products/decoy-aji-drive-sv-55-ajing-jig-head-5-pcs.html)",
+    "New product: [DECOY Bottom Drive SV-53 Jig Head](products/decoy-bottom-drive-sv-53-jig-head.html)",
+    "New product: [DECOY Delta Magic SV-51 Ajing Jig Head (5 pcs)](products/decoy-delta-magic-sv-51-ajing-jig-head-5-pcs.html)",
+    "New product: [DECOY Rocket Magic SV-70 Ajing Jig Head (5 pcs)](products/decoy-rocket-magic-sv-70-ajing-jig-head-5-pcs.html)",
+    "New product: [DECOY Slide Bomb SV-45 Weedless Jig Head](products/decoy-slide-bomb-sv-45-weedless-jig-head.html)",
+    "New product: [DECOY Split Ring Light Class R-1 Matte Black (20 pcs)](products/decoy-split-ring-light-class-r-1-matte-black-20-pcs.html)",
+    "New product: [DECOY Split Ring Medium Class R-3 Silver](products/decoy-split-ring-medium-class-r-3-silver.html)",
+    "New product: [DECOY Swivel Ring R-52 Quick-Change Lure Ring](products/decoy-swivel-ring-r-52-quick-change-lure-ring.html)",
+    "New product: [Ecogear Aji Shokunin Aji Must Ajing Soft Plastic (12 pcs)](products/ecogear-aji-shokunin-aji-must-ajing-soft-plastic-12-pcs.html)",
+    "New product: [Gamakatsu Horizon Head Jig Head #2 – 1.8 g (4 pcs)](products/gamakatsu-horizon-head-jig-head-2-1-8-g-4-pcs.html)",
+    "New product: [Gamakatsu Horizon Head LG+G Jig Head 1/0 – 3.5 g (4 pcs)](products/gamakatsu-horizon-head-lg-g-jig-head-1-0-3-5-g-4-pcs.html)",
+    "New product: [Gamakatsu LE149 Fish Grip 25 cm](products/gamakatsu-le149-fish-grip-25-cm.html)",
+    "New product: [Gamakatsu Luxxe Yoihime Aluminium Fish Grip 2.0 LE161 Black](products/gamakatsu-luxxe-yoihime-aluminium-fish-grip-2-0-le161-black.html)",
+    "New product: [Major Craft Finetail Eden 45SS Slow Sinking Trout Minnow](products/major-craft-finetail-eden-45ss-slow-sinking-trout-minnow.html)",
+    "New product: [Major Craft Jigpara Micro JPM Micro Metal Jig](products/major-craft-jigpara-micro-jpm-micro-metal-jig.html)",
+    "New product: [Owner C'ultiva FT-81 UV Light for Glow Lures](products/owner-cultiva-ft-81-uv-light-for-glow-lures.html)",
+    "New product: [Owner C'ultiva P-12 Hyper Wire Split Ring #7 (13 pcs)](products/owner-cultiva-p-12-hyper-wire-split-ring-7-13-pcs.html)",
+    "New product: [Owner C'ultiva SBT-67 Spinnerbait Trailer Hook 1/0 (6 pcs)](products/owner-cultiva-sbt-67-spinnerbait-trailer-hook-1-0-6-pcs.html)",
+    "New product: [Owner C'ultiva ST-36BC Stinger Treble Hooks (8 pcs)](products/owner-cultiva-st-36bc-stinger-treble-hooks-8-pcs.html)",
+    "New product: [Owner C'ultiva ST-46 Stinger Treble Hooks](products/owner-cultiva-st-46-stinger-treble-hooks.html)",
+    "New product: [Owner C'ultiva ST-66 Stinger Treble Hook 4/0 (5 pcs)](products/owner-cultiva-st-66-stinger-treble-hook-4-0-5-pcs.html)",
+    "New product: [Owner Jungle Wide Gap Offset Worm Hook 7/0](products/owner-jungle-wide-gap-offset-worm-hook-7-0.html)",
+    "New product: [RYUGI Mono Guard Vespa SVS185 Tungsten Weedless Jig Head](products/ryugi-mono-guard-vespa-svs185-tungsten-weedless-jig-head.html)",
+    "New product: [RYUGI Vespa SVS085 Tungsten Finesse Jig Head](products/ryugi-vespa-svs085-tungsten-finesse-jig-head.html)",
+    "New product: [Shimano 22 Grappler BB 151HG Light Jigging Reel (Left Hand)](products/shimano-22-grappler-bb-151hg-light-jigging-reel-left-hand.html)",
+    "Price change: [Abu Garcia Salty Style Egi SYES-832ML Squid Rod](products/abu-garcia-salty-style-egi-syes-832ml-squid-rod.html) A$229 → A$222",
+    "Price change: [Abu Garcia Zoom Safari ZMSS-705ML Travel Spinning Rod](products/abu-garcia-zoom-safari-zmss-705ml-travel-spinning-rod.html) A$149 → A$143",
+    "Sold out: [Breaden Squid Wicked Game Specimen 88 Swingtop Squid Rod](products/breaden-squid-wicked-game-specimen-88-swingtop-squid-rod.html)",
+    "Price change: [Crono Short Gaff](products/crono-short-gaff-400.html) A$195 → A$184",
+    "Price change: [Daiwa 21 Emeraldas MX 76UL-S N Squid Rod](products/daiwa-21-emeraldas-mx-76ul-s-n-egi-rod.html) A$349 → A$319",
+    "Price change: [Daiwa Gekkabijin Shirasu J 55S Jointed Sinking Pencil](products/daiwa-gekkabijin-shirasu-j-55s-jointed-sinking-pencil.html) A$19.95 → A$17.95",
+    "Price change: [Daiwa Steez SC S64L-2・SV・ST Fire Flash Spinning Rod](products/daiwa-steez-sc-s64l-2-sv-st-fire-flash-spinning-rod.html) A$919 → A$879",
+    "Price change: [DECOY Rock Bomb SV-57](products/decoy-rock-bomb-sv-57.html) A$7.99 → A$6.75",
+    "Price change: [deps B Custom Spinnerbait](products/deps-b-custom-spinnerbait.html) A$27.85 → A$23.95",
+    "Price change: [deps Balisong Minnow 100SP & 130SP Jerkbait](products/deps-balisong-minnow-100sp-130sp-jerkbait.html) A$33.25 → A$28.95",
+    "Price change: [deps Bumble Shad Paddle-Tail Soft Plastic](products/deps-bumble-shad-paddle-tail-soft-plastic.html) A$18.85 → A$15.95",
+    "Price change: [deps Bumblehead Swimbait Jig Head](products/deps-bumblehead-swimbait-jig-head.html) A$10.75 → A$9.25",
+    "Price change: [deps Evoke 4.0 Deep Crankbait](products/deps-evoke-4-0-deep-crankbait.html) A$49.45 → A$42.95",
+    "Price change: [deps HUGE Circuit Vib Blade Bait](products/deps-huge-circuit-vib-blade-bait.html) A$26.05 → A$22.95",
+    "Price change: [deps Hook Sharpener II](products/deps-hook-sharpener-ii.html) A$17.05 → A$14.95",
+    "Price change: [deps Huge Custom H2N-64R 3-Piece Travel Rod](products/deps-huge-custom-h2n-64r-3-piece-travel-rod.html) A$998 → A$889",
+    "Price change: [deps KRO Spintail Blade Bait](products/deps-kro-spintail-blade-bait.html) A$26.05 → A$22.95",
+    "Price change: [deps MS Vibration Lipless Crankbait](products/deps-ms-vibration-lipless-crankbait.html) A$31.45 → A$26.95",
+    "Price change: [deps Mini Bros Spinnerbait](products/deps-mini-bros-spinnerbait.html) A$24.25 → A$20.95",
+    "Price change: [deps New Highsider 172 & 220 Swimbait](products/deps-new-highsider-172-220-swimbait.html) A$98.10 → A$84.95",
+    "Price change: [deps New Mad Waver Buzzbait](products/deps-new-mad-waver-buzzbait.html) A$31.45 → A$26.95",
+    "Price change: [deps Sidewinder Strong Mind & Strong Jerk Swimbait Rod](products/deps-sidewinder-strong-mind-strong-jerk-swimbait-rod.html) A$1,106 → A$979",
+    "Price change: [ima Ataru 70S Sinking Shad](products/ima-ataru-70s-sinking-shad.html) A$23.95 → A$20.95",
+    "Price change: [ima Pugachev's Cobra Pencil Surface Lure](products/ima-pugachevs-cobra-pencil-surface-lure.html) A$29.95 → A$25.95",
+    "Price change: [ima Raikiri Sinking Dart Vibe](products/ima-raikiri-sinking-dart-vibe.html) A$19.95 → A$17.95",
+    "Price change: [ima Sasuke 140 Shin-Reppa Floating Minnow](products/ima-sasuke-140-shin-reppa-floating-minnow.html) A$33.95 → A$28.95",
+    "Price change: [ima iBorn Shallow Floating Minnow](products/ima-iborn-shallow-floating-minnow.html) A$29.95 → A$25.95",
+    "Price change: [Jackson Trout Signal AREA Trout Rod](products/jackson-trout-signal-area-trout-rod.html) A$189 → A$184",
+    "Price change: [VARIVAS Avani Ikametal Shock Leader Ester 30m](products/varivas-avani-ikametal-shock-leader-ester-30m.html) A$14.49 → A$12.95",
+    "Price change: [VARIVAS Expert Stillwater FHT Tapered Leader 14ft](products/varivas-expert-stillwater-fht-tapered-leader-14ft.html) A$12.99 → A$10.95",
+    "Price change: [VARIVAS Super Yamame Flat Butt ST Tapered Leader 15ft](products/varivas-super-yamame-flat-butt-st-tapered-leader-15ft.html) A$10.99 → A$8.95"
+   ]
+  },
   {
    "date": "2026-12-23",
    "items": [
